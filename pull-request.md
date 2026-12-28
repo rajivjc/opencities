@@ -16,10 +16,12 @@ It is my own model, made for [Singaride](https://github.com/rajivjc/singaride) (
 
 - Outline: [OpenStreetMap](https://www.openstreetmap.org/way/172748756)
 - Shape, sizes and colors, from Wikimedia Commons, all openly licensed:
-  - [Chesed-El Synagogue, Singapore - 20060529](https://commons.wikimedia.org/wiki/File:Chesed-El_Synagogue,_Singapore_-_20060529.jpg) by Terence Ong, GFDL or CC BY-SA 3.0
-  - [Chesed-El Synagogue, Singapore - 20100815-01](https://commons.wikimedia.org/wiki/File:Chesed-El_Synagogue,_Singapore_-_20100815-01.jpg) to 20100815-06 by Smuconlaw, CC BY-SA 3.0
+  - [Chesed-El Synagogue, Singapore - 20060529](https://commons.wikimedia.org/wiki/File:Chesed-El_Synagogue,_Singapore_-_20060529.jpg) by Terence Ong, GFDL, CC BY-SA 3.0 or CC BY 2.5
+  - Chesed-El Synagogue, Singapore - 20100815 [(01)](https://commons.wikimedia.org/wiki/File:Chesed-El_Synagogue,_Singapore_-_20100815-01.jpg), [(02)](https://commons.wikimedia.org/wiki/File:Chesed-El_Synagogue,_Singapore_-_20100815-02.jpg), [(03)](https://commons.wikimedia.org/wiki/File:Chesed-El_Synagogue,_Singapore_-_20100815-03.jpg), [(04)](https://commons.wikimedia.org/wiki/File:Chesed-El_Synagogue,_Singapore_-_20100815-04.jpg), [(05)](https://commons.wikimedia.org/wiki/File:Chesed-El_Synagogue,_Singapore_-_20100815-05.jpg) and [(06)](https://commons.wikimedia.org/wiki/File:Chesed-El_Synagogue,_Singapore_-_20100815-06.jpg) by Smuconlaw, CC BY-SA 3.0
 
-Estimated or simplified: The photos show the front, both towers and the south side. The north side repeats the south one. No photo shows the back, the small wing behind it or what lies inside the arcades, so these are plain. The two windows below the gable are half hidden in the photos. The leaf ornament is simplified, and the Hebrew name over the porch is left out. No photo is used in the model.
+Estimated or simplified: The photos show the front, both towers and the south side. The north side repeats the south one. No photo shows the back, the small wing behind it or what lies inside the arcades, so these are plain. The two windows below the gable are half hidden in the photos. The leaf ornament is simplified, and the Hebrew name over the porch is left out.
+
+**Licenses:** the model is my own work and is under the MIT license, like Singaride. The photos keep the licenses listed above. I only took sizes and details from them, so no part of a photo is in the model, not even as a texture.
 
 ## Checks
 
