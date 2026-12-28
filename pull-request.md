@@ -18,11 +18,13 @@ It is my own model, made for [Singaride](https://github.com/rajivjc/singaride) (
 - Shape, sizes and colors, from Wikimedia Commons, all openly licensed:
   - 2016 Singapur, Rochor, Synagoga Maghain Aboth [(01)](https://commons.wikimedia.org/wiki/File:2016_Singapur,_Rochor,_Synagoga_Maghain_Aboth_%2801%29.jpg), [(04)](https://commons.wikimedia.org/wiki/File:2016_Singapur,_Rochor,_Synagoga_Maghain_Aboth_%2804%29.jpg) and [(05)](https://commons.wikimedia.org/wiki/File:2016_Singapur,_Rochor,_Synagoga_Maghain_Aboth_%2805%29.jpg) by Marcin Konsek, CC BY-SA 4.0
   - [Jacob Ballas Centre and Maghain Aboth Synagogue](https://commons.wikimedia.org/wiki/File:Jacob_Ballas_Centre_and_Maghain_Aboth_Synagogue,_Singapore_-_20110318.jpg) by MisterDarcy, CC BY 2.0
-  - [Maghain Aboth Synagogue](https://commons.wikimedia.org/wiki/File:Maghain_Aboth_Synagogue.jpg) by Gaurav, CC BY-SA 3.0
-  - [Maghain Aboth Synagogue](https://commons.wikimedia.org/wiki/File:Maghain_Aboth_Synagogue.JPG) by Terence Ong, GFDL
-  - Details: [the door](https://commons.wikimedia.org/wiki/File:Door_of_Maghain_Aboth_Synagogue,_Singapore_-_20110909.jpg), [the porch](https://commons.wikimedia.org/wiki/File:Maghain_Aboth_Synagogue,_Singapore_-_20110909-01.jpg), [the hall doors](https://commons.wikimedia.org/wiki/File:Main_entrance_of_Maghain_Aboth_Synagogue,_Singapore_-_20110909.jpg) and [the south-west side](https://commons.wikimedia.org/wiki/File:Pool_between_Jacob_Ballas_Centre_and_Maghain_Aboth_Synagogue,_Singapore_-_20110909-02.jpg) by Smuconlaw, CC BY-SA 3.0
+  - [Maghain Aboth Synagogue](https://commons.wikimedia.org/wiki/File:Maghain_Aboth_Synagogue.jpg) by Gaurav, CC BY-SA 3.0 or GFDL
+  - [Maghain Aboth Synagogue](https://commons.wikimedia.org/wiki/File:Maghain_Aboth_Synagogue.JPG) by Terence Ong, GFDL, CC BY-SA 3.0 or CC BY 2.5
+  - Details: [the door](https://commons.wikimedia.org/wiki/File:Door_of_Maghain_Aboth_Synagogue,_Singapore_-_20110909.jpg), [the porch](https://commons.wikimedia.org/wiki/File:Maghain_Aboth_Synagogue,_Singapore_-_20110909-01.jpg), the corner blocks [(03)](https://commons.wikimedia.org/wiki/File:Maghain_Aboth_Synagogue,_Singapore_-_20110909-03.jpg) and [(04)](https://commons.wikimedia.org/wiki/File:Maghain_Aboth_Synagogue,_Singapore_-_20110909-04.jpg), [the hall doors](https://commons.wikimedia.org/wiki/File:Main_entrance_of_Maghain_Aboth_Synagogue,_Singapore_-_20110909.jpg) and [the south-west side](https://commons.wikimedia.org/wiki/File:Pool_between_Jacob_Ballas_Centre_and_Maghain_Aboth_Synagogue,_Singapore_-_20110909-02.jpg) by Smuconlaw, CC BY-SA 3.0
 
-Estimated or simplified: No photo shows the back, so it is plain. The low roofs behind the parapet show only in part, and a hedge hides the foot of the walls. The leaf ornament is simplified. The Hebrew name on the front, the gate and the fence are left out. No photo is used in the model.
+Estimated or simplified: No photo shows the back, so it is plain. The low roofs behind the parapet show only in part, and a hedge hides the foot of the walls. The leaf ornament is simplified. The Hebrew name on the front, the gate and the fence are left out.
+
+**Licenses:** the model is my own work and is under the MIT license, like Singaride. The photos keep the licenses listed above. I only took sizes and details from them, so no part of a photo is in the model, not even as a texture.
 
 ## Checks
 
