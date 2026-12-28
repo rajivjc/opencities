@@ -2,7 +2,7 @@
 
 ## What this adds
 
-Maghain Aboth Synagogue (`w172596786`) on Waterloo Street, opened in 1878. Until now it was a plain block of 40 m, taller than its neighbours. Now it has its real height of about 16 m, its two corner blocks with doors under flat hoods, the porch with three glazed arches in front and an open arch on each side, the shuttered windows, the gable with its fan of grooves, and the long tiled roof on brackets.
+Maghain Aboth Synagogue (`w172596786`) on Waterloo Street, opened in 1878. Until now it was a plain office block, 40 m high. Now it has its real height of about 16 m, its two corner blocks with doors under flat hoods, the porch with three glazed arches in front and an open arch on each side, the shuttered windows, the gable with its fan of grooves, and the long tiled roof on brackets.
 
 It is my own model, made for [Singaride](https://github.com/rajivjc/singaride) (MIT), a bike ride through Singapore, and prepared for this map with `npm run landmark`.
 
