@@ -1389,7 +1389,7 @@
 "w172748750":{"name":"Oleanas Residence","height":82.2,"year":"2000","use":"residential"},
 "w172748751":{"height":14.2,"year":"1993","use":"residential"},
 "w172748754":{"height":14.2,"year":"2014"},
-"w172748756":{"name":"Chesed-El Synagogue","height":20,"year":"1905","use":"synagogue","website":"https://www.chesedel.org/","wikidata":"Q1110186"},
+"w172748756":{"name":"Chesed-El Synagogue","year":"1905","use":"synagogue","website":"https://www.chesedel.org/","wikidata":"Q1110186"},
 "w172748757":{"name":"SHRM College","height":25,"year":"2007"},
 "w172748761":{"name":"Seng Kee Building","year":"1998"},
 "w172748763":{"name":"Sri Thendayuthapani Temple","height":12,"year":"1984","use":"place_of_worship"},
