@@ -66,10 +66,10 @@ const middle = (ring) => [ring.reduce((s, q) => s + q[0], 0) / ring.length, ring
 const key = (lat, lon) => `${Math.round((lat - 20) * 1e6)},${Math.round((lon - 106) * 1e6)}`, OFF = new Set(Array.from({ length: off.length / 2 }, (_, i) => `${off[2 * i]},${off[2 * i + 1]}`));
 const ashore = ({ ring }) => { const [lon, lat] = middle(ring); return !OFF.has(key(lat, lon)) && onMain(spot(lat, lon)); };
 
-/** Forest from ESA WorldCover on the mainland and the large islands, and bushes on all small ones, which are too small for it. */
+/** Forest from ESA WorldCover on the mainland, and green on every island. Its squares are too coarse for small islands, and stop short of the foot of large ones. */
 async function woods(box, say, rock) {
-  const small = ISLES.filter((s) => s.deep >= 9 && s.deep < WIDE).map(({ id, ring }) => ({ type: "way", id: `isle-${id}`, tags: { natural: "wood" }, geometry: [...ring, ring[0]].map(([x, y]) => ({ lat: HOME[0] + y / METERS, lon: HOME[1] + x / KX })) }));
-  return [...(await woodsFrom(box, say, rock)), ...small];
+  const green = ISLES.filter((s) => s.deep >= 9).map(({ id, ring }) => ({ type: "way", id: `isle-${id}`, tags: { natural: "wood" }, geometry: [...ring, ring[0]].map(([x, y]) => ({ lat: HOME[0] + y / METERS, lon: HOME[1] + x / KX })) }));
+  return [...(await woodsFrom(box, say, rock)), ...green];
 }
 
 /** Where people look at the islands from, so the trees there stand closest: Ti Top, Sung Sot Cave, and the harbor of the other caves. */

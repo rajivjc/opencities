@@ -22,7 +22,7 @@ export const STONES: Record<Stone, { kind: number; color: string; shows: [number
   tuff: { kind: 3, color: "#a08a6c", shows: [0.8, 0.95] },
   beds: { kind: 4, color: "#a39b8d", shows: [0.68, 0.85] },
   karst: { kind: 5, color: "#b9b3a6", shows: [0.7, 0.88] },
-  towers: { kind: 5, color: "#b9b3a6", shows: [0.52, 0.74] },
+  towers: { kind: 7, color: "#b9b3a6", shows: [0.52, 0.74] },
   caldera: { kind: 6, color: "#6d5549", shows: [0.9, 0.985] },
 };
 
@@ -1129,7 +1129,7 @@ const stones = /* glsl */ `
     float gully = abs(soft(vec2(q.x / 46.0, q.y / 330.0) + 17.0) - 0.5) * 2.0;
     c *= 1.0 - 0.42 * mid * (1.0 - smoothstep(0.02, 0.26, gully)) + 0.10 * mid * smoothstep(0.26, 0.40, gully) * (1.0 - smoothstep(0.40, 0.6, gully));
     return c * (1.0 + 0.6 * grit);
-    #elif STONE == 5
+    #elif STONE == 5 || STONE == 7
     // Limestone: white where it broke, gray where it weathered, with ochre and black drips and dark hollows.
     vec3 c = mix(vec3(0.72, 0.74, 0.76), vec3(1.22, 1.18, 1.08), smoothstep(0.34, 0.66, rough(q / vec2(42.0, 70.0))));
     c = mix(c, vec3(1.18, 0.88, 0.60), 0.6 * smoothstep(0.56, 0.74, soft(q / vec2(15.0, 95.0) + 11.0)) * smoothstep(0.4, 0.7, soft(q / 80.0)));

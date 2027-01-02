@@ -7,3 +7,5 @@
 - **An islet that is a 3D model needs `"land": true`.** Then the builder leaves out its shore, or a flat piece of sand lies around it.
 - **The search finds the ward of Ha Long, not the bay.** Set `osm`, `wikidata` and the names for the bay by hand, and take out `border.json`, which is the ward's.
 - **Houses and ships look alike to a satellite.** Overture has boats and floating homes as houses, so only those on the mainland count.
+- **`fromSea` and the finer squares of `hills.fine` don't go together.** It lowers the coarse ground beside a shore after the finer squares are laid, so small islands came out as spikes. This city's file leaves it out.
+- **WorldCover's forest stops short of an island's foot,** which then looked like sand. So every island is drawn green, and the beaches and steep walls show through.
