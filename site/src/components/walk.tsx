@@ -239,7 +239,7 @@ export function Walk({ onPhoto, places, found, area: areaId, box, layer, listen,
   /** Rides with other people: what is going on, and who is close enough to ask. */
   const [ride, setRide] = useState<Rides>({ aboard: null, riders: 0, asked: null, waiting: null }), [close, setClose] = useState<Close | null>(null), follow = useRef<(map: string) => void>(() => {});
   /** Public is the room that everybody shares. Private is a room of one's own, for whoever has its link. */
-  const meeting = useRef(0), [lapsed, setLapsed] = useState(false);
+  const meeting = useRef(0), [lapsed, setLapsed] = useState(false), /** Somebody followed a link to a pet that isn't there, or has no room. */ [petless, setPetless] = useState(false);
   const meet = async (open = social) => {
     const turn = ++meeting.current, room = open ? null : await roomNow().catch(() => null), view = city.current;
     if (turn !== meeting.current || !LIVE || !view || !me.current || (!open && !room)) return;
@@ -360,7 +360,7 @@ export function Walk({ onPhoto, places, found, area: areaId, box, layer, listen,
       // The city may have opened after this did, as with an invitation or another city, and it must be the one to leave.
       if (city.current) left.current(city.current);
       setWay("walk"); setTray(false); setCar("idle");
-      if (pet && !arrive) { await walker.toPet(pet.by); if (request.signal.aborted) return; }
+      if (pet && !arrive) { const met = await walker.toPet(pet.by); if (request.signal.aborted) return; if (!met) { setPetless(true); setTimeout(() => setPetless(false), 8000); } }
       const watch = (w: NonNullable<Walker>) => w.watch((now) => { setDriving(now.driving); setSkiing(now.skiing); setHovering(now.hovering); setHigh(now.high); setDiving(now.diving); air.current(now.hovering || now.high); });
       watch(walker);
       walker.name(called.current); walker.names(naming.current);
@@ -717,6 +717,7 @@ export function Walk({ onPhoto, places, found, area: areaId, box, layer, listen,
         </div>}
         <button onClick={() => { setTray(false); setDressing({ person, outfit, title }); }} className="mt-3 min-h-11 w-full rounded-lg bg-black/6 font-semibold hover:bg-black/12">{t("walk.pick")}</button>
       </section>}
+      {petless && <p role="status" className="pointer-events-none absolute inset-x-6 top-1/3 z-30 mx-auto w-fit glass rounded-lg px-4 py-2 text-center text-[15px]">{t("pets.lost")}</p>}
       {lapsed && <p role="status" className="pointer-events-none absolute inset-x-6 top-1/3 z-30 mx-auto w-fit glass rounded-lg px-4 py-2 text-center text-[15px]">{t("invite.ended")}</p>}
       {going && <p role="status" className="pointer-events-none absolute inset-x-6 top-1/3 z-30 mx-auto w-fit glass rounded-lg px-4 py-2 text-[15px]">{t("walk.loading")}</p>}
       {car === "failed" && <p role="alert" className="absolute inset-x-6 top-1/3 mx-auto w-fit glass rounded-lg px-4 py-2 text-[15px]">{t("walk.failed")}</p>}

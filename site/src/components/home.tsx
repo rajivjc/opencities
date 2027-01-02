@@ -308,7 +308,7 @@ export function Home({ places: all, id, page, building, touring, onGo }: { place
     // It opens in the same time of the year, so nothing blooms for a moment first.
     day: seasonNow.current,
     trafficUrl: "/drive/traffic",
-    pets: async (place) => { const r = await fetch("/api/pets"); return { list: r.ok ? ((await r.json()) as Record<string, Pet[]>)[place] ?? [] : [], ...words.current(place) }; },
+    pets: async (place) => { const r = await fetch(pet.current ? "/api/pets?now" : "/api/pets"); return { list: r.ok ? ((await r.json()) as Record<string, Pet[]>)[place] ?? [] : [], ...words.current(place) }; },
     onTileError: (failed) => { if (layer.current?.node === node) setLoad((l) => ({ ...l, tileError: failed })); },
     onEdge: (to) => enter(node, to),
     // A gold pin flies people there, and a checked one opens its page.

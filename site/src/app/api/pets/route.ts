@@ -1,19 +1,21 @@
-import { github } from "@/lib/github";
+import { unstable_cache } from "next/cache";
 import { petsKnown } from "@/lib/contributors";
-import { readPets } from "@/lib/pets";
+import { database } from "@/lib/database";
+import { saved } from "@/lib/pet-desk";
+import { petsFrom } from "@/lib/pets";
 
-// Everybody's pets, by city. They live in GitHub issues, so adding or moving one needs no new version of the site.
-export const dynamic = "force-static", revalidate = 900;
-// Only the finished list is kept, as for claims.
-const ask = <T,>(path: string) => github<T>(path, { cache: "no-store" });
+// Everybody's pets, by city. It is read when somebody asks and never while the site is built, so a new version of the site can't empty it.
+export const dynamic = "force-dynamic";
+/** The list as the database has it. A change renews it right away, see `mine`. */
+const kept = unstable_cache(async () => { const base = await database(); return base ? saved(base.store) : []; }, ["pets"], { tags: ["pets"], revalidate: 3600 });
 
-export async function GET() {
+export async function GET(request: Request) {
+  // Whoever follows a link to a pet may have left it a second ago, so they never get an older answer.
+  const now = new URL(request.url).searchParams.has("now");
   try {
-    return Response.json(await readPets(ask, await petsKnown()));
+    return Response.json(petsFrom(await kept(), await petsKnown()), { headers: { "Cache-Control": now ? "no-store" : "public, max-age=0, s-maxage=30" } });
   } catch (e) {
-    // While building, go on without them. Later, failing keeps the last good list.
-    if (process.env.NEXT_PHASE !== "phase-production-build") throw e;
-    console.warn("Built without the pets:", e);
-    return Response.json({});
+    console.warn("/api/pets:", e instanceof Error ? e.message : "");
+    return new Response(null, { status: 503, headers: { "Cache-Control": "no-store" } });
   }
 }

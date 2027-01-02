@@ -4,7 +4,8 @@ import test from "node:test";
 import { KINDS } from "../../packages/opencities/src/engine/explore/pet-rules.ts";
 import { LANGUAGES } from "../src/lib/language.ts";
 import { calmIn } from "../scripts/calm.mjs";
-import { builtBy, choiceIn, formFor, MOST, petsFrom, readPets } from "../src/lib/pets.ts";
+import { leavePet, mine, saved, takeAway, takeHome } from "../src/lib/pet-desk.ts";
+import { builtBy, choiceIn, MOST, petsFrom } from "../src/lib/pets.ts";
 
 const people = Array.from({ length: 12 }, (_, i) => `maker-${i}`);
 const known = {
@@ -17,10 +18,23 @@ const known = {
     ...Object.fromEntries(people.map((by, i) => [`us/boston/buildings/w${20 + i}`, { name: by, id: `w${20 + i}`, size: 1, by }])),
   },
 };
-const body = (kind, place, on) => `### Pet\n\n${kind}\n\n### City\n\n${place}\n\n### Beside\n\n${on}`;
-let number = 0;
-const leaves = (login, kind, place, on, more = {}) => ({ number: ++number, body: body(kind, place, on), state: "closed", state_reason: "completed", user: { login, type: "User" }, ...more });
-const now = (...issues) => petsFrom(issues, known);
+/** A database in memory, as far as pets need it. `before` runs right before a write, like somebody who is quicker. */
+function desk() {
+  const all = new Map(), base = { secret: "s", now: () => ++time, before: null, store: {
+    get: async (path) => all.get(path) ?? null,
+    find: async (list, field, is, value, limit) => [...all].filter(([k, d]) => k.startsWith(`${list}/`) && d[field] > value).slice(0, limit).map(([k, data]) => ({ id: k.split("/")[1], data: { ...data } })),
+    commit: async (writes) => {
+      const first = base.before; if (first && ("add" in writes[0] || "set" in writes[0])) { base.before = null; await first(); }
+      if (writes.some((w) => ("add" in w && all.has(w.add)) || ("set" in w && !all.has(w.set)) || ("drop" in w && !all.has(w.drop)))) return null;
+      return writes.flatMap((w) => { if ("add" in w) all.set(w.add, w.data); else if ("set" in w) all.set(w.set, { ...all.get(w.set), ...w.data }); else if ("drop" in w) all.delete(w.drop); else { const n = (all.get(w.count)?.n ?? 0) + w.by; all.set(w.count, { ...w.data, n }); return [n]; } return []; });
+    },
+  } };
+  let time = 1_800_000_000_000;
+  return { base, all, pets: () => [...all.keys()].filter((k) => k.startsWith("pets/")) };
+}
+const person = (login, id = [...login].reduce((n, c) => n * 31 + c.charCodeAt(0), 7) % 1e9) => ({ login, id });
+const BUILDER = person("Builder"), ADDER = person("Adder"), SECOND = person("Second");
+const pet = (place, on, kind = "duck") => ({ place, on, kind });
 
 test("somebody sees their own buildings in cities, once each, and nothing that they only brought or where no pet can stay", () => {
   const built = builtBy("BUILDER", known);
@@ -29,73 +43,67 @@ test("somebody sees their own buildings in cities, once each, and nothing that t
   assert.deepEqual(builtBy("adder", known), [{ id: "gb/bath", start: true, buildings: [] }]); assert.deepEqual(builtBy("stranger", known), []);
 });
 
-test("only a contributor has a pet, and only beside their own work", () => {
-  assert.deepEqual(now(leaves("Builder", "duck", "bath", "w1")), { "gb/bath": [{ by: "Builder", kind: "duck", on: "w1" }] });
-  for (const no of [leaves("Stranger", "duck", "bath", "w1"), leaves("Builder", "duck", "bath", "start"), leaves("Builder", "duck", "bath", "w3"), leaves("Builder", "duck", "bath", "w4"), leaves("Builder", "duck", "yosemite", "w6"), leaves("Builder", "horse", "bath", "w1"), leaves("Builder", "duck", "atlantis", "w1"), leaves("Builder", "duck", "bath", "w1", { user: { login: "Builder", type: "Bot" } }), leaves("Builder", "duck", "bath", "w1", { user: null }), leaves("Builder", "duck", "bath", "w1", { pull_request: {} })]) assert.deepEqual(now(no), {}, no.body);
+test("only a contributor has a pet, and only beside their own work", async () => {
+  const { base, pets } = desk();
+  for (const [who, said] of [[person("Stranger"), pet("gb/bath", "w1")], [BUILDER, pet("gb/bath", "start")], [BUILDER, pet("gb/bath", "w3")], [BUILDER, pet("gb/bath", "w4")], [BUILDER, pet("us/yosemite", "w6")], [BUILDER, pet("gb/bath", "w1", "horse")], [BUILDER, pet("xx/atlantis", "w1")], [BUILDER, null], [BUILDER, { ...pet("gb/bath", "start"), by: "Adder", user: "Adder", id: ADDER.id }]]) assert.deepEqual(await leavePet(base, who, said, known), { why: "wrong" }, JSON.stringify(said));
+  assert.deepEqual(pets(), []);
+  assert.deepEqual(await leavePet(base, BUILDER, pet("gb/bath", "w1"), known), { pets: { "gb/bath": [{ by: "Builder", kind: "duck", on: "w1" }] } });
+  // Nothing but these things is kept, and nobody else learns the account's number.
+  assert.deepEqual(Object.keys((await saved(base.store))[0]).sort(), ["at", "by", "id", "kind", "on", "place", "since"]);
+  assert.ok(!JSON.stringify(await mine(base, ADDER, known)).includes(String(BUILDER.id)));
 });
 
-test("each person has one in a city, and a new choice moves it", () => {
-  const first = leaves("Builder", "duck", "bath", "w1"), moved = leaves("builder", "cat", "bath", "w2"), other = leaves("Builder", "pig", "boston", "w7");
-  // GitHub may list them in any order.
-  assert.deepEqual(now(other, moved, first), { "gb/bath": [{ by: "builder", kind: "cat", on: "w2" }], "us/boston": [{ by: "Builder", kind: "pig", on: "w7" }] });
-  // A wrong choice later changes nothing.
-  assert.equal(now(first, leaves("Builder", "cat", "bath", "w3"))["gb/bath"][0].kind, "duck");
+test("each person has one in a city, a new choice moves it, and taking it home deletes it", async () => {
+  const { base, pets } = desk();
+  await leavePet(base, BUILDER, pet("gb/bath", "w1"), known); await leavePet(base, BUILDER, pet("us/boston", "w7", "pig"), known);
+  assert.deepEqual((await leavePet(base, BUILDER, pet("gb/bath", "w2", "cat"), known)).pets, { "gb/bath": [{ by: "Builder", kind: "cat", on: "w2" }], "us/boston": [{ by: "Builder", kind: "pig", on: "w7" }] });
+  await takeHome(base, ADDER, "gb/bath", known); assert.equal(pets().length, 2, "nobody takes home somebody else's");
+  assert.deepEqual((await takeHome(base, BUILDER, "gb/bath", known)).pets, { "us/boston": [{ by: "Builder", kind: "pig", on: "w7" }] });
+  assert.equal(pets().length, 1); assert.deepEqual(await takeHome(base, BUILDER, "../limits", known), { why: "wrong" });
+  assert.equal(await takeAway(base.store, "builder", "us/boston"), true); assert.equal(await takeAway(base.store, "builder", "us/boston"), false); assert.deepEqual(pets(), []);
 });
 
-test("its owner takes it home, and a maintainer takes it away", () => {
-  const first = leaves("Builder", "duck", "bath", "w1");
-  assert.deepEqual(now(first, leaves("Builder", "none", "bath", "start")), {});
-  assert.deepEqual(now({ ...first, state_reason: "not_planned" }), {}); assert.deepEqual(now({ ...first, state_reason: "duplicate" }), {});
-  assert.deepEqual(now({ ...first, state: "open", state_reason: null })["gb/bath"].length, 1);
-  // One that was taken away before doesn't come back, and a new one may.
-  assert.deepEqual(now(first, leaves("Builder", "cat", "bath", "w2", { state_reason: "not_planned" })), {});
-  assert.equal(now({ ...first, state_reason: "not_planned" }, leaves("Builder", "cat", "bath", "w2"))["gb/bath"][0].kind, "cat");
+test("a city has room for ten, and one where people come in", async () => {
+  const { base } = desk();
+  for (const [i, by] of people.entries()) assert.equal("pets" in await leavePet(base, person(by), pet("us/boston", `w${20 + i}`), known), i < MOST, by);
+  assert.equal(MOST, 10);
+  assert.ok("pets" in await leavePet(base, person(people[0]), pet("us/boston", "w20", "cat"), known), "somebody who is there can still change it");
+  await takeHome(base, person(people[0]), "us/boston", known); assert.ok("pets" in await leavePet(base, person(people[11]), pet("us/boston", "w31"), known));
+  await leavePet(base, ADDER, pet("gb/bath", "start"), known);
+  assert.deepEqual(await leavePet(base, SECOND, pet("gb/bath", "start", "pig"), known), { why: "taken" });
 });
 
-test("a city has room for ten, and one where people come in", () => {
-  const all = people.map((by, i) => leaves(by, "duck", "boston", `w${20 + i}`)), pets = now(...all)["us/boston"];
-  assert.equal(MOST, 10); assert.deepEqual(pets.map((p) => p.by), people.slice(0, 10));
-  // Somebody who is there can still move, and a free place goes to the next one who asks.
-  assert.equal(now(...all, leaves(people[0], "cat", "boston", "w20"))["us/boston"][0].kind, "cat");
-  assert.ok(now(...all, leaves(people[0], "none", "boston", "start"), leaves(people[11], "pig", "boston", "w31"))["us/boston"].some((p) => p.by === people[11]));
-  const start = now(leaves("Adder", "duck", "bath", "start"), leaves("Second", "pig", "bath", "start"))["gb/bath"];
-  assert.deepEqual(start, [{ by: "Adder", kind: "duck", on: "start" }]);
+test("of two people in the same moment, one gets the spot, and the other keeps what they had", async () => {
+  const { base, pets } = desk();
+  base.before = () => leavePet(base, ADDER, pet("gb/bath", "start"), known);
+  assert.deepEqual(await leavePet(base, SECOND, pet("gb/bath", "start", "pig"), known), { why: "taken" });
+  assert.equal(pets().length, 1); assert.deepEqual(petsFrom(await saved(base.store), known)["gb/bath"], [{ by: "Adder", kind: "duck", on: "start" }]);
+  // The same person in two tabs still has one.
+  base.before = () => leavePet(base, BUILDER, pet("gb/bath", "w1"), known);
+  await leavePet(base, BUILDER, pet("gb/bath", "w1", "cat"), known); assert.equal(pets().length, 2);
 });
 
-test("what people type into the form does no harm", () => {
-  for (const text of [null, "", "hello", body("duck", "../secrets", "w1"), body("duck", "bath", "w1); alert(1)"), body("<b>", "bath", "w1"), body("duck", "bath", "_No response_")]) assert.equal(choiceIn(text), null);
-  assert.deepEqual(choiceIn(body("Duck ", " BATH", "W1").replaceAll("\n", "\r\n")), { kind: "duck", place: "bath", on: "w1" });
-  assert.deepEqual(now(leaves("Builder", "constructor", "bath", "w1")), {});
+test("a pet goes when its building does, and nobody changes theirs more than 60 times in an hour", async () => {
+  const { base } = desk();
+  for (let i = 0; i < 60; i++) assert.ok("pets" in await leavePet(base, BUILDER, pet("gb/bath", "w1"), known));
+  assert.deepEqual(await leavePet(base, BUILDER, pet("gb/bath", "w1"), known), { why: "often" });
+  assert.deepEqual(petsFrom(await saved(base.store), { ...known, works: {} }), {});
 });
 
-test("the page fills in the form that is on GitHub, and never names a country", () => {
-  const form = readFileSync(new URL("../../.github/ISSUE_TEMPLATE/pet.yml", import.meta.url), "utf8"), url = new URL(formFor({ kind: "duck", place: "gb/bath", on: "w1", name: "Bath" })), q = url.searchParams;
-  assert.match(form, /labels: \[pet\]/); for (const id of ["pet", "place", "beside"]) assert.match(form, new RegExp(`id: ${id}\\n`));
-  const labels = [...form.matchAll(/label: (\w+)/g)].map((m) => m[1]); assert.deepEqual(labels, ["Pet", "City", "Beside"]);
-  assert.deepEqual(choiceIn(labels.map((l, i) => `### ${l}\n\n${q.get(["pet", "place", "beside"][i])}`).join("\n\n")), { kind: "duck", place: "bath", on: "w1" });
-  assert.equal(q.get("title"), "Pet: a duck in Bath"); assert.ok(!url.href.includes("gb"));
-  const home = new URL(formFor({ kind: null, place: "gb/bath", on: "", name: "Bath" })).searchParams; assert.equal(home.get("pet"), "none"); assert.ok(home.get("beside"));
-  for (const kind of KINDS) assert.ok(form.includes(kind), kind);
+test("what a page sends does no harm", () => {
+  for (const said of [null, undefined, "", 5, [], {}, pet("../secrets", "w1"), pet("gb/bath/x", "w1"), pet("gb/bath", "w1); alert(1)"), pet("gb/bath", "w1", "constructor"), pet(["gb/bath"], "w1")]) assert.equal(choiceIn(said), null);
+  assert.deepEqual(choiceIn({ ...pet("gb/bath", "w1"), by: "ada" }), pet("gb/bath", "w1"));
 });
 
-test("it reads every page of GitHub's list", async () => {
-  const asked = [], all = Array.from({ length: 130 }, () => leaves("Stranger", "duck", "bath", "w1")); all.push(leaves("Builder", "duck", "bath", "w1"));
-  const pets = await readPets(async (path) => { asked.push(path); const page = Number(new URLSearchParams(path.split("?")[1]).get("page")); return all.slice((page - 1) * 100, page * 100); }, known);
-  assert.equal(asked.length, 2); assert.match(asked[0], /labels=pet&state=all/); assert.equal(pets["gb/bath"].length, 1);
-  await assert.rejects(readPets(async () => all.slice(0, 100), known), /too many/, "half a list never replaces a whole one");
+test("only our own pages can ask, and only for whoever is signed in", () => {
+  const route = readFileSync(new URL("../src/app/api/pets/mine/route.ts", import.meta.url), "utf8");
+  assert.ok(route.indexOf("if (!ownPage(request)) return no(403)") < route.indexOf("sessionOf(request, app)")); assert.match(route, /if \(!who\) return no\(401\)/);
 });
 
 test("no pet stays at a private home, a bridge or where people pray, whichever of a building's files says so", () => {
   const place = { private: ["w1"], landmarks: [{ id: "w2", shape: [] }, { id: "w3" }] }, facts = { w4: { use: "church" }, w6: { name: "Tower" } };
   const files = [["buildings", { id: "w3", name: "Town Hall" }], ["buildings", { id: "w4", name: "St Mary" }], ["buildings", { id: "w5", name: "Hall" }], ["models", { building: "w5", name: "Wuhou Shrine" }], ["models", { building: "w6", name: "Canopy", open: true }], ["models", { building: "w7", name: "Old Crossing", road: {} }], ["businesses", { id: "chapel-cafe", name: "Chapel Cafe", building: "w8" }]].map(([kind, x]) => ({ kind, x }));
   assert.deepEqual([...calmIn(place, facts, files)].sort(), ["w1", "w2", "w4", "w5", "w6", "w7"]);
-});
-
-test("an issue gets its label even before the repository has one", () => {
-  const work = readFileSync(new URL("../../.github/workflows/pets.yml", import.meta.url), "utf8"), title = new URL(formFor({ kind: "duck", place: "gb/bath", on: "w1", name: "Bath" })).searchParams.get("title");
-  assert.ok(title.startsWith("Pet: ") && work.includes("startsWith(github.event.issue.title, 'Pet: ')")); assert.match(work, /gh label create pet/); assert.match(work, /--add-label pet/);
-  // Nothing that somebody wrote ever gets into a command.
-  assert.ok(!/run:[\s\S]*\$\{\{/.test(work.split("env:")[0].split("steps:")[1]));
 });
 
 test("a pet has ten different lines in every language, short enough for a phone", () => {
