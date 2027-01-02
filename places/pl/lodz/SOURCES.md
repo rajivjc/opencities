@@ -32,4 +32,8 @@ CityTilt is known in Poland as [Mapojazd](https://mapojazd.pl/). Each model refe
 - [Łódź Fabryczna](https://www.fbt.net.pl/portfolio/dworzec-nowa-lodz-fabryczna-w-lodzi/) station concept by SYSTRA, E. Oskroba, J. Wysocka and M. Nowakowska-Cicio.
 - [The former spinning mill's conversion to a hotel](https://architektura.muratorplus.pl/prezentacje/realizacje/hotel-andels-w-lodzi-aa-ve2B-eSQB-8Xmt.html) was designed by Wojciech Popławski and Andrzej Orliński of OP Architekten.
 
-Sources checked on 28 December 2026.
+## Contributed buildings
+
+- **Brama Miasta** (`buildings/w548317435.json`, south tower): shape and colors verified against [Kilińskiego 66a.jpg](https://commons.wikimedia.org/wiki/File:Kili%C5%84skiego_66a.jpg) by Panek, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), and [Łódź City Gate (south tower).jpg](https://commons.wikimedia.org/wiki/File:%C5%81%C3%B3d%C5%BA_City_Gate_(south_tower).jpg) by Mafo, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), both via Wikimedia Commons. Height from [Polish Wikipedia](https://pl.wikipedia.org/wiki/Brama_Miasta).
+
+Contributed-building sources checked on 2027-01-02. Earlier city sources were checked on 28 December 2026.
