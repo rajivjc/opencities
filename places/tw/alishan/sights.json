@@ -1,0 +1,12 @@
+{"source":"OpenStreetMap contributors and Wikidata","license":"ODbL","read":"2027-01-02",
+"sights":{
+"n4474731281":{"kind":"peak","name":"Shishan","at":[23.4734564,120.8560547],"elevation":2677,"wikidata":"Q31597719","names":{"zh":"石山"}},
+"n4381460215":{"kind":"peak","name":"Datashan","at":[23.5357311,120.8085319],"elevation":2663,"wikidata":"Q31596004","names":{"zh":"大塔山"}},
+"n2482542468":{"kind":"peak","name":"Dongshuishan","at":[23.4715677,120.8255691],"elevation":2611,"wikidata":"Q31597488","names":{"zh":"東水山"}},
+"n2482565190":{"kind":"peak","name":"Eryushan","at":[23.4749151,120.8323049],"elevation":2606,"wikidata":"Q31621292","names":{"zh":"自忠山"}},
+"n2482547113":{"kind":"peak","name":"Songshan","at":[23.5624391,120.8207299],"elevation":2550,"wikidata":"Q31597270","names":{"zh":"松山"}},
+"n2482567009":{"kind":"peak","name":"Zhushan","at":[23.5113009,120.8231939],"elevation":2491,"wikidata":"Q31604539","names":{"zh":"祝山"}},
+"n2482534330":{"kind":"peak","name":"Tashan","at":[23.5292671,120.7813089],"elevation":2482,"wikidata":"Q31596123","names":{"zh":"塔山"}},
+"n4344965156":{"kind":"peak","name":"Xiaotashan","at":[23.5298429,120.7717302],"elevation":2291,"wikidata":"Q31613997","names":{"zh":"小塔山"}},
+"n4381291442":{"kind":"peak","name":"Shengguanyinfeng","at":[23.5529975,120.755845],"elevation":1550,"wikidata":"Q31609447","names":{"zh":"聖觀音峰"}}
+}}

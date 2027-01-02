@@ -1,0 +1,177 @@
+{
+  "id": "tw/alishan",
+  "name": "Alishan",
+  "region": "Chiayi County",
+  "country": "Taiwan",
+  "names": {
+    "zh": {
+      "name": "阿里山",
+      "region": "嘉義縣"
+    },
+    "ja": {
+      "name": "阿里山",
+      "region": "嘉義県"
+    },
+    "ko": {
+      "name": "아리산",
+      "region": "자이현"
+    }
+  },
+  "kind": "park",
+  "center": [
+    23.515,
+    120.808
+  ],
+  "reach": 6000,
+  "population": null,
+  "populationSource": null,
+  "qualifies": "Alishan National Forest Recreation Area is a protected forest park in Taiwan.",
+  "osm": "relation/6996818",
+  "wikidata": "Q707585",
+  "style": "alishan",
+  "maintainers": [
+    "rajivjc"
+  ],
+  "photos": [
+    1200,
+    2760,
+    6300
+  ],
+  "photoSpots": {
+    "near": [
+      23.5145,
+      120.8125
+    ]
+  },
+  "counts": {
+    "mapped": 354,
+    "drawn": 354,
+    "recorded": 0,
+    "floors": 1,
+    "guessed": 353,
+    "sections": 6,
+    "bridges": 9,
+    "trees": 144199,
+    "mappedTrees": 149985
+  },
+  "relief": 1556,
+  "built": "2027-01-02",
+  "added": "2027-01-02",
+  "view": {
+    "at": [
+      23.514,
+      120.8125
+    ],
+    "facing": 105,
+    "distance": 1500,
+    "rise": 0.28
+  },
+  "walk": {
+    "at": [
+      23.510258,
+      120.804125
+    ],
+    "facing": 135
+  },
+  "landmarks": [
+    {
+      "id": "n2482567009",
+      "name": "Zhushan",
+      "wikidata": "Q31604539",
+      "names": {
+        "zh": "祝山",
+        "ja": "祝山"
+      }
+    },
+    {
+      "id": "w686462889",
+      "name": "Shouzhen Temple",
+      "wikidata": "Q50786826",
+      "names": {
+        "zh": "受鎮宮",
+        "ja": "受鎮宮"
+      },
+      "facing": 99
+    },
+    {
+      "id": "w344586161",
+      "name": "Alishan Station",
+      "wikidata": "Q11657986",
+      "names": {
+        "zh": "阿里山車站",
+        "fr": "Gare d'Alishan",
+        "ja": "阿里山駅",
+        "hi": "अलीशान स्टेशन"
+      },
+      "facing": 135
+    },
+    {
+      "id": "n4414801217",
+      "name": "Xianglin Sacred Tree",
+      "names": {
+        "zh": "香林神木",
+        "ja": "香林神木"
+      },
+      "facing": 225
+    },
+    {
+      "id": "w1275994139",
+      "name": "Sisters Ponds",
+      "wikidata": "Q75664125",
+      "names": {
+        "zh": "姊妹潭",
+        "ja": "姊妹潭"
+      },
+      "facing": 285
+    }
+  ],
+  "private": [
+    "w793440469",
+    "w1112507659"
+  ],
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights along the water"
+    },
+    {
+      "name": "內政部地政司 (Department of Land Administration, Ministry of the Interior), 2024 20 m digital terrain model, through Mapterhorn, edited by OpenCities",
+      "license": "Open Government Data License, version 1.0 (Taiwan)",
+      "url": "https://data.gov.tw/en/datasets/169807",
+      "used": "Ground heights"
+    },
+    {
+      "name": "Meta and World Resources Institute, Canopy Height Maps v2 (2026), source imagery © 2016 Vantor",
+      "short": "Meta & WRI CHMv2, imagery © 2016 Vantor",
+      "license": "CC BY 4.0",
+      "url": "https://registry.opendata.aws/dataforgood-fb-forestsv2/",
+      "used": "Where trees stand and how tall they are, estimated from canopy peaks"
+    },
+    {
+      "name": "Contains modified Copernicus Sentinel data 2024 and 2025",
+      "license": "Copernicus Sentinel data terms (free, full and open)",
+      "url": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "used": "Aerial photos"
+    },
+    {
+      "name": "rajivjc",
+      "license": "MIT",
+      "url": "https://github.com/william-wei-zhu/opencities/blob/main/site/scripts/art/alishan.mjs",
+      "used": "Shapes of the landmarks"
+    },
+    {
+      "name": "Photographers on Wikimedia Commons",
+      "license": "CC BY, CC BY-SA and others, listed for each photo",
+      "url": "https://github.com/william-wei-zhu/opencities/blob/main/places/tw/alishan/SOURCES.md",
+      "used": "Photos that the landmarks are drawn after"
+    }
+  ]
+}

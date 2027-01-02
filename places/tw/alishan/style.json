@@ -1,0 +1,39 @@
+{
+  "about": "Dark timber, brick and pale plaster under red, green and gray sheet-metal roofs, orange tiles on the temples, in a dark cedar and cypress forest under the gray ridges of Yushan.",
+  "front": {
+    "bay": 3.7,
+    "inset": 0.2,
+    "sill": 0.33,
+    "frame": -0.24,
+    "brick": 1.95
+  },
+  "walls": [
+    "#d8cfbf",
+    "#c9bba6",
+    "#8f7560",
+    "#bdb8ad",
+    "#d3c8b2",
+    "#9a7f68"
+  ],
+  "roofs": [
+    "#8d8b86",
+    "#77797a",
+    "#a5a199"
+  ],
+  "ground": "#7f8468",
+  "road": "#5f6164",
+  "green": "#456b3a",
+  "tiles": [
+    "#8a4a3c",
+    "#4f6b57",
+    "#6f7678",
+    "#9a5a42",
+    "#7c6658"
+  ],
+  "wild": "#33532f",
+  "rock": "#8b857a",
+  "clear": 45000,
+  "glass": 0.2,
+  "photo": 1,
+  "water": "#3d5f4a"
+}

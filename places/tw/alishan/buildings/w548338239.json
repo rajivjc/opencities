@@ -1,0 +1,114 @@
+{
+  "id": "w548338239",
+  "name": "沼平車站",
+  "by": "rajivjc",
+  "shapeSources": [
+    "https://commons.wikimedia.org/wiki/File:Zhaoping_Station_2023.jpg",
+    "https://commons.wikimedia.org/wiki/File:Zhaoping_Station_c._2024_01.jpg"
+  ],
+  "notes": "Zhaoping Station, a simple shape after two photos: a concrete ground floor, and above it a long timber hall under a gray metal roof with a raised ridge. All heights are estimates from the photos.",
+  "sections": [
+    {
+      "outline": [
+        [
+          23.514218,
+          120.81377
+        ],
+        [
+          23.514766,
+          120.814005
+        ],
+        [
+          23.514784,
+          120.813951
+        ],
+        [
+          23.514722,
+          120.813922
+        ],
+        [
+          23.514731,
+          120.813893
+        ],
+        [
+          23.514627,
+          120.813849
+        ],
+        [
+          23.514645,
+          120.8138
+        ],
+        [
+          23.514385,
+          120.813687
+        ],
+        [
+          23.514371,
+          120.813731
+        ],
+        [
+          23.51425,
+          120.813682
+        ]
+      ],
+      "top": 3.4,
+      "wall": "#9a958b",
+      "roofColor": "#8f8a80",
+      "windows": "none"
+    },
+    {
+      "outline": [
+        [
+          23.514302,
+          120.813806
+        ],
+        [
+          23.514712,
+          120.813982
+        ],
+        [
+          23.514754,
+          120.813863
+        ],
+        [
+          23.514345,
+          120.813688
+        ]
+      ],
+      "base": 3.4,
+      "top": 10,
+      "roof": "gable",
+      "roofHeight": 2.6,
+      "wall": "#94653f",
+      "roofColor": "#6f7376",
+      "windows": "bands"
+    },
+    {
+      "outline": [
+        [
+          23.514391,
+          120.8138
+        ],
+        [
+          23.514667,
+          120.813918
+        ],
+        [
+          23.514682,
+          120.813877
+        ],
+        [
+          23.514406,
+          120.813759
+        ]
+      ],
+      "base": 8.9,
+      "top": 11,
+      "roof": "gable",
+      "roofHeight": 0.9,
+      "wall": "#7d5535",
+      "roofColor": "#6f7376",
+      "windows": "none"
+    }
+  ]
+}

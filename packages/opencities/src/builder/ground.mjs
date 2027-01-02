@@ -511,6 +511,12 @@ export const PHOTOS = {
     at: satellite(["S2A_MSIL2A_20250416T023131_R046_T51QTG_20250416T070916"], { range: "1000,5000", gamma: 1.75 }),
     source: { name: "Contains modified Copernicus Sentinel data 2025", license: "Copernicus Sentinel data terms (free, full and open)", url: "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice" },
   },
+  // Only around Alishan. On April 16, 2025 there were no clouds, and the sun stood high enough to light every slope. Only the far south, past the map's edge, is from April 4, 2024.
+  alishan: {
+    country: "tw", area: [23.43, 120.72, 23.6, 120.89], roads: { strength: 1 },
+    at: satellite(["S2B_MSIL2A_20240404T022529_R046_T51QTF_20240404T064142", "S2A_MSIL2A_20250416T023131_R046_T51QTG_20250416T070916"], { range: "1000,5000", gamma: 1.35 }),
+    source: { name: "Contains modified Copernicus Sentinel data 2024 and 2025", license: "Copernicus Sentinel data terms (free, full and open)", url: "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice" },
+  },
   // Only around Jiufen. April 29, 2024 had no clouds here, and the hills were green after the winter's rain.
   jiufen: {
     country: "tw", area: [25.05, 121.77, 25.17, 121.92], roads: { strength: 1, pathColor: "#a29d94", pathStrength: 0.9 },

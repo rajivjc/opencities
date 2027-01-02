@@ -1,0 +1,47 @@
+{
+  "id": "r19040352",
+  "name": "商業區",
+  "by": "rajivjc",
+  "shapeSources": [
+    "https://commons.wikimedia.org/wiki/File:阿里山受鎮宮與香林服務區.jpg"
+  ],
+  "notes": "The food hall beside Shouzhen Temple. The photo shows two floors with pale walls and a dark roof. Its height is an estimate from the photo.",
+  "sections": [
+    {
+      "outline": [
+        [
+          23.517655,
+          120.810283
+        ],
+        [
+          23.517677,
+          120.810317
+        ],
+        [
+          23.517933,
+          120.810067
+        ],
+        [
+          23.518095,
+          120.810263
+        ],
+        [
+          23.51818,
+          120.810175
+        ],
+        [
+          23.517942,
+          120.809881
+        ],
+        [
+          23.517596,
+          120.810219
+        ]
+      ],
+      "top": 8,
+      "wall": "#e4e0d6",
+      "roofColor": "#4b4a48",
+      "windows": "auto"
+    }
+  ]
+}
