@@ -146,7 +146,11 @@ export function sinkSea(beyond, low, onLand, level = false) {
 
 /** Takes out single wrong heights, such as 884 m on the flat coast across from Edinburgh. No real peak stands 400 m above all the ground a step away from it. */
 export function noSpikes(up, across) {
-  return up.map((v, k) => { const c = k % across, around = [-1, 0, 1].flatMap((j) => [-1, 0, 1].map((i) => (i || j) && c + i >= 0 && c + i < across ? up[k + j * across + i] : undefined)).filter((n) => n !== undefined); return v > Math.max(...around) + 400 ? around.sort((a, b) => a - b)[around.length >> 1] : v; });
+  const near = (k) => { const c = k % across; return [-1, 0, 1].flatMap((j) => [-1, 0, 1].map((i) => (i || j) && c + i >= 0 && c + i < across && up[k + j * across + i] !== undefined ? k + j * across + i : -1)).filter((n) => n >= 0); };
+  const middle = (k) => { const around = near(k).map((n) => up[n]).sort((a, b) => a - b); return around[around.length >> 1]; };
+  // A hole far below the sea in dry land, such as -599 m beside Ninh Binh, with false peaks around it.
+  const hole = (k) => up[k] < -100 && near(k).every((n) => up[n] > -50), bad = new Set(up.flatMap((v, k) => (v < -100 && hole(k) ? [k, ...near(k).filter((n) => up[n] > middle(n) + 60)] : [])));
+  return up.map((v, k) => (bad.has(k) || v > Math.max(...near(k).map((n) => up[n])) + 400 ? middle(k) : v));
 }
 
 /** The country around a mountain map, seen but never visited: coarse heights that line up with the map's edge, above the same `low`. */
@@ -517,6 +521,12 @@ export const PHOTOS = {
     paths: jiufenLanes, pathsSource: { name: "OpenStreetMap contributors", license: "ODbL-1.0", url: "https://www.openstreetmap.org/copyright", used: "Lanes and steps painted into the satellite photo" },
     read: async (box, size) => softRoofs(await getBytes(satellite(["S2A_MSIL2A_20240429T022531_R046_T51RUH_20240429T062258"], { range: "1000,9000", gamma: 2.2 })(box, size)[0], { timeout: 90_000 })),
     source: { name: "Contains modified Copernicus Sentinel data 2024", license: "Copernicus Sentinel data terms (free, full and open)", url: "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice" },
+  },
+  // Only around Ninh Binh. On June 1, 2025 no cloud stood over the map, the rice was green and the valleys between the peaks were full of water.
+  ninhBinh: {
+    country: "vn", area: [20.16, 105.82, 20.33, 105.99], roads: { strength: 1 },
+    at: satellite(["S2C_MSIL2A_20250601T032601_R018_T48QWH_20250601T074819"], { range: "1000,4600", gamma: 1.5 }),
+    source: { name: "Contains modified Copernicus Sentinel data 2025", license: "Copernicus Sentinel data terms (free, full and open)", url: "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice" },
   },
   // Only around Exmoor. June 23, 2020 had no clouds, the fields were green and the heather was dark. In a dry August the fields are brown.
   exmoor: {

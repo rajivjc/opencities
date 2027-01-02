@@ -1,0 +1,38 @@
+{
+ "id": "w1204188516",
+ "name": "Side hall of Bich Dong Pagoda",
+ "by": "rajivjc",
+ "shapeSources": [
+  "https://www.openstreetmap.org/way/1204188516",
+  "https://commons.wikimedia.org/wiki/File:Bich_Dong1_tango7174.JPG"
+ ],
+ "notes": "A low hall with one floor beside the lower hall. The outline is OpenStreetMap's. The height and the colors are estimated, because satellites measured the trees and the cliff over it.",
+ "sections": [
+  {
+   "outline": [
+    [
+     20.217517,
+     105.915515
+    ],
+    [
+     20.21739,
+     105.915513
+    ],
+    [
+     20.217389,
+     105.915608
+    ],
+    [
+     20.217516,
+     105.91561
+    ]
+   ],
+   "top": 5.2,
+   "roof": "gable",
+   "roofHeight": 2.2,
+   "wall": "#e6dcc0",
+   "windows": "separate",
+   "roofColor": "#a4523e"
+  }
+ ]
+}

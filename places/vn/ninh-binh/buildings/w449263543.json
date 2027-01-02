@@ -1,0 +1,119 @@
+{
+ "id": "w449263543",
+ "name": "The Buddha Sakyamuni Hall - Buddha Dharma Lord Temple",
+ "by": "rajivjc",
+ "facts": {
+  "height": {
+   "value": 30,
+   "source": "https://vnexpress.net/cam-nang-du-lich-chua-bai-dinh-4833152.html",
+   "checked": "2027-01-02"
+  }
+ },
+ "shapeSources": [
+  "https://www.openstreetmap.org/way/449263543"
+ ],
+ "notes": "A simple shape of a recent hall: two roofs over the outline from OpenStreetMap. How the height is shared between them, and the colors, are estimated.",
+ "sections": [
+  {
+   "outline": [
+    [
+     20.275825,
+     105.865493
+    ],
+    [
+     20.27564,
+     105.865895
+    ],
+    [
+     20.276015,
+     105.866092
+    ],
+    [
+     20.276201,
+     105.86569
+    ]
+   ],
+   "top": 9,
+   "wall": "#6b4a35",
+   "windows": "separate"
+  },
+  {
+   "outline": [
+    [
+     20.275817,
+     105.865468
+    ],
+    [
+     20.275616,
+     105.865904
+    ],
+    [
+     20.276024,
+     105.866118
+    ],
+    [
+     20.276225,
+     105.865681
+    ]
+   ],
+   "base": 9,
+   "top": 16,
+   "roof": "pointed",
+   "roofHeight": 6.7,
+   "wall": "#4f4238",
+   "windows": "none",
+   "roofColor": "#4f4238"
+  },
+  {
+   "outline": [
+    [
+     20.275858,
+     105.865596
+    ],
+    [
+     20.275736,
+     105.86586
+    ],
+    [
+     20.275983,
+     105.865989
+    ],
+    [
+     20.276105,
+     105.865725
+    ]
+   ],
+   "base": 12.5,
+   "top": 20,
+   "wall": "#6b4a35",
+   "windows": "bands"
+  },
+  {
+   "outline": [
+    [
+     20.27585,
+     105.86557
+    ],
+    [
+     20.275712,
+     105.865869
+    ],
+    [
+     20.275991,
+     105.866015
+    ],
+    [
+     20.276129,
+     105.865716
+    ]
+   ],
+   "base": 20,
+   "top": 30,
+   "roof": "gable",
+   "roofHeight": 9.7,
+   "wall": "#4f4238",
+   "windows": "none",
+   "roofColor": "#4f4238"
+  }
+ ]
+}

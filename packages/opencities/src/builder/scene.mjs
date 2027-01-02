@@ -10,7 +10,7 @@ import { arcadesIn, drawsPaths, everyTreeIn, joinsHouses, lawnsIn, mostCanopyIn,
 import { lighterBlocks } from "./records.mjs";
 import { lighter } from "./blocks.mjs";
 import { floodedIn, roofedIn, saltIn } from "./records.mjs";
-import { clearsWalls } from "./records.mjs";
+import { clearsWalls, gladesIn, keepsIn } from "./records.mjs";
 import { greeneryIn } from "./records.mjs";
 import { curbsTreesIn } from "./records.mjs";
 import { keepOffRoads } from "./curbs.mjs";
@@ -797,6 +797,10 @@ export function buildScene({ center, reach, kind, map, hills = null, bridges = [
   }
   if (curbsTreesIn(center)) trees = keepOffRoads(trees, roads, decks, [...found, ...blocks]);
   if (clearsWalls(center)) trees = trees.filter((q) => !besideWall(q, up));
+  const glades = gladesIn(center).map(([lat, lon, r]) => [...p.to({ lat, lon }), r * 2]);
+  if (glades.length) trees = trees.filter(([x, y]) => !glades.some(([a, b, r]) => Math.hypot(x - a, y - b) < r));
+  const stays = keepsIn(center);
+  if (stays) trees = trees.filter((q) => stays(q, up));
   const list = new Int16Array(trees.length * 3);
   const palms = palmsIn(center);
   if (palms) trees = trees.map(([x, y, t, shape], i) => { const q = p.from([x, y]); return [x, y, t, shape || (roll(i, 9) < palms(q.lat, q.lon) ? PALM : shape)]; });

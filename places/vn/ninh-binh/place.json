@@ -1,0 +1,322 @@
+{
+  "id": "vn/ninh-binh",
+  "name": "Ninh Binh",
+  "region": "Ninh Bình Province",
+  "country": "Vietnam",
+  "names": {
+    "zh": {
+      "name": "宁平",
+      "region": "宁平省"
+    },
+    "es": {
+      "name": "Ninh Bình",
+      "region": "Tỉnh Ninh Bình"
+    },
+    "fr": {
+      "name": "Ninh Bình",
+      "region": "Province de Ninh Bình"
+    },
+    "ja": {
+      "name": "ニンビン",
+      "region": "ニンビン"
+    },
+    "de": {
+      "name": "Ninh Bình",
+      "region": "Tỉnh Ninh Bình"
+    },
+    "pt": {
+      "name": "Ninh Bình",
+      "region": "Tỉnh Ninh Bình"
+    },
+    "it": {
+      "name": "Ninh Bình",
+      "region": "Tỉnh Ninh Bình"
+    },
+    "ko": {
+      "name": "닌빈",
+      "region": "닌빈성"
+    },
+    "hi": {
+      "name": "निन्ह बिन्ह",
+      "region": "Tỉnh Ninh Bình"
+    },
+    "pl": {
+      "name": "Ninh Bình",
+      "region": "Tỉnh Ninh Bình"
+    },
+    "ru": {
+      "name": "Ниньбинь",
+      "region": "Ниньбинь"
+    },
+    "he": {
+      "name": "נין בין",
+      "region": "Tỉnh Ninh Bình"
+    },
+    "fi": {
+      "name": "Ninh Bình",
+      "region": "Tỉnh Ninh Bình"
+    },
+    "ar": {
+      "name": "نينه بينه",
+      "region": "Tỉnh Ninh Bình"
+    },
+    "id": {
+      "name": "Ninh Bình",
+      "region": "Tỉnh Ninh Bình"
+    },
+    "tr": {
+      "name": "Ninh Bình",
+      "region": "Tỉnh Ninh Bình"
+    },
+    "vi": {
+      "name": "Ninh Bình",
+      "region": "Tỉnh Ninh Bình"
+    },
+    "ne": {
+      "name": "निन्ह बिन्ह",
+      "region": "Tỉnh Ninh Bình"
+    },
+    "th": {
+      "name": "นิญบิ่ญ",
+      "region": "Tỉnh Ninh Bình"
+    }
+  },
+  "kind": "city",
+  "center": [
+    20.245,
+    105.908
+  ],
+  "reach": 6000,
+  "population": 148406,
+  "populationSource": "https://www.openstreetmap.org/relation/19539208",
+  "qualifies": "Ninh Binh has about 148,406 people.",
+  "osm": "relation/19539208",
+  "wikidata": "Q131417547",
+  "within": null,
+  "alone": {
+    "source": "https://www.openstreetmap.org/relation/19539208",
+    "checked": "2027-01-02"
+  },
+  "style": "ninh-binh",
+  "maintainers": [
+    "rajivjc"
+  ],
+  "photos": [
+    1200,
+    2760,
+    6300
+  ],
+  "photoSpots": {
+    "near": [
+      20.22,
+      105.934
+    ],
+    "mid": [
+      20.251,
+      105.912
+    ]
+  },
+  "counts": {
+    "mapped": 3661,
+    "drawn": 3661,
+    "recorded": 3105,
+    "floors": 27,
+    "guessed": 529,
+    "sections": 15,
+    "bridges": 48,
+    "trees": 63515,
+    "mappedTrees": 2,
+    "joined": 56998,
+    "blocks": 33058
+  },
+  "relief": 129,
+  "built": "2027-01-02",
+  "added": "2027-01-02",
+  "view": {
+    "at": [
+      20.2242,
+      105.9328
+    ],
+    "facing": 345,
+    "distance": 1050,
+    "rise": 0.27
+  },
+  "walk": {
+    "at": [
+      20.248818,
+      105.916095
+    ],
+    "facing": 270
+  },
+  "rock": {
+    "kind": "karst",
+    "color": "#a8a59b",
+    "source": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/records?where=id_no=1438",
+    "checked": "2027-01-02"
+  },
+  "woods": [
+    {
+      "mix": {
+        "Ficus": 0.5,
+        "Celtis": 0.5
+      },
+      "source": "https://whc.unesco.org/uploads/nominations/1438.pdf",
+      "checked": "2027-01-02"
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "n4414745082",
+      "name": "Trang An",
+      "wikidata": "Q10810559",
+      "names": {
+        "zh": "长安名胜群",
+        "fr": "Complexe paysager de Trang An",
+        "ja": "チャンアンの景観関連遺産",
+        "de": "Landschaftskomplex Tràng An",
+        "pt": "Tràng An",
+        "it": "Tràng An",
+        "ko": "짱안 경관 단지",
+        "pl": "Zespół krajobrazowy Tràng An",
+        "ru": "Ландшафтный комплекс Чанган",
+        "he": "טראנג אן",
+        "fi": "Tràng An",
+        "tr": "Trang An",
+        "vi": "Quần thể Danh thắng Tràng An",
+        "ne": "ट्राङ एन परिदृश्य परिसर",
+        "th": "แหล่งภูมิทัศน์จ่างอาน"
+      }
+    },
+    {
+      "id": "n4567308091",
+      "name": "Tam Coc",
+      "wikidata": "Q1406000",
+      "names": {
+        "zh": "三谷碧洞",
+        "es": "Tam Cốc-Bích Động",
+        "fr": "Tam Cốc - Bích Động",
+        "ja": "タムコック＝ビックドン",
+        "de": "Tam cốc bích động",
+        "ko": "땀꼭-빅동",
+        "vi": "Tam Cốc - Bích Động",
+        "th": "ตามก๊ก-บิ๊กด่ง"
+      }
+    },
+    {
+      "id": "n937741359",
+      "name": "Hang Mua",
+      "wikidata": "Q65172044",
+      "shape": [
+        {
+          "ends": [
+            [
+              20.22937,
+              105.9338
+            ],
+            [
+              20.22963,
+              105.9338
+            ]
+          ],
+          "width": 30,
+          "low": 72,
+          "high": 96
+        }
+      ],
+      "names": {
+        "vi": "Hang Múa"
+      }
+    },
+    {
+      "id": "w772041809",
+      "name": "Hoa Lu",
+      "wikidata": "Q2421186",
+      "names": {
+        "zh": "华闾古都",
+        "es": "La antigua capital de Hoa Lư",
+        "fr": "Hoa Lu",
+        "ja": "古都ホアルー",
+        "pt": "Hoa Lu",
+        "it": "Hoa Lu",
+        "ko": "고도 호아르",
+        "ru": "Древняя столица Хоалы",
+        "id": "Hoa lu",
+        "tr": "Hoa Lư",
+        "vi": "Cố đô Hoa Lư"
+      }
+    },
+    {
+      "id": "w1204188515",
+      "name": "Bich Dong Pagoda",
+      "wikidata": "Q10748377",
+      "names": {
+        "zh": "碧峒寺",
+        "vi": "Chùa Bích Động"
+      }
+    }
+  ],
+  "unfinished": [
+    {
+      "id": "w1460260684",
+      "why": "OpenStreetMap puts this small restaurant about 90 m up on a rock wall, without a path, so its spot there must be wrong",
+      "source": "https://www.openstreetmap.org/way/1460260684",
+      "checked": "2027-01-02"
+    }
+  ],
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights along the water"
+    },
+    {
+      "name": "Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA; all rights reserved. Edited by OpenCities",
+      "license": "Copernicus DEM license (free, full and open, with the source named)",
+      "url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "used": "Ground heights of the fields and valleys. The peaks come from the terrain tiles"
+    },
+    {
+      "name": "Overture Maps Foundation, from Microsoft Global ML Building Footprints and Google Open Buildings",
+      "license": "ODbL-1.0 (Microsoft); CC BY 4.0, also offered under ODbL-1.0 (Google)",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "used": "Houses that OpenStreetMap doesn't have"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal (2023)",
+      "license": "CC BY 4.0, also offered under ODbL-1.0",
+      "url": "https://sites.research.google/gr/open-buildings/temporal/",
+      "used": "Heights that nobody recorded"
+    },
+    {
+      "name": "ESA WorldCover project / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium, edited by OpenCities",
+      "license": "CC BY 4.0",
+      "url": "https://esa-worldcover.org/en/data-access",
+      "used": "Forest and mangroves that OpenStreetMap doesn't have"
+    },
+    {
+      "name": "Contains modified Copernicus Sentinel data 2025",
+      "license": "Copernicus Sentinel data terms",
+      "url": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "used": "How wide the rivers are that OpenStreetMap has only as lines, measured by OpenCities"
+    },
+    {
+      "name": "rajivjc",
+      "license": "MIT",
+      "url": "https://github.com/rajivjc/opencities",
+      "used": "Shapes of the King Dinh temple, its gates and pillars, Bich Dong Pagoda and the rowing boats"
+    },
+    {
+      "name": "Contains modified Copernicus Sentinel data 2025",
+      "license": "Copernicus Sentinel data terms (free, full and open)",
+      "url": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "used": "Aerial photos"
+    }
+  ]
+}

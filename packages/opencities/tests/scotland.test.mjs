@@ -50,6 +50,10 @@ test("one wrong height is taken out, and a real hill stays", () => {
   assert.deepEqual(noSpikes(flat(12, 884), 5), flat(12, 10));
   assert.deepEqual(noSpikes(flat(0, 884), 5), flat(0, 10));
   assert.deepEqual(noSpikes(flat(12, 250), 5), flat(12, 250));
+  const hole = flat(12, -599);
+  hole[11] = 292;
+  assert.deepEqual(noSpikes(hole, 5), flat(12, 10));
+  assert.deepEqual(noSpikes(flat(12, -90), 5), flat(12, -90));
 });
 
 test("where the scan holds every tree, none are made up for a wood, and none stand on a railway", () => {

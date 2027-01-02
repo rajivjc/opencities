@@ -1,0 +1,12 @@
+{
+  "about": "Cream, yellow and white plaster houses stained by the rains, under red tile and rust-red, blue and gray metal roofs, between green rice fields and gray limestone peaks. Typical and not measured.",
+  "walls": ["#e8dfc9", "#dcc99a", "#eeeae0", "#cfc8b8", "#d9bfa3", "#c6cfc9"],
+  "roofs": ["#aba79d", "#93908a", "#c2beb3"],
+  "ground": "#a59c84",
+  "road": "#68696a",
+  "green": "#557f3c",
+  "tiles": ["#a1553f", "#8f5645", "#8d9091", "#b3694b", "#6f8796"],
+  "pitched": 0.5,
+  "wild": "#4d6f3b",
+  "glass": 0.3
+}

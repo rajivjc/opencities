@@ -186,7 +186,7 @@ async function create(query) {
   // People look at a landmark's surroundings too, so its woods stay full.
   if (looked.length) looked.push(...models.flatMap((m) => (m.at ? [m.at] : [])));
   const park = place.kind === "park", mountains = park || hasMountains(center), aerial = photosAt(place.code, center);
-  const known = await cityGround(center, box, say, map.ground.filter((e) => e.tags?.highway)).catch((e) => (say(`The country's own ground heights couldn't be read, so coarser ones are used: ${e.message}`), null)), surveyor = (known || settles(center)) && groundCredit(center);
+  const known = await cityGround(center, box, say, map.ground.filter((e) => e.tags?.highway), map.ground).catch((e) => (say(`The country's own ground heights couldn't be read, so coarser ones are used: ${e.message}`), null)), surveyor = (known || settles(center)) && groundCredit(center);
   const { cityWoods } = await import("../src/builder/records.mjs");
   const forest = await cityWoods(center, box, say, known).catch((e) => (say(`Woods that the map lacks couldn't be read: ${e.message}`), null));
   if (forest) map.ground.push(...forest.ways);

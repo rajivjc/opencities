@@ -213,6 +213,10 @@ export const comparesKinds = (center) => Boolean(cityAt(center)?.towers);
 
 /** Whether trees also keep clear of the edges of rock walls. On a height every 10 m, a tree on the brink of a tall cliff would throw its shadow far up into the sky. */
 export const clearsWalls = (center) => Boolean(cityAt(center)?.clearWalls);
+/** Spots that a city keeps free of trees inside a wood, such as a temple's court, as [latitude, longitude, meters]. */
+export const gladesIn = (center) => cityAt(center)?.glades ?? [];
+/** Which trees a city keeps, from a tree's `[east, north, height]` and the ground's height at a spot, or undefined when it keeps them all. */
+export const keepsIn = (center) => cityAt(center)?.keeps;
 
 /** The satellite picture that shows how green a city without open aerial photos is, or undefined. */
 export const greeneryIn = (center) => cityAt(center)?.greenery;
@@ -252,8 +256,8 @@ export const lakeShoreIn = (center) => cityAt(center)?.lakeShore;
 /** Heights of surveyed sections of elevated roads, by OpenStreetMap way. */
 export const roadSurveyIn = (center, projection, low) => cityAt(center)?.roadSurvey?.(projection, low);
 
-/** The bare ground's height, where a city publishes it. Satellite heights include the tops of tall buildings, which look like hills. */
-export async function cityGround(center, box, say, ways) { return (await cityAt(center)?.ground?.(box, say, ways)) ?? null; }
+/** The bare ground's height, where a city publishes it. Satellite heights include the tops of tall buildings, which look like hills. `ways` are the streets, and `all` is everything the map has on the ground, for a place whose water must lie level. */
+export async function cityGround(center, box, say, ways, all) { return (await cityAt(center)?.ground?.(box, say, ways, all)) ?? null; }
 /** Measured heights of the roads on a city's bridges, as an answer for a point in meters east and north, in meters above the map's zero. Undefined where nobody measured them. `low` is how high that zero is above the sea. A city whose scan can also see a gap or the road above marks its answer with `doubt`, so only a height that fits its neighbors is kept. The answer is told what height was expected there, which helps where a scan also shows roofs. */
 export async function cityBridges(center, box, p, low, say) {
   const at = await cityAt(center)?.bridges?.(box, say);

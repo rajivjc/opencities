@@ -1,0 +1,170 @@
+{
+ "id": "w449263547",
+ "name": "The Three Periods Hall and Temple",
+ "by": "rajivjc",
+ "facts": {
+  "height": {
+   "value": 34,
+   "source": "https://vnexpress.net/cam-nang-du-lich-chua-bai-dinh-4833152.html",
+   "checked": "2027-01-02"
+  }
+ },
+ "shapeSources": [
+  "https://www.openstreetmap.org/way/449263547"
+ ],
+ "notes": "A simple shape of a recent hall: three roofs over the outline from OpenStreetMap. How the height is shared between them, and the colors, are estimated.",
+ "sections": [
+  {
+   "outline": [
+    [
+     20.2739,
+     105.865034
+    ],
+    [
+     20.274141,
+     105.864537
+    ],
+    [
+     20.27381,
+     105.864355
+    ],
+    [
+     20.273569,
+     105.864852
+    ]
+   ],
+   "top": 7,
+   "wall": "#6b4a35",
+   "windows": "separate"
+  },
+  {
+   "outline": [
+    [
+     20.273908,
+     105.86506
+    ],
+    [
+     20.274165,
+     105.864529
+    ],
+    [
+     20.273802,
+     105.864329
+    ],
+    [
+     20.273545,
+     105.86486
+    ]
+   ],
+   "base": 7,
+   "top": 13,
+   "roof": "pointed",
+   "roofHeight": 5.7,
+   "wall": "#4f4238",
+   "windows": "none",
+   "roofColor": "#4f4238"
+  },
+  {
+   "outline": [
+    [
+     20.273873,
+     105.864944
+    ],
+    [
+     20.274056,
+     105.864566
+    ],
+    [
+     20.273837,
+     105.864445
+    ],
+    [
+     20.273654,
+     105.864823
+    ]
+   ],
+   "base": 10.0,
+   "top": 17,
+   "wall": "#6b4a35",
+   "windows": "bands"
+  },
+  {
+   "outline": [
+    [
+     20.273881,
+     105.864969
+    ],
+    [
+     20.27408,
+     105.864558
+    ],
+    [
+     20.273829,
+     105.864419
+    ],
+    [
+     20.273629,
+     105.864831
+    ]
+   ],
+   "base": 17,
+   "top": 23,
+   "roof": "pointed",
+   "roofHeight": 5.7,
+   "wall": "#4f4238",
+   "windows": "none",
+   "roofColor": "#4f4238"
+  },
+  {
+   "outline": [
+    [
+     20.273846,
+     105.864853
+    ],
+    [
+     20.273971,
+     105.864595
+    ],
+    [
+     20.273864,
+     105.864535
+    ],
+    [
+     20.273738,
+     105.864794
+    ]
+   ],
+   "base": 20.0,
+   "top": 26,
+   "wall": "#6b4a35",
+   "windows": "bands"
+  },
+  {
+   "outline": [
+    [
+     20.273854,
+     105.864879
+    ],
+    [
+     20.273995,
+     105.864586
+    ],
+    [
+     20.273856,
+     105.86451
+    ],
+    [
+     20.273714,
+     105.864802
+    ]
+   ],
+   "base": 26,
+   "top": 34,
+   "roof": "gable",
+   "roofHeight": 7.7,
+   "wall": "#4f4238",
+   "windows": "none",
+   "roofColor": "#4f4238"
+  }
+ ]
+}
