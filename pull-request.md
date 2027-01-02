@@ -50,7 +50,7 @@ The 38 photos are openly licensed ones from Wikimedia Commons, 18 under CC BY an
 
 ## Checks
 
-- [x] My branch is on `main` of today (8d8013eb2). `npm run check` for every place, `npm run neighbors` and `npm test` pass on it: 3,803 tests. I changed no limit or check to get there
+- [x] My branch is on `main` of today (d265e9c10). `npm run check` for every place, `npm run neighbors` and `npm test` pass on it: 3,866 tests. I changed no limit or check to get there
 - [x] I read every new name on buildings and shops, and took out two old houses that carry a family's name, to be safe
 - [x] I walked it in Chrome: the pagodas, both passages, the footbridges, the lighthouse, the consulate, the old station, the museum and Pier-2, then the whole tour, and a look at night. That was one version earlier. Since then I moved the spot where walking starts about 5 m, because it was over the water, and added names and the newest `main`. A script also walked every mapped stair and pier
 - [x] Nothing was copied or traced from Google, Apple, Bing, Yelp or Tripadvisor
