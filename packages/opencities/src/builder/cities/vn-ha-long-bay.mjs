@@ -8,7 +8,7 @@ import { overturePieces } from "../overture.mjs";
 import { unmapped } from "../rio.mjs";
 import { DAY, hang } from "../shade.mjs";
 
-const { land, isles, beaches } = JSON.parse(readFileSync(new URL("./data/vn-ha-long-bay.json", import.meta.url), "utf8"));
+const { land, isles, beaches, off } = JSON.parse(readFileSync(new URL("./data/vn-ha-long-bay.json", import.meta.url), "utf8"));
 const HOME = [20.89, 107.06], KX = METERS * Math.cos((HOME[0] * Math.PI) / 180);
 const spot = (lat, lon) => [(lon - HOME[1]) * KX, (lat - HOME[0]) * METERS];
 /** A packed outline, hundred-thousandths of a degree as changes from corner to corner, in meters east and north of `HOME`. */
@@ -62,8 +62,9 @@ const finer = { spots: TOWERS, cuts: 5, rough: 1.2, most: 14000, async read(cent
 
 const BOX = [20.79, 106.95, 20.99, 107.17];
 const middle = (ring) => [ring.reduce((s, q) => s + q[0], 0) / ring.length, ring.reduce((s, q) => s + q[1], 0) / ring.length];
-/** Overture takes boats and floating houses for houses too, so only those on the mainland and Tuan Chau count. */
-const ashore = ({ ring }) => { const [lon, lat] = middle(ring); return onMain(spot(lat, lon)); };
+/** Overture takes boats and floating houses for houses too, so only those on the mainland and Tuan Chau count. `off` has the middles of houses that it puts on a road or in the water. */
+const key = (lat, lon) => `${Math.round((lat - 20) * 1e6)},${Math.round((lon - 106) * 1e6)}`, OFF = new Set(Array.from({ length: off.length / 2 }, (_, i) => `${off[2 * i]},${off[2 * i + 1]}`));
+const ashore = ({ ring }) => { const [lon, lat] = middle(ring); return !OFF.has(key(lat, lon)) && onMain(spot(lat, lon)); };
 
 /** Forest from ESA WorldCover on the mainland and the large islands, and bushes on all small ones, which are too small for it. */
 async function woods(box, say, rock) {
@@ -71,22 +72,19 @@ async function woods(box, say, rock) {
   return [...(await woodsFrom(box, say, rock)), ...small];
 }
 
-/** Where people look at the islands from, so the trees there stand closest: Ti Top, and the harbor of the caves. */
-const EYES = [spot(20.8591, 107.0803), spot(20.9113, 107.0183)];
-/** Only low trees and bushes hold on to this rock, as openly licensed photos show, also where it is too steep for the map's usual woods. So the small islands get their own, and those on the large ones are made lower. None may throw a shadow past a cliff. */
+/** Where people look at the islands from, so the trees there stand closest: Ti Top, Sung Sot Cave, and the harbor of the other caves. */
+const EYES = [spot(20.8591, 107.0803), spot(20.844, 107.0908), spot(20.9118, 107.0183)];
+/** Only low trees and bushes hold on to this rock, as openly licensed photos show, also where it is too steep for the map's usual woods. So the islands get their own in place of those. None may throw a shadow past a cliff. */
 function regrow(trees, up, to) {
   const land = ([x, y]) => up([2 * x, 2 * y]), home = spot(...to([0, 0])), calm = (q, tall) => hang(q, tall, land, land, DAY, 0) < 1.8;
-  const kept = trees.flatMap(([x, y, tall, shape]) => {
-    const p = spot(...to([x, y])), isle = ISLES.find((s) => near(p, s) && inside(p, s.ring));
-    if (isle && isle.deep < WIDE) return [];
-    const now = isle ? tall * 0.55 : tall;
-    return !isle || calm([x / 2, y / 2], now) ? [[x, y, now, shape]] : [];
-  }), low = [];
+  const kept = trees.filter(([x, y]) => { const p = spot(...to([x, y])); return !ISLES.some((s) => near(p, s) && inside(p, s.ring)); }), low = [];
   for (const isle of ISLES) {
-    if (isle.deep < 5 || isle.deep >= WIDE) continue;
-    const [x0, y0, x1, y1] = isle.box, far = Math.min(...EYES.map(([x, y]) => Math.hypot(x - (x0 + x1) / 2, y - (y0 + y1) / 2))), apart = isle.id === CONE ? 4.2 : far < 1500 ? 7.5 : far < 4000 ? 11 : 15;
+    if (isle.deep < 5) continue;
+    const [x0, y0, x1, y1] = isle.box, far = Math.min(...EYES.map(([x, y]) => Math.hypot(x - (x0 + x1) / 2, y - (y0 + y1) / 2))), wide = isle.deep >= WIDE, apart = isle.id === CONE ? 4.2 : wide ? 9 : far < 1500 ? 8 : far < 4000 ? 12 : 17;
     for (let i = Math.ceil(x0 / apart); i * apart < x1; i++) for (let j = Math.ceil(y0 / apart); j * apart < y1; j++) {
       const p = [(i + 0.8 * dice(i, j) - 0.4) * apart, (j + 0.8 * dice(j, i + 7) - 0.4) * apart];
+      // A large island is full near those spots, and thins out from there.
+      if (wide && dice(i, j + 97) > Math.max(0.05, (430 / Math.min(...EYES.map(([x, y]) => Math.hypot(x - p[0], y - p[1])))) ** 2)) continue;
       if (!inside(p, isle.ring) || offEdge(p, isle.ring) < 2.5 || BEACHES.some((b) => near(p, b, 4) && (inside(p, b.ring) || offEdge(p, b.ring) < 4))) continue;
       const q = [p[0] - home[0], p[1] - home[1]], slope = Math.hypot(land([q[0] + 3, q[1]]) - land([q[0] - 3, q[1]]), land([q[0], q[1] + 3]) - land([q[0], q[1] - 3])) / 6;
       // The steeper the rock, the fewer and the lower.
@@ -104,7 +102,7 @@ function regrow(trees, up, to) {
 const HUTS = { w1341566324: 1, w1341566327: 1, w1444972910: 1, w1341568539: 1 };
 
 export default {
-  box: BOX, ground: bayGround, groundSource: { ...GLO30, used: "Ground heights, with the islands mended" }, whole: true, mountains: true, step: 22, fromSea: true, settle: (up) => up.map((v) => Math.max(v, 0)), finer,
+  box: BOX, ground: bayGround, groundSource: { ...GLO30, used: "Ground heights, with the islands mended" }, whole: true, mountains: true, step: 22, settle: (up) => up.map((v) => Math.max(v, 0)), finer,
   outlines: async (box, say) => (await overturePieces(box, say)).filter(ashore), houses: unmapped, joins: true, square: true, trueFloors: HUTS, regrow, woods, woodsSource: WORLDCOVER,
   source: { name: "Overture Maps Foundation, from Microsoft Global ML Building Footprints and Google Open Buildings", license: "ODbL-1.0 (Microsoft); CC BY 4.0, also offered under ODbL-1.0 (Google)", url: "https://docs.overturemaps.org/attribution/", used: "Houses that OpenStreetMap doesn't have" },
 };
