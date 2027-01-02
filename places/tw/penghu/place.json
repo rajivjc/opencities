@@ -31,6 +31,22 @@
     "th": {
       "name": "เผิงหู",
       "region": null
+    },
+    "fr": {
+      "name": "Magong",
+      "region": null
+    },
+    "de": {
+      "name": "Magong",
+      "region": null
+    },
+    "it": {
+      "name": "Magong",
+      "region": null
+    },
+    "pl": {
+      "name": "Magong",
+      "region": null
     }
   },
   "kind": "city",
@@ -143,55 +159,11 @@
     }
   ],
   "landmarks": [
-    {
-      "id": "w1093500110",
-      "name": "Penghu Great Bridge",
-      "names": {
-        "zh": "澎湖跨海大橋",
-        "ja": "澎湖跨海大橋"
-      },
-      "wikidata": "Q717624",
-      "facing": 20
-    },
-    {
-      "id": "n4470959589",
-      "name": "Daguoye Basalt Columns",
-      "names": {
-        "zh": "大菓葉玄武岩",
-        "ja": "大菓葉玄武岩"
-      },
-      "facing": 300
-    },
-    {
-      "id": "n4192649570",
-      "name": "Whale Cave",
-      "names": {
-        "zh": "小門鯨魚洞",
-        "ja": "鯨魚洞"
-      },
-      "wikidata": "Q10263302",
-      "facing": 45
-    },
-    {
-      "id": "n761954108",
-      "name": "Xiyu Lighthouse",
-      "names": {
-        "zh": "西嶼燈塔",
-        "ja": "西嶼灯台"
-      },
-      "wikidata": "Q15903722",
-      "facing": 300
-    },
-    {
-      "id": "w330868213",
-      "name": "Penghu Tianhou Temple",
-      "names": {
-        "zh": "澎湖天后宮",
-        "ja": "澎湖天后宮"
-      },
-      "wikidata": "Q15904328",
-      "facing": 353
-    }
+    {"id":"w1093500110","name":"Penghu Great Bridge","names":{"zh":"澎湖跨海大橋","ja":"澎湖跨海大橋","he":"הגשר הגדול של פנגו","th":"สะพานเผิงหู"},"wikidata":"Q717624","facing":20},
+    {"id":"n4470959589","name":"Daguoye Basalt Columns","names":{"zh":"大菓葉玄武岩","ja":"大菓葉玄武岩"},"facing":300},
+    {"id":"n4192649570","name":"Whale Cave","names":{"zh":"小門鯨魚洞","fr":"Grotte de la Baleine","ja":"鯨魚洞"},"wikidata":"Q10263302","facing":45},
+    {"id":"n761954108","name":"Xiyu Lighthouse","names":{"zh":"西嶼燈塔","ja":"西嶼灯台"},"wikidata":"Q15903722","facing":300},
+    {"id":"w330868213","name":"Penghu Tianhou Temple","names":{"zh":"澎湖天后宮","ja":"澎湖天后宮","de":"Magong Mazu Tempel","he":"מקדש מאזו"},"wikidata":"Q15904328","facing":353}
   ],
   "view": {
     "at": [
