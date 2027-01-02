@@ -214,6 +214,9 @@ export const comparesKinds = (center) => Boolean(cityAt(center)?.towers);
 /** Whether trees also keep clear of the edges of rock walls. On a height every 10 m, a tree on the brink of a tall cliff would throw its shadow far up into the sky. */
 export const clearsWalls = (center) => Boolean(cityAt(center)?.clearWalls);
 
+/** What a place does with its trees last: `(trees, up, to) => trees`, each [x, y, height, shape] in half meters. `up` gives the ground there and `to` the spot, [latitude, longitude]. Islands like towers use it to put low trees where the map's usual woods are too tall and too thin. */
+export const regrowIn = (center) => cityAt(center)?.regrow;
+
 /** The satellite picture that shows how green a city without open aerial photos is, or undefined. */
 export const greeneryIn = (center) => cityAt(center)?.greenery;
 

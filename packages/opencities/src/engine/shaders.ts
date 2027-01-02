@@ -13,8 +13,8 @@ export const LIGHT = { sky: "#4a80b4", mid: "#9dbfd6", horizon: "#ecdcc6", storm
 /** Where the sun is: east, up, south. Shadows on the ground use the same direction. */
 export const SUN = [-0.62, 0.6, 0.5] as const;
 
-/** The kinds of rock that can be drawn: sheer `granite` walls, rounded granite `domes`, volcanic `tuff`, level `beds` of sandstone, `karst`, which is pitted limestone, and `caldera`, the cut edge of a volcano: lava, red cinder and pale ash in layers. */
-export type Stone = "granite" | "domes" | "tuff" | "beds" | "karst" | "caldera";
+/** The kinds of rock that can be drawn: sheer `granite` walls, rounded granite `domes`, volcanic `tuff`, level `beds` of sandstone, `karst`, which is pitted limestone, `towers`, the same limestone where plants cover all but the steepest walls, as in Ha Long Bay, and `caldera`, the cut edge of a volcano: lava, red cinder and pale ash in layers. */
+export type Stone = "granite" | "domes" | "tuff" | "beds" | "karst" | "towers" | "caldera";
 /** The number each kind has in the shader, its color where the style gives none, and how level ground may be and still show it, as the upward part of its slope: all of it below the first, none above the second. */
 export const STONES: Record<Stone, { kind: number; color: string; shows: [number, number] }> = {
   granite: { kind: 1, color: "#c6c1b6", shows: [0.72, 0.9] },
@@ -22,6 +22,7 @@ export const STONES: Record<Stone, { kind: number; color: string; shows: [number
   tuff: { kind: 3, color: "#a08a6c", shows: [0.8, 0.95] },
   beds: { kind: 4, color: "#a39b8d", shows: [0.68, 0.85] },
   karst: { kind: 5, color: "#b9b3a6", shows: [0.7, 0.88] },
+  towers: { kind: 5, color: "#b9b3a6", shows: [0.52, 0.74] },
   caldera: { kind: 6, color: "#6d5549", shows: [0.9, 0.985] },
 };
 

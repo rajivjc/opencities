@@ -11,6 +11,7 @@ import { lighterBlocks } from "./records.mjs";
 import { lighter } from "./blocks.mjs";
 import { floodedIn, roofedIn, saltIn } from "./records.mjs";
 import { clearsWalls } from "./records.mjs";
+import { regrowIn } from "./records.mjs";
 import { greeneryIn } from "./records.mjs";
 import { curbsTreesIn } from "./records.mjs";
 import { keepOffRoads } from "./curbs.mjs";
@@ -349,7 +350,9 @@ export function buildScene({ center, reach, kind, map, hills = null, bridges = [
   const holes = (e) => (e.type === "way" ? [] : join(e.members.filter((m) => m.type === "way" && m.role === "inner").map((m) => line(m.geometry)))).filter((c) => c.length > 3).map((c) => c.slice(0, -1));
   const idOf = (e) => e.type[0] + e.id;
 
-  const coasts = map.ground.filter((e) => e.tags?.natural === "coastline").map((e) => line(e.geometry));
+  // An islet that is a model of its own stands in the sea, without the flat ground inside its shore.
+  const modeled = new Set(models.filter((m) => m.land && m.building).map((m) => m.building));
+  const coasts = map.ground.filter((e) => e.tags?.natural === "coastline" && !modeled.has(`w${e.id}`)).map((e) => line(e.geometry));
   if (!coasts.length) coasts.push(...(lakeShoreIn(center)?.(map.ground, line) ?? []));
   const wide = map.beyond ? coastReach(coasts, h, h * BEYOND) : h, shore = landFrom(coasts, wide);
   const land = shore && map.beyond ? distantCoast(shore, h, ROUGH) : shore;
@@ -797,6 +800,7 @@ export function buildScene({ center, reach, kind, map, hills = null, bridges = [
   }
   if (curbsTreesIn(center)) trees = keepOffRoads(trees, roads, decks, [...found, ...blocks]);
   if (clearsWalls(center)) trees = trees.filter((q) => !besideWall(q, up));
+  trees = regrowIn(center)?.(trees, up, (q) => { const { lat, lon } = p.from(q); return [lat, lon]; }) ?? trees;
   const list = new Int16Array(trees.length * 3);
   const palms = palmsIn(center);
   if (palms) trees = trees.map(([x, y, t, shape], i) => { const q = p.from([x, y]); return [x, y, t, shape || (roll(i, 9) < palms(q.lat, q.lon) ? PALM : shape)]; });

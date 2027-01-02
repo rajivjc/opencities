@@ -1,0 +1,61 @@
+{
+  "id": "bai-chay-bridge",
+  "name": "Bai Chay Bridge",
+  "by": "rajivjc",
+  "type": "stayed",
+  "facts": {
+    "height": {
+      "value": 143,
+      "source": "https://structurae.net/en/literature/journal-article/bai-chay-bridge-vietnam",
+      "checked": "2027-01-03"
+    }
+  },
+  "deck": 52,
+  "width": 25,
+  "color": "#d9dad6",
+  "towerColor": "#c4c2ba",
+  "cables": [
+    0
+  ],
+  "stays": 28,
+  "cableThickness": 0.25,
+  "mast": {
+    "base": 3,
+    "tip": 2.2
+  },
+  "towers": [
+    {
+      "at": [
+        20.96089,
+        107.063866
+      ],
+      "top": 143
+    },
+    {
+      "at": [
+        20.95942,
+        107.067744
+      ],
+      "top": 143
+    }
+  ],
+  "ends": [
+    [
+      20.96168,
+      107.06178
+    ],
+    [
+      20.95863,
+      107.06983
+    ]
+  ],
+  "shapeSources": [
+    "https://structurae.net/en/literature/journal-article/bai-chay-bridge-vietnam",
+    "https://structurae.net/en/structures/bai-chay-bridge",
+    "https://www.freyssinet.com/case-study/bai-chay-cable-stayed-bridge",
+    "https://www.openstreetmap.org/way/1493177380",
+    "https://commons.wikimedia.org/wiki/File:The_Halong_Bay_Bridge.jpg",
+    "https://commons.wikimedia.org/wiki/File:Bai_Chai_Bridge,_Ha_Long_Bay.jpg"
+  ],
+  "notes": "The two towers rise 91.5 m above the road, as the engineers' paper says, and the height adds the road's own height of about 52 m over the water, an estimate from the 50 m kept clear for ships. The 435 m span, the 25 m width, the single row of cables in the middle and 28 cables on each side of a tower are published. The thickness of the towers, the approaches and the colors are estimated from photos."
+}

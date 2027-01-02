@@ -1,0 +1,242 @@
+{
+  "id": "vn/ha-long-bay",
+  "name": "Ha Long Bay",
+  "region": "Quang Ninh",
+  "country": "Vietnam",
+  "names": {
+    "zh": {
+      "name": "下龙湾",
+      "region": "广宁省"
+    },
+    "es": {
+      "name": "Bahía de Ha Long",
+      "region": "Quảng Ninh"
+    },
+    "fr": {
+      "name": "Baie de Hạ Long",
+      "region": "Quảng Ninh"
+    },
+    "ja": {
+      "name": "ハロン湾",
+      "region": "クアンニン省"
+    },
+    "de": {
+      "name": "Halong-Bucht",
+      "region": "Quảng Ninh"
+    },
+    "pt": {
+      "name": "Baía de Ha Long",
+      "region": "Quang Ninh"
+    },
+    "it": {
+      "name": "Baia di Ha Long",
+      "region": "Quảng Ninh"
+    },
+    "ko": {
+      "name": "하롱 만",
+      "region": "꽝닌성"
+    },
+    "hi": {
+      "name": "हालोंग की खाड़ी",
+      "region": "क्वांग निन"
+    },
+    "pl": {
+      "name": "Hạ Long",
+      "region": "Quảng Ninh"
+    },
+    "ru": {
+      "name": "Халонг",
+      "region": "Куангнинь"
+    },
+    "he": {
+      "name": "מפרץ הא לונג",
+      "region": "קואנג נינג"
+    },
+    "fi": {
+      "name": "Halonginlahti",
+      "region": "Quảng Ninh"
+    },
+    "ar": {
+      "name": "خليج ها لونج",
+      "region": "كوانغ ننه"
+    },
+    "id": {
+      "name": "Teluk Ha Long",
+      "region": "Quảng Ninh"
+    },
+    "tr": {
+      "name": "Ha Long Koyu",
+      "region": "Quang Ninh"
+    },
+    "vi": {
+      "name": "Vịnh Hạ Long",
+      "region": "Quảng Ninh"
+    },
+    "ne": {
+      "name": "हा लोङ खाडी",
+      "region": null
+    },
+    "th": {
+      "name": "อ่าวหะล็อง",
+      "region": "กว๋างนิญ"
+    }
+  },
+  "kind": "city",
+  "center": [
+    20.895,
+    107.06
+  ],
+  "reach": 9500,
+  "population": null,
+  "populationSource": null,
+  "qualifies": "Ha Long Bay is a World Heritage Site.",
+  "osm": "node/2707025319",
+  "wikidata": "Q190128",
+  "style": "ha-long-bay",
+  "maintainers": [
+    "rajivjc"
+  ],
+  "photos": null,
+  "photoSpots": {
+    "near": [
+      20.8591,
+      107.0803
+    ],
+    "mid": [
+      20.9483,
+      107.0783
+    ]
+  },
+  "counts": {
+    "mapped": 1045,
+    "drawn": 1045,
+    "recorded": 949,
+    "floors": 37,
+    "guessed": 59,
+    "sections": 15,
+    "bridges": 154,
+    "trees": 96068,
+    "mappedTrees": 0,
+    "joined": 68156,
+    "blocks": 46455
+  },
+  "relief": 176,
+  "built": "2027-01-02",
+  "added": "2027-01-02",
+  "view": {
+    "at": [
+      20.8591,
+      107.0803
+    ],
+    "facing": 150,
+    "distance": 1500,
+    "rise": 0.18
+  },
+  "rock": {
+    "kind": "towers",
+    "color": "#98968f",
+    "source": "https://whc.unesco.org/en/list/672",
+    "checked": "2027-01-03"
+  },
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "The mountains beyond the map"
+    },
+    {
+      "name": "Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA; all rights reserved. Edited by OpenCities",
+      "license": "Copernicus DEM license (free, full and open, with the source named)",
+      "url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "used": "Ground heights, with the islands mended"
+    },
+    {
+      "name": "Overture Maps Foundation, from Microsoft Global ML Building Footprints and Google Open Buildings",
+      "license": "ODbL-1.0 (Microsoft); CC BY 4.0, also offered under ODbL-1.0 (Google)",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "used": "Houses that OpenStreetMap doesn't have"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal (2023)",
+      "license": "CC BY 4.0, also offered under ODbL-1.0",
+      "url": "https://sites.research.google/gr/open-buildings/temporal/",
+      "used": "Heights that nobody recorded"
+    },
+    {
+      "name": "ESA WorldCover project / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium, edited by OpenCities",
+      "license": "CC BY 4.0",
+      "url": "https://esa-worldcover.org/en/data-access",
+      "used": "Forest and mangroves that OpenStreetMap doesn't have"
+    },
+    {
+      "name": "rajivjc",
+      "license": "MIT",
+      "url": "https://github.com/william-wei-zhu/opencities/blob/main/places/vn/ha-long-bay/SOURCES.md",
+      "used": "Shape of the Fighting Cock Islets"
+    },
+    {
+      "name": "World Bank Climate Change Knowledge Portal, ERA5 0.25 degree (contains modified Copernicus Climate Change Service information)",
+      "license": "CC BY 4.0",
+      "url": "https://datacatalog.worldbank.org/search/dataset/0065626/climate-change-knowledge-portal-observed-climate-data-era5-0-25-degree",
+      "used": "Average rain and warmth, for how wild grass looks"
+    },
+    {
+      "name": "NASA JPL, NASADEM",
+      "license": "Public domain",
+      "url": "https://doi.org/10.5067/MEaSUREs/NASADEM/NASADEM_HGT.001",
+      "used": "Tops of the islands"
+    }
+  ],
+  "walk": {
+    "at": [
+      20.859534,
+      107.080297
+    ],
+    "facing": 150
+  },
+  "landmarks": [
+    {"id":"w480056722","name":"Fighting Cock Islets","wikidata":"Q32198233","names":{"fr":"Les Marionnettes","vi":"Hòn Gà Chọi"}},
+    {"id":"w342805164","name":"Ti Top Island","wikidata":"Q16481033","names":{"zh":"季托夫岛","es":"Isla Ti Top","fr":"Île Ti Tốp","ru":"Остров Титова","vi":"Đảo Ti Tốp"},"shape":[{"ends":[[20.85885,107.0803],[20.86015,107.0802]],"width":105,"low":0,"high":70}]},
+    {"id":"n3494812595","name":"Sung Sot Cave","wikidata":"Q10765376","names":{"fr":"Grotte aux Surprises","de":"Hang Sửng Sốt","vi":"Hang Sửng Sốt"},"shape":[{"ends":[[20.84402,107.09122],[20.84372,107.09083]],"width":36,"low":30,"high":110}]},
+    {"id":"n4730928605","name":"Thien Cung Cave","names":{"vi":"Động Thiên Cung","zh":"天宫洞"},"shape":[{"ends":[[20.9128,107.0171],[20.91256,107.01732]],"width":36,"low":8,"high":52}]},
+    {"id":"w1493177380","name":"Bai Chay Bridge","wikidata":"Q2655548","names":{"zh":"白斋大桥","ja":"バイチャイ橋","de":"Bãi-Cháy-Brücke","ko":"바이짜이대교","vi":"Cầu Bãi Cháy","th":"สะพานบ๋ายจั๊ย"},"shape":[{"ends":[[20.96168,107.06178],[20.95863,107.06983]],"width":25,"low":49,"high":56},{"ends":[[20.960919999999998,107.06378600000001],[20.96086,107.063946]],"width":8,"low":0,"high":143},{"ends":[[20.95945,107.06766400000001],[20.959390000000003,107.067824]],"width":8,"low":0,"high":143}]}
+  ],
+  "woods": [
+    {
+      "mix": {
+        "Ficus": 0.9,
+        "Livistona": 0.1
+      },
+      "area": [
+        [
+          20.78,
+          106.94
+        ],
+        [
+          20.78,
+          107.18
+        ],
+        [
+          20.935,
+          107.18
+        ],
+        [
+          20.935,
+          106.94
+        ]
+      ],
+      "source": [
+        "https://en.nhandan.vn/special/nhung-phat-hien-moi-o-vinh-ha-long-en/index.html",
+        "https://whc.unesco.org/en/list/672"
+      ],
+      "checked": "2027-01-03"
+    }
+  ]
+}

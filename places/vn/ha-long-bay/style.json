@@ -1,0 +1,28 @@
+{
+  "about": "Pale and cream painted walls with flat roofs, and some tiled ones, under green limestone hills. Estimated from openly licensed photos.",
+  "walls": [
+    "#e9e4d8",
+    "#e0cfae",
+    "#eeebe2",
+    "#cfc6b6",
+    "#dcc0a0",
+    "#c9cbc6"
+  ],
+  "roofs": [
+    "#aaa79f",
+    "#96938d",
+    "#c2beb3"
+  ],
+  "ground": "#a79d87",
+  "road": "#646567",
+  "green": "#4f7a3c",
+  "tiles": [
+    "#a1553f",
+    "#8f5645",
+    "#8d9091",
+    "#7b93a5",
+    "#b0684c"
+  ],
+  "wild": "#456a36",
+  "glass": 0.3
+}

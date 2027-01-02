@@ -1,6 +1,7 @@
 // The sea cliffs of Varkala: a red laterite band above green slopes, with fallen boulders at the foot.
 // The map's own ground has a height every 10 m, which turns these cliffs into soft green banks. Here every meter becomes a corner. Where each cliff runs is from OpenStreetMap, and how high it is from GEDTM30 through the map's own ground. The slopes, ledges, colors and boulders are estimated from openly licensed photos, listed in places/in/varkala/SOURCES.md.
 // The map's own ground is lowered just enough to stay hidden behind them, and trees on the faces and close to the edge move inland, so run it once after npm run new, without the models that it made before: node site/scripts/art/varkala-cliffs.mjs places/in/varkala
+import { DAY, hang, SUNRISE } from "../../../packages/opencities/src/builder/shade.mjs";
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
@@ -24,19 +25,6 @@ const CLIFFS = [
 const SEA = 20;
 /** The map's ground may be lowered this far inland. The patch reaches on to where that ends, somewhere between these two, or a bank would stand along its edge. */
 const INLAND = 21, REST = [18, 34];
-
-/** Where the light comes from at each hour, as in engine/light.ts: east, up and south. */
-const SUNRISE = [0.8, 0.42, 0.28], DAY = [[-0.12, 0.92, 0.42], [-0.62, 0.6, 0.5], [-0.84, 0.4, 0.24], [-0.5, 0.7, 0.5]];
-/** How far a tree's shadow hangs in the air at worst, in meters. The map lays it on a flat sheet through the tree's foot, tilted by the slope of its ground (`land`) over 8 m to each side. Near an edge that sheet leaves the ground that people see (`seen`). */
-function hang([x, y], tall, land, seen, suns) {
-  const foot = land([x, y]), u = (land([x + 8, y]) - land([x - 8, y])) / 16, v = (land([x, y + 8]) - land([x, y - 8])) / 16;
-  let most = 0;
-  for (const [e, up, south] of suns) for (const [a, b, q] of [[0, 0, 1], [0, 0, 0.65], [0.33, 0, 0.65], [-0.33, 0, 0.65], [0, 0.33, 0.65], [0, -0.33, 0.65], [0, 0, 0.35]]) {
-    const far = ((q - u * a - v * b) * tall) / max(0.3, 1 - (u * e - v * south) / up), dx = a * tall - (e / up) * far, dy = b * tall + (south / up) * far;
-    most = max(most, foot + u * dx + v * dy + 0.5 - seen([x + dx, y + dy]));
-  }
-  return most;
-}
 
 /** Draws one cliff, in one piece or in two that meet in the middle. */
 function draw({ line, id, seed, halves = 1, cut, alsoId = `${id}-2` }) {

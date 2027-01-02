@@ -76,7 +76,7 @@ export const checkBlossoms = (b) => [
   ...noDay(b).map((k) => `"blossoms" needs "${k}", a day such as "03-22"`),
   ...[link(b?.source, "the source of \"blossoms\""), day(b?.checked) && `"blossoms" ${day(b?.checked)}`].filter(Boolean),
 ];
-const ROCKS = ["granite", "domes", "tuff", "beds", "karst", "caldera"];
+const ROCKS = ["granite", "domes", "tuff", "beds", "karst", "towers", "caldera"];
 /** What is wrong with the kind of rock that a place's mountains are made of. */
 export const checkRock = (r) => [
   ...(ROCKS.includes(r?.kind) ? [] : [`"rock" needs a "kind": ${ROCKS.join(", ")}`]),
