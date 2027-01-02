@@ -45,7 +45,7 @@ What I'm not sure of:
 
 ## Checks
 
-- [x] My branch has the newest `main` (f988e74a). `npm run check` for every place, `npm run neighbors` and `npm test` pass on it: 3,876 tests. I changed no limit or check to get there
+- [x] My branch has the newest `main` (d5e1e4f6). `npm run check` for every place, `npm run neighbors` and `npm test` pass on it: 3,876 tests. I changed no limit or check to get there
 - [x] I read every name on buildings and shops, and took out five that could be a family's home or tomb
 - [x] I walked it in Chrome on my Mac, steered by a script, by day and night: both old lanes up and down, the shrine, the smelter's terraces and lower hall, the falls, and the bridge and platforms in Houtong. I took the whole tour, all five landmarks are in view on arrival, and a click opens each one
 - [x] Nothing was copied or traced from Google, Apple, Bing, Yelp or Tripadvisor
