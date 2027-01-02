@@ -1,0 +1,43 @@
+{
+ "id": "w155980025",
+ "name": "Saint Andrew's Cathedral",
+ "by": "william-wei-zhu",
+ "facts": {
+  "height": {
+   "value": 63.1,
+   "source": "https://cathedral.org.sg/?p=391",
+   "checked": "2026-12-24"
+  },
+  "year": {
+   "value": "1861",
+   "source": "https://en.wikipedia.org/wiki/St_Andrew%27s_Cathedral,_Singapore",
+   "checked": "2026-12-24"
+  },
+  "architect": {
+   "value": "Ronald MacPherson",
+   "source": "https://cathedral.org.sg/?p=391",
+   "checked": "2026-12-24"
+  },
+  "style": {
+   "value": "Neo-Gothic",
+   "source": "https://en.wikipedia.org/wiki/St_Andrew%27s_Cathedral,_Singapore",
+   "checked": "2026-12-24"
+  },
+  "material": {
+   "value": "Madras chunam plaster",
+   "source": "https://en.wikipedia.org/wiki/St_Andrew%27s_Cathedral,_Singapore",
+   "checked": "2026-12-24"
+  }
+ },
+ "shapeSources": [
+  "https://www.openstreetmap.org/way/155980025",
+  "https://cathedral.org.sg/?p=391",
+  "https://commons.wikimedia.org/wiki/File:St_Andrew's_Cathedral_6_(31401115043).jpg",
+  "https://commons.wikimedia.org/wiki/File:Saint_Andrew's_Cathedral_2,_Jan_06.JPG",
+  "https://commons.wikimedia.org/wiki/File:Saint_Andrew's_Cathedral_3,_Jan_06.JPG",
+  "https://commons.wikimedia.org/wiki/File:Saint_Andrew's_Cathedral_6,_Jan_06.JPG",
+  "https://commons.wikimedia.org/wiki/File:Singapore_Cathedral_St._Andrew_4.jpg",
+  "https://commons.wikimedia.org/wiki/File:Saint_Andrew's_Cathedral,_Singapore_5.JPG"
+ ],
+ "notes": "The spire is set to the height that the cathedral publishes. The shape is a 3D model, in models/saint-andrew-s-cathedral.json."
+}

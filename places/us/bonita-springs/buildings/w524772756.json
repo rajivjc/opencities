@@ -1,0 +1,39 @@
+{
+  "id": "w524772756",
+  "name": "Outbuilding",
+  "by": "unbowedgod",
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/way/524772756/full.json",
+    "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPPlus/ImageServer/exportImage?bbox=-81.76979086,26.32836244,-81.76888882,26.32917092&bboxSR=4326&imageSR=4326&size=640,640&adjustAspectRatio=false&format=jpg&compressionQuality=95&interpolation=RSP_BilinearInterpolation&f=image",
+    "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_B_2018_LAS_2019/ept.json"
+  ],
+  "notes": "Survey B recorded high canopy across the footprint and beyond it. The 24 square meter footprint is obscured in NAIP. Low outbuilding height and color estimated. Checked 2026-12-27.",
+  "sections": [
+    {
+      "outline": [
+        [
+          26.32879662,
+          -81.76933984
+        ],
+        [
+          26.32877866,
+          -81.76937492
+        ],
+        [
+          26.32873374,
+          -81.76933984
+        ],
+        [
+          26.32876069,
+          -81.76930476
+        ]
+      ],
+      "top": 3,
+      "wall": "#d5cfc2",
+      "roofColor": "#bbbcb7",
+      "windows": "none",
+      "roof": "gable",
+      "roofHeight": 0.6
+    }
+  ]
+}

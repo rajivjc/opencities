@@ -1,0 +1,34 @@
+{
+  "id": "w163510295",
+  "name": "Plataforma da Estação Berrini",
+  "by": "Iucarassi",
+  "shapeSources": [
+    "https://www.openstreetmap.org/way/163510295",
+    "https://www.openstreetmap.org/way/228075641",
+    "https://www.openstreetmap.org/way/228075643",
+    "https://www.openstreetmap.org/way/972944362",
+    "https://www.openstreetmap.org/way/972944363",
+    "https://commons.wikimedia.org/wiki/File:Plataforma_Esta%C3%A7%C3%A3o_Berrini_(2).jpg",
+    "https://commons.wikimedia.org/wiki/File:Plataforma_Esta%C3%A7%C3%A3o_Berrini_(3).jpg",
+    "https://commons.wikimedia.org/wiki/File:Plataforma_Esta%C3%A7%C3%A3o_Berrini_(4).jpg",
+    "https://commons.wikimedia.org/wiki/File:Plataforma_Esta%C3%A7%C3%A3o_Berrini.jpg",
+    "https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_Vila_Ol%C3%ADmpia_(Linha_9,_CPTM).jpg",
+    "https://commons.wikimedia.org/wiki/File:Cidade_Jardim,_S%C3%A3o_Paulo,_Brasil_-_panoramio_(1).jpg"
+  ],
+  "notes": "The two lengths of canopy leave room for the upper hall in w163510299. The platform itself is part of the railway. Dimensions, heights and colors are estimates from the mapped outline and photographs.",
+  "sections": [
+    {"outline":[[-23.6054808,-46.6970119],[-23.60537,-46.6969737],[-23.6052591,-46.6969357],[-23.6051483,-46.6968979],[-23.6050377,-46.6968594],[-23.6049273,-46.6968204],[-23.6048169,-46.696781],[-23.6047991,-46.6968407],[-23.6049095,-46.6968801],[-23.6050201,-46.6969191],[-23.605131,-46.6969577],[-23.6052419,-46.6969955],[-23.6053527,-46.6970335],[-23.6054634,-46.6970717]],"base":5.03,"top":5.34,"wall":"#b2b4af","roofColor":"#b2b4af","windows":"none"},
+    {"outline":[[-23.6054182,-46.6970254],[-23.6054194,-46.6970213],[-23.6054153,-46.6970199],[-23.6054141,-46.697024]],"top":5.04,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.6053074,-46.6969874],[-23.6053085,-46.6969833],[-23.6053044,-46.6969819],[-23.6053032,-46.696986]],"top":5.04,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.6051965,-46.6969495],[-23.6051977,-46.6969454],[-23.6051936,-46.6969439],[-23.6051924,-46.6969481]],"top":5.04,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.6050857,-46.6969113],[-23.6050869,-46.6969072],[-23.6050828,-46.6969058],[-23.6050816,-46.6969099]],"top":5.04,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.6049751,-46.6968725],[-23.6049763,-46.6968684],[-23.6049722,-46.696867],[-23.604971,-46.6968711]],"top":5.04,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.6048646,-46.6968333],[-23.6048659,-46.6968292],[-23.6048618,-46.6968278],[-23.6048605,-46.6968319]],"top":5.04,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.6045539,-46.6966873],[-23.6044348,-46.6966454],[-23.6043156,-46.6966039],[-23.6041963,-46.6965627],[-23.604077,-46.6965217],[-23.6039577,-46.6964809],[-23.6039405,-46.6965408],[-23.6040598,-46.6965816],[-23.604179,-46.6966225],[-23.6042982,-46.6966637],[-23.6044172,-46.6967051],[-23.6045361,-46.696747]],"base":5.03,"top":5.34,"wall":"#b2b4af","roofColor":"#b2b4af","windows":"none"},
+    {"outline":[[-23.604487,-46.696699],[-23.6044882,-46.6966949],[-23.6044841,-46.6966934],[-23.6044829,-46.6966975]],"top":5.04,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.6043679,-46.6966573],[-23.6043691,-46.6966532],[-23.604365,-46.6966517],[-23.6043638,-46.6966558]],"top":5.04,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.6042487,-46.696616],[-23.6042499,-46.6966118],[-23.6042458,-46.6966104],[-23.6042446,-46.6966145]],"top":5.04,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.6041295,-46.6965748],[-23.6041307,-46.6965707],[-23.6041266,-46.6965693],[-23.6041254,-46.6965734]],"top":5.04,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.6040102,-46.696534],[-23.6040114,-46.6965299],[-23.6040073,-46.6965285],[-23.6040061,-46.6965326]],"top":5.04,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"}
+  ]
+}

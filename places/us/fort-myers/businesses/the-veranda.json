@@ -1,0 +1,16 @@
+{
+  "id": "the-veranda",
+  "name": "The Veranda",
+  "category": "restaurant",
+  "at": [
+    26.6417494,
+    -81.8694757
+  ],
+  "building": "w427552343",
+  "address": "2122 Second Street",
+  "website": "https://www.verandarestaurant.com/",
+  "hours": "Mon to Sat 17:00 to 21:00, bar from 16:00, Sun closed",
+  "source": "https://www.verandarestaurant.com/",
+  "checked": "2026-12-27",
+  "by": "unbowedgod"
+}

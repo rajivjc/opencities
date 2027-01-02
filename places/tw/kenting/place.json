@@ -1,0 +1,241 @@
+{
+  "id": "tw/kenting",
+  "name": "Kenting",
+  "region": "Pingtung",
+  "country": "Taiwan",
+  "names": {
+    "zh": {
+      "name": "墾丁",
+      "region": "屏東縣"
+    },
+    "es": {
+      "name": "Parque nacional Kenting",
+      "region": "Pingtung"
+    },
+    "fr": {
+      "name": "Parc national de Kenting",
+      "region": "Pingtung"
+    },
+    "ja": {
+      "name": "墾丁",
+      "region": "屏東県"
+    },
+    "de": {
+      "name": "Kenting-Nationalpark",
+      "region": "Pingtung"
+    },
+    "it": {
+      "name": "Parco nazionale di Kenting",
+      "region": "Pingtung"
+    },
+    "ko": {
+      "name": "墾丁國家公園",
+      "region": "핑둥현"
+    },
+    "ru": {
+      "name": "Национальный парк Кэньдин",
+      "region": "Пиндун"
+    }
+  },
+  "kind": "park",
+  "center": [
+    21.947,
+    120.797
+  ],
+  "reach": 9000,
+  "population": null,
+  "populationSource": null,
+  "qualifies": "Kenting is a protected national or major park.",
+  "osm": "relation/4129686",
+  "wikidata": "Q707982",
+  "style": "kenting",
+  "maintainers": [
+    "rajivjc"
+  ],
+  "photos": [
+    1800,
+    4140,
+    9450
+  ],
+  "photoSpots": {
+    "near": [
+      21.9452,
+      120.7985
+    ],
+    "mid": [
+      21.918,
+      120.84
+    ]
+  },
+  "counts": {
+    "mapped": 1999,
+    "drawn": 1999,
+    "recorded": 3,
+    "floors": 38,
+    "guessed": 1958,
+    "sections": 25,
+    "bridges": 21,
+    "trees": 99917,
+    "mappedTrees": 99978
+  },
+  "relief": 283,
+  "built": "2027-01-02",
+  "added": "2027-01-02",
+  "view": {
+    "at": [
+      21.9023,
+      120.8525
+    ],
+    "facing": 325,
+    "distance": 330,
+    "rise": 0.16
+  },
+  "walk": {
+    "at": [
+      21.90175,
+      120.85268
+    ],
+    "facing": 356,
+    "rise": -0.12
+  },
+  "rock": {
+    "kind": "karst",
+    "color": "#a29a8a",
+    "source": "https://www.forest.gov.tw/en/0007970",
+    "checked": "2027-01-02"
+  },
+  "landmarks": [
+    {
+      "id": "w310320724",
+      "name": "Eluanbi Lighthouse",
+      "names": {
+        "zh": "鵝鑾鼻燈塔",
+        "es": "Faro de Eluanbi",
+        "ja": "鵝鑾鼻灯台",
+        "de": "Leuchtturm Eluanbi"
+      },
+      "wikidata": "Q5367908",
+      "facing": 330
+    },
+    {
+      "id": "n4903195521",
+      "name": "Sail Rock",
+      "names": {
+        "zh": "船帆石"
+      },
+      "facing": 225
+    },
+    {
+      "id": "w390104128",
+      "name": "Longpan Park",
+      "names": {
+        "zh": "龍磐公園"
+      },
+      "facing": 345
+    },
+    {
+      "id": "n4664843856",
+      "name": "Dajianshan",
+      "names": {
+        "zh": "大尖石山"
+      },
+      "wikidata": "Q31391452",
+      "facing": 340
+    },
+    {
+      "id": "w218924801",
+      "name": "Baisha Bay",
+      "names": {
+        "zh": "白沙灣"
+      },
+      "facing": 130,
+      "shape": [
+        {
+          "ends": [
+            [
+              21.9327,
+              120.7196
+            ],
+            [
+              21.9341,
+              120.7186
+            ]
+          ],
+          "width": 50,
+          "low": 0,
+          "high": 3
+        },
+        {
+          "ends": [
+            [
+              21.9341,
+              120.7186
+            ],
+            [
+              21.9353,
+              120.7163
+            ]
+          ],
+          "width": 45,
+          "low": 0,
+          "high": 3
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights along the water"
+    },
+    {
+      "name": "內政部地政司 (Department of Land Administration, Ministry of the Interior), 2024 20 m digital terrain model, through Mapterhorn, edited by OpenCities",
+      "license": "Open Government Data License, version 1.0 (Taiwan)",
+      "url": "https://data.gov.tw/en/datasets/169807",
+      "used": "Ground heights"
+    },
+    {
+      "name": "Meta and World Resources Institute, Canopy Height Maps v2 (2026), source imagery © 2016 Vantor",
+      "short": "Meta & WRI CHMv2, imagery © 2016 Vantor",
+      "license": "CC BY 4.0",
+      "url": "https://registry.opendata.aws/dataforgood-fb-forestsv2/",
+      "used": "Where trees stand and how tall they are, estimated from canopy peaks"
+    },
+    {
+      "name": "rajivjc",
+      "license": "MIT",
+      "url": "https://github.com/william-wei-zhu/opencities/blob/main/site/scripts/art/kenting.mjs",
+      "used": "Shapes of Eluanbi Lighthouse, Sail Rock and the rocks of Longpan"
+    },
+    {
+      "name": "Contains modified Copernicus Sentinel data 2025",
+      "license": "Copernicus Sentinel data terms (free, full and open)",
+      "url": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "used": "Aerial photos"
+    },
+    {
+      "name": "World Bank Climate Change Knowledge Portal, ERA5 0.25 degree (contains modified Copernicus Climate Change Service information)",
+      "license": "CC BY 4.0",
+      "url": "https://datacatalog.worldbank.org/search/dataset/0065626/climate-change-knowledge-portal-observed-climate-data-era5-0-25-degree",
+      "used": "Average rain and warmth, for how wild grass looks"
+    },
+    {
+      "name": "Photographers on Wikimedia Commons",
+      "license": "CC BY, CC BY-SA and others, listed for each photo",
+      "url": "https://github.com/william-wei-zhu/opencities/blob/main/places/tw/kenting/SOURCES.md",
+      "used": "Photos that the landmarks are drawn after"
+    }
+  ],
+  "private": [
+    "w305559953",
+    "r18214858"
+  ]
+}

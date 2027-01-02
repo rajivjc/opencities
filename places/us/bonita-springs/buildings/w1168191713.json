@@ -1,0 +1,46 @@
+{
+  "id": "w1168191713",
+  "name": "House",
+  "by": "unbowedgod",
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/way/1168191713/full.json",
+    "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_B_2018_LAS_2019/ept.json"
+  ],
+  "notes": "Survey B recorded a 20 to 24 m pine stand overhanging a 4 to 7 m single-story roof. Single-story height and colors estimated. Checked 2026-12-27.",
+  "sections": [
+    {
+      "outline": [
+        [
+          26.3278345,
+          -81.7677087
+        ],
+        [
+          26.3277685,
+          -81.7677098
+        ],
+        [
+          26.3277706,
+          -81.7678625
+        ],
+        [
+          26.3279026,
+          -81.7678602
+        ],
+        [
+          26.3279015,
+          -81.7677809
+        ],
+        [
+          26.3278355,
+          -81.767782
+        ]
+      ],
+      "top": 5,
+      "wall": "#d5cfc2",
+      "roofColor": "#9b9d99",
+      "windows": "none",
+      "roof": "gable",
+      "roofHeight": 0.8
+    }
+  ]
+}

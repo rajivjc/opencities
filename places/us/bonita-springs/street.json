@@ -1,0 +1,1983 @@
+{
+  "source": "OpenStreetMap contributors",
+  "license": "ODbL",
+  "read": "2026-12-27",
+  "timeZone": "America/New_York",
+  "raised": {},
+  "buried": [
+    "w1595639079"
+  ],
+  "shops": [
+    {
+      "id": "n11047025805",
+      "name": "Kate's Kuts",
+      "kind": "hairdresser",
+      "at": [
+        26.33105,
+        -81.80428
+      ],
+      "address": "27970 Crown Lake Boulevard",
+      "website": "https://www.kates-kuts.com/",
+      "hours": "Mo-Sa 10:00-17:00"
+    },
+    {
+      "id": "n11329224415",
+      "name": "Haus of Hair",
+      "kind": "hairdresser",
+      "at": [
+        26.35262,
+        -81.80695
+      ],
+      "address": "26701 South Tamiami Trail",
+      "website": "https://hausofhairnaples.com/",
+      "hours": "Mo,Su off; Tu-Fr 10:00-17:00; Sa 10:00-15:00"
+    },
+    {
+      "id": "n11379065968",
+      "name": "Leonis Pizzeria Bonita",
+      "kind": "restaurant",
+      "at": [
+        26.33025,
+        -81.8206
+      ],
+      "cuisine": "pizza",
+      "address": "4131 Bonita Beach Road Southwest",
+      "website": "https://leonispizza.com/",
+      "hours": "Mo-Sa 11:00 - 22:00,Su 12:00 - 22:00"
+    },
+    {
+      "id": "n11606168218",
+      "name": "Ollie's Bargain Outlet",
+      "kind": "supermarket",
+      "at": [
+        26.32762,
+        -81.80367
+      ],
+      "address": "8951 Bonita Beach Road Southeast",
+      "website": "https://ollies.com/",
+      "hours": "Mo-Sa 09:00-21:00; Su 10:00-19:00"
+    },
+    {
+      "id": "n11606168219",
+      "name": "Publix",
+      "kind": "supermarket",
+      "at": [
+        26.34838,
+        -81.80508
+      ],
+      "address": "26841 South Tamiami Trail",
+      "website": "https://www.publix.com/locations/1325",
+      "hours": "Mo-Su 07:00-07:00"
+    },
+    {
+      "id": "n11748954269",
+      "name": "Safelite AutoGlass",
+      "kind": "car_repair",
+      "at": [
+        26.31399,
+        -81.79006
+      ],
+      "address": "16000 Old US Hwy 41",
+      "website": "https://www.safelite.com/stores/naples-mobile-auto-glass",
+      "hours": "Mo-Sa 07:00-17:00"
+    },
+    {
+      "id": "n12198942803",
+      "name": "Aldi",
+      "kind": "supermarket",
+      "at": [
+        26.32987,
+        -81.80346
+      ],
+      "address": "8951 Bonita Beach Road Southeast",
+      "website": "https://stores.aldi.us/fl/bonita-springs/8951-bonita-beach-rd-se-350",
+      "hours": "Mo-Su 09:00-20:00"
+    },
+    {
+      "id": "n12198981001",
+      "name": "7-Eleven",
+      "kind": "convenience",
+      "at": [
+        26.32809,
+        -81.80489
+      ],
+      "address": "28175 South Tamiami Trail",
+      "website": "https://www.7-eleven.com/",
+      "hours": "24/7"
+    },
+    {
+      "id": "n12198986804",
+      "name": "Jiffy Lube",
+      "kind": "car_repair",
+      "at": [
+        26.32894,
+        -81.80514
+      ],
+      "address": "28145 South Tamiami Trail",
+      "website": "https://www.jiffylube.com/locations/fl/bonita-springs/1260",
+      "hours": "Mo-Fr 08:00-18:00; Sa 08:00-17:00; Su 09:00-16:00"
+    },
+    {
+      "id": "n12198997613",
+      "name": "Dunkin'",
+      "kind": "fast_food",
+      "at": [
+        26.32866,
+        -81.80493
+      ],
+      "cuisine": "donut;coffee_shop",
+      "address": "28155 South Tamiami Trail",
+      "website": "https://locations.dunkindonuts.com/en/fl/bonita-springs/28155-s-tamiami-trl/349362",
+      "hours": "Mo-Sa 05:00-20:00; Su 06:00-20:00"
+    },
+    {
+      "id": "n12199008803",
+      "name": "Skillets",
+      "kind": "restaurant",
+      "at": [
+        26.33171,
+        -81.79895
+      ],
+      "cuisine": "breakfast;coffee_shop;pancake;sandwich",
+      "address": "9174 Bonita Beach Road Southeast",
+      "website": "https://skilletsrestaurants.com/",
+      "hours": "Mo-Su 07:00-14:30"
+    },
+    {
+      "id": "n12199022901",
+      "name": "The Fresh Market",
+      "kind": "supermarket",
+      "at": [
+        26.3428,
+        -81.8055
+      ],
+      "website": "https://stores.thefreshmarket.com/fl/bonita-springs/66",
+      "hours": "Mo-Su 08:00-21:00"
+    },
+    {
+      "id": "n12199022902",
+      "name": "HomeGoods",
+      "kind": "department_store",
+      "at": [
+        26.343,
+        -81.80535
+      ],
+      "website": "https://www.homegoods.com/",
+      "hours": "Mo-Su 09:30-21:30"
+    },
+    {
+      "id": "n12199029101",
+      "name": "Starbucks",
+      "kind": "cafe",
+      "at": [
+        26.34393,
+        -81.8065
+      ],
+      "cuisine": "coffee_shop",
+      "address": "27250 Bay Landing Drive",
+      "website": "https://starbucks.com/",
+      "hours": "Mo-Su 04:30-21:30"
+    },
+    {
+      "id": "n12199051501",
+      "name": "Rural King",
+      "kind": "agrarian",
+      "at": [
+        26.34973,
+        -81.8051
+      ]
+    },
+    {
+      "id": "n12199051502",
+      "name": "Wells Fargo Bank",
+      "kind": "bank",
+      "at": [
+        26.35101,
+        -81.80694
+      ],
+      "address": "26791 South Tamiami Trail",
+      "hours": "Mo-Fr 09:00-17:00"
+    },
+    {
+      "id": "n12199051504",
+      "name": "Circle K",
+      "kind": "convenience",
+      "at": [
+        26.34748,
+        -81.80597
+      ],
+      "address": "8801 West Terry Street",
+      "hours": "Mo-Su 05:00-23:00"
+    },
+    {
+      "id": "n12199053301",
+      "name": "Truist",
+      "kind": "bank",
+      "at": [
+        26.35187,
+        -81.8069
+      ],
+      "address": "26731 South Tamiami Trail"
+    },
+    {
+      "id": "n12199060501",
+      "name": "Fifth Third Bank & ATM",
+      "kind": "bank",
+      "at": [
+        26.34688,
+        -81.80581
+      ],
+      "address": "8800 West Terry Street"
+    },
+    {
+      "id": "n12199060502",
+      "name": "Subway",
+      "kind": "fast_food",
+      "at": [
+        26.34759,
+        -81.80597
+      ],
+      "cuisine": "sandwich",
+      "address": "8801 West Terry Street"
+    },
+    {
+      "id": "n12199084501",
+      "name": "Señor Tequila’s Mexican Grill",
+      "kind": "restaurant",
+      "at": [
+        26.35002,
+        -81.80688
+      ],
+      "cuisine": "mexican",
+      "address": "26801 South Tamiami Trail"
+    },
+    {
+      "id": "n12199752301",
+      "name": "Fifth Third Bank",
+      "kind": "bank",
+      "at": [
+        26.32994,
+        -81.80264
+      ],
+      "address": "9021 Bonita Beach Road Southeast"
+    },
+    {
+      "id": "n12202148386",
+      "name": "Wintrust Banking Center",
+      "kind": "bank",
+      "at": [
+        26.34871,
+        -81.80686
+      ]
+    },
+    {
+      "id": "n12202148428",
+      "name": "Public Storage",
+      "kind": "storage_rental",
+      "at": [
+        26.35389,
+        -81.80505
+      ]
+    },
+    {
+      "id": "n12202148430",
+      "name": "Bonefish Grill",
+      "kind": "restaurant",
+      "at": [
+        26.35723,
+        -81.80708
+      ],
+      "cuisine": "seafood"
+    },
+    {
+      "id": "n12202148431",
+      "name": "Bonita Brunch",
+      "kind": "restaurant",
+      "at": [
+        26.3569,
+        -81.80653
+      ]
+    },
+    {
+      "id": "n12202148432",
+      "name": "Dollar Tree",
+      "kind": "variety_store",
+      "at": [
+        26.34901,
+        -81.8052
+      ]
+    },
+    {
+      "id": "n12202148433",
+      "name": "Norris Furniture Clearance Outlet",
+      "kind": "furniture",
+      "at": [
+        26.34938,
+        -81.80522
+      ]
+    },
+    {
+      "id": "n12202148446",
+      "name": "Bonita Storage Inn",
+      "kind": "storage_rental",
+      "at": [
+        26.34764,
+        -81.80369
+      ]
+    },
+    {
+      "id": "n12628577140",
+      "name": "7-Eleven",
+      "kind": "convenience",
+      "at": [
+        26.331,
+        -81.82773
+      ]
+    },
+    {
+      "id": "n12898363401",
+      "name": "Ceremony Brewing",
+      "kind": "bar",
+      "at": [
+        26.33346,
+        -81.7794
+      ],
+      "cuisine": "american;burger;chicken;diner;sandwich",
+      "address": "10441 Packinghouse Lane",
+      "website": "https://www.ceremonybrewing.com/",
+      "hours": "Tu-Th 15:00-21:00; Fr 15:00-23:00; Sa 11:00-23:00; Su 11:00-18:00"
+    },
+    {
+      "id": "n13009645353",
+      "name": "Taste of Poland Market & Deli",
+      "kind": "supermarket",
+      "at": [
+        26.29321,
+        -81.80116
+      ],
+      "cuisine": "polish",
+      "address": "13500 Tamiami Trail North",
+      "hours": "Mo-Fr 10:00-18:00, Sa-Su 10:00-13:00"
+    },
+    {
+      "id": "n13009682898",
+      "name": "Noodle Saigon Restaurant",
+      "kind": "restaurant",
+      "at": [
+        26.29289,
+        -81.80116
+      ],
+      "cuisine": "vietnamese",
+      "address": "13500 Tamiami Trail North",
+      "website": "https://noodlesaigon.com/",
+      "hours": "We-Mo 11:00-21:00"
+    },
+    {
+      "id": "n13009686450",
+      "name": "Walgreens",
+      "kind": "pharmacy",
+      "at": [
+        26.29403,
+        -81.8014
+      ],
+      "address": "13520 Tamiami Trail North",
+      "hours": "Mo-Su 07:00-22:00"
+    },
+    {
+      "id": "n13030222101",
+      "name": "Midwest Printing and Signs",
+      "kind": "copyshop",
+      "at": [
+        26.36712,
+        -81.79673
+      ],
+      "address": "25221 Bernwood Drive",
+      "website": "https://www.mwrepro.com/",
+      "hours": "Mo-Fr 08:00-17:00"
+    },
+    {
+      "id": "n13368114874",
+      "name": "CVS Pharmacy",
+      "kind": "pharmacy",
+      "at": [
+        26.29847,
+        -81.8018
+      ],
+      "address": "14240 Tamiami Trail North",
+      "website": "https://www.cvs.com/store-locator/naples-fl-pharmacies/14240-tamiami-trail-north-naples-fl-34110/storeid=5375"
+    },
+    {
+      "id": "n14119372849",
+      "name": "Sugarshack Downtown",
+      "kind": "pub",
+      "at": [
+        26.33927,
+        -81.77875
+      ],
+      "address": "27421 Old 41 Road",
+      "website": "https://www.sugarshackdowntown.com/"
+    },
+    {
+      "id": "n14119388459",
+      "name": "Wolfmoon",
+      "kind": "cafe",
+      "at": [
+        26.33146,
+        -81.77839
+      ],
+      "address": "27975 Old 41 Road"
+    },
+    {
+      "id": "n14120169687",
+      "name": "Waffle Monkey",
+      "kind": "fast_food",
+      "at": [
+        26.33145,
+        -81.7785
+      ],
+      "address": "27975 Old 41 Road",
+      "website": "https://wafflemonkey.net/locations/bonita-springs-florida"
+    },
+    {
+      "id": "n14121446729",
+      "name": "Deeda Salon",
+      "kind": "hairdresser",
+      "at": [
+        26.3302,
+        -81.8197
+      ]
+    },
+    {
+      "id": "n14122969563",
+      "name": "Life Jacket Loaner Station",
+      "kind": "rental",
+      "at": [
+        26.30089,
+        -81.83373
+      ]
+    },
+    {
+      "id": "n14125290895",
+      "name": "The Fish House",
+      "kind": "restaurant",
+      "at": [
+        26.33014,
+        -81.82995
+      ],
+      "cuisine": "seafood"
+    },
+    {
+      "id": "n14125290896",
+      "name": "John's Barber Shop",
+      "kind": "hairdresser",
+      "at": [
+        26.33019,
+        -81.82931
+      ]
+    },
+    {
+      "id": "n14125290898",
+      "name": "Surf Style 146",
+      "kind": "sports",
+      "at": [
+        26.33011,
+        -81.82771
+      ]
+    },
+    {
+      "id": "n14125290899",
+      "name": "Master Bait & Tackle",
+      "kind": "fishing",
+      "at": [
+        26.33025,
+        -81.8265
+      ]
+    },
+    {
+      "id": "n14125290900",
+      "name": "The Warehouse Cafe",
+      "kind": "cafe",
+      "at": [
+        26.33011,
+        -81.82605
+      ]
+    },
+    {
+      "id": "n14125394601",
+      "name": "Sweet Melissa's",
+      "kind": "ice_cream",
+      "at": [
+        26.33019,
+        -81.82582
+      ]
+    },
+    {
+      "id": "n14125394603",
+      "name": "A1A Discount Beverages",
+      "kind": "alcohol",
+      "at": [
+        26.33016,
+        -81.82515
+      ]
+    },
+    {
+      "id": "n14125394609",
+      "name": "Bonita Beach Travel",
+      "kind": "travel_agency",
+      "at": [
+        26.33014,
+        -81.8249
+      ]
+    },
+    {
+      "id": "n14125394610",
+      "name": "Bonita Beach Tavern",
+      "kind": "bar",
+      "at": [
+        26.33014,
+        -81.82482
+      ]
+    },
+    {
+      "id": "n14125394612",
+      "name": "Joe Cool Beauty Barber",
+      "kind": "hairdresser",
+      "at": [
+        26.33014,
+        -81.8247
+      ]
+    },
+    {
+      "id": "n14125394613",
+      "name": "Enzo's Italian Ristorante & Bar",
+      "kind": "restaurant",
+      "at": [
+        26.33013,
+        -81.82457
+      ],
+      "cuisine": "italian"
+    },
+    {
+      "id": "n14125394614",
+      "name": "Everglades Shirt Factory",
+      "kind": "copyshop",
+      "at": [
+        26.33028,
+        -81.82323
+      ]
+    },
+    {
+      "id": "n14125394615",
+      "name": "Rootz Salon & Suites",
+      "kind": "hairdresser",
+      "at": [
+        26.33028,
+        -81.82301
+      ]
+    },
+    {
+      "id": "n14125394616",
+      "name": "Wylds Cafe",
+      "kind": "restaurant",
+      "at": [
+        26.33028,
+        -81.8229
+      ],
+      "cuisine": "american"
+    },
+    {
+      "id": "n14125394617",
+      "name": "Bubbles & Bows Pet Salon",
+      "kind": "pet_grooming",
+      "at": [
+        26.33027,
+        -81.82268
+      ]
+    },
+    {
+      "id": "n14125394623",
+      "name": "Muji Thai Country & Sushi",
+      "kind": "restaurant",
+      "at": [
+        26.33023,
+        -81.82159
+      ],
+      "cuisine": "thai"
+    },
+    {
+      "id": "n14125394625",
+      "name": "Affordable Import Furnishings",
+      "kind": "furniture",
+      "at": [
+        26.33019,
+        -81.82134
+      ]
+    },
+    {
+      "id": "n14125531649",
+      "name": "Top Knot Hair Studio",
+      "kind": "hairdresser",
+      "at": [
+        26.32263,
+        -81.81952
+      ]
+    },
+    {
+      "id": "n14125531650",
+      "name": "Ruffgers",
+      "kind": "pet",
+      "at": [
+        26.3228,
+        -81.81952
+      ]
+    },
+    {
+      "id": "n14125531651",
+      "name": "Flowers",
+      "kind": "florist",
+      "at": [
+        26.3227,
+        -81.81952
+      ]
+    },
+    {
+      "id": "n14125531652",
+      "name": "Salon Shine",
+      "kind": "hairdresser",
+      "at": [
+        26.32303,
+        -81.81996
+      ]
+    },
+    {
+      "id": "n14125531662",
+      "name": "Royal Scoop",
+      "kind": "ice_cream",
+      "at": [
+        26.32369,
+        -81.82004
+      ]
+    },
+    {
+      "id": "n14125531665",
+      "name": "Dee's",
+      "kind": "hairdresser",
+      "at": [
+        26.32675,
+        -81.81941
+      ]
+    },
+    {
+      "id": "n14133767247",
+      "name": "Mexico Lindo Restaurant + Lounge",
+      "kind": "restaurant",
+      "at": [
+        26.34524,
+        -81.7794
+      ],
+      "cuisine": "mexican"
+    },
+    {
+      "id": "n14134351299",
+      "name": "Bealls",
+      "kind": "department_store",
+      "at": [
+        26.29709,
+        -81.80408
+      ]
+    },
+    {
+      "id": "n14134351300",
+      "name": "Guitar Center",
+      "kind": "musical_instrument",
+      "at": [
+        26.29649,
+        -81.80439
+      ]
+    },
+    {
+      "id": "n14134354902",
+      "name": "Staples",
+      "kind": "stationery",
+      "at": [
+        26.29746,
+        -81.80367
+      ]
+    },
+    {
+      "id": "n14134354903",
+      "name": "Hue Nails & Spa",
+      "kind": "beauty",
+      "at": [
+        26.29765,
+        -81.80333
+      ]
+    },
+    {
+      "id": "n14134354905",
+      "name": "Tropical Smoothie Cafe",
+      "kind": "fast_food",
+      "at": [
+        26.29766,
+        -81.80326
+      ],
+      "cuisine": "juice"
+    },
+    {
+      "id": "n14134354906",
+      "name": "Fifth Third Bank",
+      "kind": "bank",
+      "at": [
+        26.29672,
+        -81.80281
+      ]
+    },
+    {
+      "id": "n14134354907",
+      "name": "Maguro",
+      "kind": "restaurant",
+      "at": [
+        26.29493,
+        -81.80341
+      ],
+      "cuisine": "sushi;steak_house"
+    },
+    {
+      "id": "n14134354909",
+      "name": "Salon Haven",
+      "kind": "beauty",
+      "at": [
+        26.29495,
+        -81.80306
+      ]
+    },
+    {
+      "id": "n14134354910",
+      "name": "Mattress Firm",
+      "kind": "bed",
+      "at": [
+        26.29525,
+        -81.80285
+      ]
+    },
+    {
+      "id": "n14134354911",
+      "name": "Club Champion",
+      "kind": "sports",
+      "at": [
+        26.29538,
+        -81.80285
+      ]
+    },
+    {
+      "id": "n14134354928",
+      "name": "City Furniture",
+      "kind": "furniture",
+      "at": [
+        26.29942,
+        -81.80165
+      ]
+    },
+    {
+      "id": "n14134354929",
+      "name": "Ashley HomeStore",
+      "kind": "furniture",
+      "at": [
+        26.30048,
+        -81.80217
+      ]
+    },
+    {
+      "id": "n14134355076",
+      "name": "Limoncello Ristorante",
+      "kind": "restaurant",
+      "at": [
+        26.29753,
+        -81.80143
+      ],
+      "cuisine": "italian"
+    },
+    {
+      "id": "n14134355077",
+      "name": "Hometown Jewelers",
+      "kind": "jewelry",
+      "at": [
+        26.29742,
+        -81.80147
+      ]
+    },
+    {
+      "id": "n14134355079",
+      "name": "Winfield Sandwich Shoppe",
+      "kind": "fast_food",
+      "at": [
+        26.29719,
+        -81.80154
+      ],
+      "cuisine": "sandwich"
+    },
+    {
+      "id": "n14134355080",
+      "name": "Zen Day Spa",
+      "kind": "massage",
+      "at": [
+        26.29712,
+        -81.80156
+      ]
+    },
+    {
+      "id": "n14134355081",
+      "name": "LC Nails",
+      "kind": "beauty",
+      "at": [
+        26.29702,
+        -81.80159
+      ]
+    },
+    {
+      "id": "n14134355084",
+      "name": "AT&T",
+      "kind": "mobile_phone",
+      "at": [
+        26.29682,
+        -81.80165
+      ]
+    },
+    {
+      "id": "n14134355086",
+      "name": "Once Upon a Child",
+      "kind": "clothes",
+      "at": [
+        26.29565,
+        -81.80127
+      ]
+    },
+    {
+      "id": "n14134355088",
+      "name": "Naples Mattress",
+      "kind": "bed",
+      "at": [
+        26.29575,
+        -81.80127
+      ]
+    },
+    {
+      "id": "n14134355089",
+      "name": "The Boardroom",
+      "kind": "restaurant",
+      "at": [
+        26.29377,
+        -81.80584
+      ],
+      "cuisine": "american"
+    },
+    {
+      "id": "n14134355090",
+      "name": "Boutique Interiors",
+      "kind": "interior_decoration",
+      "at": [
+        26.2939,
+        -81.80582
+      ]
+    },
+    {
+      "id": "n14137414192",
+      "name": "Zing Casual Living",
+      "kind": "furniture",
+      "at": [
+        26.31094,
+        -81.80576
+      ]
+    },
+    {
+      "id": "n14137414194",
+      "name": "Balayage Boutique",
+      "kind": "hairdresser",
+      "at": [
+        26.31166,
+        -81.80578
+      ]
+    },
+    {
+      "id": "n14137414196",
+      "name": "Lighting Design & Studio",
+      "kind": "lighting",
+      "at": [
+        26.31188,
+        -81.80579
+      ],
+      "website": "http://lightinganddesignstudio.com/"
+    },
+    {
+      "id": "n14137453312",
+      "name": "Baer's Furniture",
+      "kind": "furniture",
+      "at": [
+        26.30991,
+        -81.8056
+      ],
+      "website": "http://www.baers.com/"
+    },
+    {
+      "id": "n14417877848",
+      "name": "Trail Cafe & Grill",
+      "kind": "restaurant",
+      "at": [
+        26.28778,
+        -81.80139
+      ]
+    },
+    {
+      "id": "n14417877849",
+      "name": "Natural Nail Care Clinic",
+      "kind": "beauty",
+      "at": [
+        26.28785,
+        -81.80139
+      ]
+    },
+    {
+      "id": "n14417877851",
+      "name": "KB Patio Furniture",
+      "kind": "furniture",
+      "at": [
+        26.28802,
+        -81.80139
+      ]
+    },
+    {
+      "id": "n14417877852",
+      "name": "KB Patio Furniture & Home Decor",
+      "kind": "furniture",
+      "at": [
+        26.28845,
+        -81.80137
+      ]
+    },
+    {
+      "id": "n14418924978",
+      "name": "Tee 2 Court",
+      "kind": "clothes",
+      "at": [
+        26.29022,
+        -81.80142
+      ]
+    },
+    {
+      "id": "n14418924979",
+      "name": "Smoke Daddy Lounge & Kava Bar",
+      "kind": "e-cigarette",
+      "at": [
+        26.28996,
+        -81.80143
+      ]
+    },
+    {
+      "id": "n14418924980",
+      "name": "Elle & Ella Healthy Spa",
+      "kind": "beauty",
+      "at": [
+        26.28988,
+        -81.80143
+      ]
+    },
+    {
+      "id": "n14418924982",
+      "name": "Surroundings",
+      "kind": "furniture",
+      "at": [
+        26.28974,
+        -81.80143
+      ]
+    },
+    {
+      "id": "n14418924983",
+      "name": "Guadalupe Resale Shop",
+      "kind": "second_hand",
+      "at": [
+        26.28956,
+        -81.80142
+      ]
+    },
+    {
+      "id": "n14418924984",
+      "name": "ProAm Tennis & Pickleball",
+      "kind": "sports",
+      "at": [
+        26.29031,
+        -81.80142
+      ]
+    },
+    {
+      "id": "n14418924985",
+      "name": "Passage To India",
+      "kind": "restaurant",
+      "at": [
+        26.2895,
+        -81.80033
+      ],
+      "cuisine": "indian"
+    },
+    {
+      "id": "n14418924986",
+      "name": "Needlepoint In Paradise",
+      "kind": "craft",
+      "at": [
+        26.2896,
+        -81.80033
+      ]
+    },
+    {
+      "id": "n14418924987",
+      "name": "L'Auberge",
+      "kind": "restaurant",
+      "at": [
+        26.28972,
+        -81.80033
+      ],
+      "cuisine": "french"
+    },
+    {
+      "id": "n14418924988",
+      "name": "Rodeo Ladies Upscale Consignment Shop",
+      "kind": "second_hand",
+      "at": [
+        26.28982,
+        -81.80033
+      ]
+    },
+    {
+      "id": "n14418924989",
+      "name": "Running with Scissors Salon",
+      "kind": "hairdresser",
+      "at": [
+        26.28992,
+        -81.80033
+      ]
+    },
+    {
+      "id": "n14418924990",
+      "name": "Style One Salon & Spa",
+      "kind": "hairdresser",
+      "at": [
+        26.29036,
+        -81.80033
+      ]
+    },
+    {
+      "id": "n14418924991",
+      "name": "Jack's Seafood Bar & Grill",
+      "kind": "restaurant",
+      "at": [
+        26.29052,
+        -81.80033
+      ],
+      "cuisine": "seafood"
+    },
+    {
+      "id": "n14418977809",
+      "name": "Outdoor Decor Store",
+      "kind": "furniture",
+      "at": [
+        26.29092,
+        -81.8014
+      ]
+    },
+    {
+      "id": "n14418977810",
+      "name": "DN Nails",
+      "kind": "beauty",
+      "at": [
+        26.29091,
+        -81.80046
+      ]
+    },
+    {
+      "id": "n14418977811",
+      "name": "Organic Skincare & Bodyworx",
+      "kind": "beauty",
+      "at": [
+        26.29098,
+        -81.80046
+      ]
+    },
+    {
+      "id": "n14418977812",
+      "name": "Patty's Apparel",
+      "kind": "clothes",
+      "at": [
+        26.29108,
+        -81.80048
+      ]
+    },
+    {
+      "id": "n14418977813",
+      "name": "Flash Sew & Quilt",
+      "kind": "sewing",
+      "at": [
+        26.29119,
+        -81.80051
+      ]
+    },
+    {
+      "id": "n14418977815",
+      "name": "Abbey Tile & Stone",
+      "kind": "tiles",
+      "at": [
+        26.29148,
+        -81.80045
+      ]
+    },
+    {
+      "id": "n14418977817",
+      "name": "Abbey Carpet",
+      "kind": "carpet",
+      "at": [
+        26.29172,
+        -81.80145
+      ]
+    },
+    {
+      "id": "n14418977818",
+      "name": "Leader's",
+      "kind": "furniture",
+      "at": [
+        26.29247,
+        -81.80154
+      ]
+    },
+    {
+      "id": "n14418977823",
+      "name": "Kitchen & Bath Design Center",
+      "kind": "kitchen",
+      "at": [
+        26.29296,
+        -81.80116
+      ]
+    },
+    {
+      "id": "n14418977824",
+      "name": "Massage",
+      "kind": "massage",
+      "at": [
+        26.29303,
+        -81.80116
+      ]
+    },
+    {
+      "id": "n14418977825",
+      "name": "MY Shower Door",
+      "kind": "bathroom_furnishing",
+      "at": [
+        26.29308,
+        -81.80116
+      ]
+    },
+    {
+      "id": "n14418977827",
+      "name": "The Majestic Lounge",
+      "kind": "bar",
+      "at": [
+        26.2933,
+        -81.80116
+      ]
+    },
+    {
+      "id": "n14418977828",
+      "name": "Lindsey Blinds, Etc.",
+      "kind": "window_blind",
+      "at": [
+        26.29337,
+        -81.80116
+      ]
+    },
+    {
+      "id": "n14418977829",
+      "name": "Creative Cabinet & Millwork",
+      "kind": "kitchen",
+      "at": [
+        26.29343,
+        -81.80116
+      ]
+    },
+    {
+      "id": "n14418977830",
+      "name": "Three:Sixteen Wiggins Pass",
+      "kind": "cafe",
+      "at": [
+        26.2935,
+        -81.80117
+      ]
+    },
+    {
+      "id": "n14418977838",
+      "name": "1942 Mexican Grill",
+      "kind": "restaurant",
+      "at": [
+        26.29358,
+        -81.8003
+      ],
+      "cuisine": "mexican"
+    },
+    {
+      "id": "n14418977839",
+      "name": "A-Z Nails",
+      "kind": "beauty",
+      "at": [
+        26.29365,
+        -81.80031
+      ]
+    },
+    {
+      "id": "n14418977840",
+      "name": "Cafe Figaro",
+      "kind": "cafe",
+      "at": [
+        26.29372,
+        -81.80031
+      ]
+    },
+    {
+      "id": "n14418977842",
+      "name": "Hair Studio By Mercedes",
+      "kind": "hairdresser",
+      "at": [
+        26.29392,
+        -81.80031
+      ]
+    },
+    {
+      "id": "n14418977844",
+      "name": "Mykonos Kuzina Mediterranean Cuisine",
+      "kind": "restaurant",
+      "at": [
+        26.29408,
+        -81.80031
+      ],
+      "cuisine": "greek"
+    },
+    {
+      "id": "n14418977845",
+      "name": "Circle K",
+      "kind": "convenience",
+      "at": [
+        26.29479,
+        -81.80135
+      ]
+    },
+    {
+      "id": "n14418977884",
+      "name": "Mercedes-Benz of Bonita Springs",
+      "kind": "car",
+      "at": [
+        26.30303,
+        -81.8033
+      ]
+    },
+    {
+      "id": "n14418978076",
+      "name": "Kane's Furniture",
+      "kind": "furniture",
+      "at": [
+        26.30578,
+        -81.80364
+      ]
+    },
+    {
+      "id": "n14418978079",
+      "name": "Angela Fine Furnishings",
+      "kind": "furniture",
+      "at": [
+        26.30503,
+        -81.80339
+      ]
+    },
+    {
+      "id": "n14418978080",
+      "name": "O'mei China Cuisine",
+      "kind": "restaurant",
+      "at": [
+        26.30495,
+        -81.80318
+      ],
+      "cuisine": "chinese"
+    },
+    {
+      "id": "n14418978081",
+      "name": "The Print Shop",
+      "kind": "copyshop",
+      "at": [
+        26.30489,
+        -81.80317
+      ]
+    },
+    {
+      "id": "n14418978082",
+      "name": "El Guacho Trattoria",
+      "kind": "restaurant",
+      "at": [
+        26.30504,
+        -81.80331
+      ],
+      "cuisine": "italian"
+    },
+    {
+      "id": "n14418978085",
+      "name": "Aroma Indian Cuisine",
+      "kind": "restaurant",
+      "at": [
+        26.30468,
+        -81.80313
+      ],
+      "cuisine": "indian"
+    },
+    {
+      "id": "n14418978086",
+      "name": "DaVinci Nails & Spa",
+      "kind": "beauty",
+      "at": [
+        26.3046,
+        -81.80312
+      ]
+    },
+    {
+      "id": "n14418978087",
+      "name": "Ephiphany Salon",
+      "kind": "hairdresser",
+      "at": [
+        26.30453,
+        -81.8031
+      ]
+    },
+    {
+      "id": "n14418978088",
+      "name": "The Pewter Mug North",
+      "kind": "restaurant",
+      "at": [
+        26.3044,
+        -81.80308
+      ]
+    },
+    {
+      "id": "n14418978089",
+      "name": "Allie's Boutique",
+      "kind": "clothes",
+      "at": [
+        26.30405,
+        -81.80301
+      ]
+    },
+    {
+      "id": "n14418978090",
+      "name": "St. John's Shoppe",
+      "kind": "second_hand",
+      "at": [
+        26.30414,
+        -81.80304
+      ]
+    },
+    {
+      "id": "n14418978091",
+      "name": "Bernie's City Diner",
+      "kind": "restaurant",
+      "at": [
+        26.30399,
+        -81.803
+      ],
+      "cuisine": "diner"
+    },
+    {
+      "id": "n14418978092",
+      "name": "Phenix Salon Suites",
+      "kind": "beauty",
+      "at": [
+        26.30387,
+        -81.80298
+      ]
+    },
+    {
+      "id": "n14485454059",
+      "name": "Life Jacket Loaner Station",
+      "kind": "rental",
+      "at": [
+        26.30476,
+        -81.83514
+      ]
+    },
+    {
+      "id": "n14485454085",
+      "name": "Barefoot Oasis",
+      "kind": "restaurant",
+      "at": [
+        26.30459,
+        -81.83511
+      ]
+    },
+    {
+      "id": "n14490027439",
+      "name": "McDonald's",
+      "kind": "fast_food",
+      "at": [
+        26.32748,
+        -81.80501
+      ],
+      "cuisine": "burger",
+      "address": "28215 South Tamiami Trail",
+      "website": "https://www.mcdonalds.com/us/en-us/location/6187.html",
+      "hours": "24/7",
+      "checked": "2024-02-01"
+    },
+    {
+      "id": "n14490027440",
+      "name": "KFC",
+      "kind": "fast_food",
+      "at": [
+        26.3272,
+        -81.80621
+      ],
+      "cuisine": "chicken",
+      "address": "28200 South Tamiami Trail",
+      "website": "https://locations.kfc.com/fl/bonita-springs/28200-s-tamiami-trail",
+      "hours": "10:30-22:00"
+    },
+    {
+      "id": "n14490027441",
+      "name": "Wendy's",
+      "kind": "fast_food",
+      "at": [
+        26.32869,
+        -81.80639
+      ],
+      "cuisine": "burger",
+      "address": "28140 South Tamiami Trail",
+      "website": "https://locations.wendys.com/united-states/fl/bonita-springs/28140-s-tamiami-trail",
+      "hours": "08:00-00:00"
+    },
+    {
+      "id": "n14490027442",
+      "name": "Best of Everything",
+      "kind": "gift",
+      "at": [
+        26.32771,
+        -81.80622
+      ]
+    },
+    {
+      "id": "n14490027443",
+      "name": "Popeyes",
+      "kind": "fast_food",
+      "at": [
+        26.32802,
+        -81.8063
+      ],
+      "cuisine": "chicken"
+    },
+    {
+      "id": "n14490027447",
+      "name": "Affordable Auto & Tire Service",
+      "kind": "car_repair",
+      "at": [
+        26.33292,
+        -81.80435
+      ],
+      "address": "27861 Crown Lake Boulevard"
+    },
+    {
+      "id": "n14490027448",
+      "name": "Tuffy Auto Service Center",
+      "kind": "car_repair",
+      "at": [
+        26.33461,
+        -81.80682
+      ]
+    },
+    {
+      "id": "n14490027449",
+      "name": "The Lock Up",
+      "kind": "storage_rental",
+      "at": [
+        26.33635,
+        -81.80578
+      ]
+    },
+    {
+      "id": "n2885581229",
+      "name": "J. Anthony Salon & Spa",
+      "kind": "hairdresser",
+      "at": [
+        26.36252,
+        -81.80596
+      ],
+      "address": "25987 Tamiami Trail",
+      "website": "https://www.vagaro.com/JAnthonySalon",
+      "hours": "Mo 10:00-15:00; Tu-Fr 09:30-17:00; Sa 10:00-16:00"
+    },
+    {
+      "id": "n2953259082",
+      "name": "Coconut Jack's",
+      "kind": "restaurant",
+      "at": [
+        26.33071,
+        -81.84143
+      ],
+      "cuisine": "seafood"
+    },
+    {
+      "id": "n2953259083",
+      "name": "Doc's Beach House",
+      "kind": "restaurant",
+      "at": [
+        26.33191,
+        -81.84592
+      ],
+      "cuisine": "american",
+      "address": "27908 Hickory Boulevard",
+      "website": "https://docsbeachhouse.com/"
+    },
+    {
+      "id": "n3024793015",
+      "name": "Bonita Liquor",
+      "kind": "alcohol",
+      "at": [
+        26.33047,
+        -81.78078
+      ],
+      "address": "116 10347 Bonita Beach Rd"
+    },
+    {
+      "id": "n3094086677",
+      "name": "Reje Universal Supermarket",
+      "kind": "supermarket",
+      "at": [
+        26.35046,
+        -81.77885
+      ],
+      "address": "26611 Old 41 Rd"
+    },
+    {
+      "id": "n3094263603",
+      "name": "Family Dollar",
+      "kind": "variety_store",
+      "at": [
+        26.34791,
+        -81.77878
+      ]
+    },
+    {
+      "id": "n3121353251",
+      "name": "Miramar Beach Club",
+      "kind": "restaurant",
+      "at": [
+        26.31145,
+        -81.83745
+      ],
+      "cuisine": "regional"
+    },
+    {
+      "id": "n3278323820",
+      "name": "Hello Coffee",
+      "kind": "cafe",
+      "at": [
+        26.31075,
+        -81.80575
+      ],
+      "cuisine": "coffee_shop",
+      "address": "15495 Tamiami Trail North"
+    },
+    {
+      "id": "n3278483561",
+      "name": "Papa John's",
+      "kind": "fast_food",
+      "at": [
+        26.33111,
+        -81.80669
+      ],
+      "cuisine": "pizza",
+      "address": "27990 South Tamiami Trail",
+      "website": "https://locations.papajohns.com/united-states/fl/34134/bonita-springs/27990-s-tamiami-trl",
+      "hours": "Mo-Th 10:00-24:00; Fr-Sa 10:00-01:00; Su 10:00-24:00"
+    },
+    {
+      "id": "n3278483562",
+      "name": "Publix",
+      "kind": "supermarket",
+      "at": [
+        26.33205,
+        -81.80849
+      ],
+      "address": "3304 Bonita Beach Road",
+      "website": "https://www.publix.com/locations/1449",
+      "hours": "Mo-Su 07:00-22:00"
+    },
+    {
+      "id": "n3278483563",
+      "name": "Walgreens",
+      "kind": "pharmacy",
+      "at": [
+        26.32984,
+        -81.8065
+      ]
+    },
+    {
+      "id": "n4156395672",
+      "name": "Mel's Dinner",
+      "kind": "restaurant",
+      "at": [
+        26.32036,
+        -81.80589
+      ],
+      "address": "Trails Edge Boulevard"
+    },
+    {
+      "id": "n4403401092",
+      "name": "China Wok",
+      "kind": "fast_food",
+      "at": [
+        26.33183,
+        -81.8091
+      ],
+      "cuisine": "chinese",
+      "address": "3300 Bonita Beach Road, Suite 123",
+      "website": "http://www.bonitachinawok.com/"
+    },
+    {
+      "id": "n4403419793",
+      "name": "Liquors",
+      "kind": "alcohol",
+      "at": [
+        26.3314,
+        -81.81043
+      ]
+    },
+    {
+      "id": "n4403420590",
+      "name": "Komoon Thai Sushi Ceviche",
+      "kind": "restaurant",
+      "at": [
+        26.33108,
+        -81.81049
+      ],
+      "cuisine": "thai",
+      "address": "3300 Bonita Beach Rd, Suite 101",
+      "website": "https://komoonthai.com/"
+    },
+    {
+      "id": "n4404543190",
+      "name": "Momentum Brewhouse",
+      "kind": "bar",
+      "at": [
+        26.3313,
+        -81.7898
+      ],
+      "address": "9786 Bonita Beach Road Southeast",
+      "hours": "We-Fr 17:00-22:00; Sa 12:00-22:00; Su 12:00-20:00"
+    },
+    {
+      "id": "n4407202589",
+      "name": "Iguana Mia",
+      "kind": "restaurant",
+      "at": [
+        26.32992,
+        -81.80516
+      ],
+      "cuisine": "mexican",
+      "address": "28051 South Tamiami Trail",
+      "hours": "Mo-Su 11:00-21:00; Fr,Sa 11:00-22:00"
+    },
+    {
+      "id": "n4538996911",
+      "name": "Napa Auto Parts",
+      "kind": "car_repair",
+      "at": [
+        26.34087,
+        -81.77811
+      ],
+      "address": "10525 Reynolds Street",
+      "website": "https://www.napaautopartsfl.com/"
+    },
+    {
+      "id": "n5714265921",
+      "name": "Trackside Donuts & Cafe",
+      "kind": "cafe",
+      "at": [
+        26.33076,
+        -81.77918
+      ],
+      "address": "28001 Old 41 Road"
+    },
+    {
+      "id": "n6238845486",
+      "name": "Resturante Enrico",
+      "kind": "restaurant",
+      "at": [
+        26.34764,
+        -81.80513
+      ],
+      "address": "26831 Tamiami Trail",
+      "website": "http://resturantenrico.com/",
+      "hours": "Mo-Su 11:00-22:00"
+    },
+    {
+      "id": "n6306356559",
+      "name": "Survey Cafe",
+      "kind": "cafe",
+      "at": [
+        26.34139,
+        -81.77826
+      ],
+      "cuisine": "french",
+      "address": "10530 Wilson Street",
+      "website": "https://www.surveycafedowntown.com/",
+      "hours": "Tu-Sa 08:30-14:00; Fr-Sa 15:30-20:30; Su 08:00-14:00"
+    },
+    {
+      "id": "n6308786369",
+      "name": "Ahana's Bombay Grille",
+      "kind": "restaurant",
+      "at": [
+        26.32996,
+        -81.80916
+      ],
+      "cuisine": "indian",
+      "hours": "Mo-Sa 11:00-15:00,17:00-21:00"
+    },
+    {
+      "id": "n6473128969",
+      "name": "A Table Apart Global Cuisine",
+      "kind": "restaurant",
+      "at": [
+        26.33016,
+        -81.8236
+      ],
+      "cuisine": "seafood;hawaiian",
+      "address": "4295 Bonita Beach Road Southwest",
+      "website": "https://atableapart.com/"
+    },
+    {
+      "id": "n6745126099",
+      "name": "Stan's Super Subs",
+      "kind": "fast_food",
+      "at": [
+        26.34714,
+        -81.77942
+      ],
+      "cuisine": "sandwich",
+      "address": "26880 Old 41 Road",
+      "website": "https://www.stanssubs.com/",
+      "hours": "Mo-Sa 10:00-19:00"
+    },
+    {
+      "id": "n7576251927",
+      "name": "Old 41 Restaurant",
+      "kind": "restaurant",
+      "at": [
+        26.37191,
+        -81.80143
+      ],
+      "cuisine": "american;coffee_shop;burger;sandwich;fish_and_chips",
+      "address": "25091 Bernwood Drive",
+      "website": "https://old41.com/",
+      "hours": "Mo-Su 07:00-14:30"
+    },
+    {
+      "id": "n7866268485",
+      "name": "Bonita Springs Farmers Market",
+      "kind": "greengrocer",
+      "at": [
+        26.34951,
+        -81.8082
+      ]
+    },
+    {
+      "id": "n8255112943",
+      "name": "Johnny Malloy's Sports Pub",
+      "kind": "restaurant",
+      "at": [
+        26.33058,
+        -81.78012
+      ],
+      "cuisine": "pizza;burger",
+      "address": "10347 Bonita Beach Road",
+      "website": "https://www.johnnymalloysflorida.com/",
+      "hours": "Mo-Th 11:00-24:00; Fr-Su 00:00-02:00,11:00-24:00"
+    },
+    {
+      "id": "n8301426618",
+      "name": "IHOP",
+      "kind": "restaurant",
+      "at": [
+        26.34437,
+        -81.8065
+      ],
+      "cuisine": "breakfast;pancake"
+    },
+    {
+      "id": "n8855617282",
+      "name": "Rebel",
+      "kind": "convenience",
+      "at": [
+        26.34516,
+        -81.77863
+      ],
+      "address": "27001 Old 41 Road"
+    },
+    {
+      "id": "w202511715",
+      "name": "Prado Theatres",
+      "kind": "cinema",
+      "at": [
+        26.37148,
+        -81.8053
+      ],
+      "website": "https://www.pradostadium12.com/"
+    },
+    {
+      "id": "w304713642",
+      "name": "Dollar General",
+      "kind": "variety_store",
+      "at": [
+        26.35347,
+        -81.77995
+      ],
+      "website": "https://www.dollargeneral.com/store-directory/fl/bonita-springs/13927"
+    },
+    {
+      "id": "w523756388",
+      "name": "Midgard Self Srorage",
+      "kind": "storage_rental",
+      "at": [
+        26.31134,
+        -81.79122
+      ],
+      "address": "15600 Old US Hwy 41",
+      "hours": "Mo-Su 08:00-19:00"
+    },
+    {
+      "id": "w524527802",
+      "name": "Outback Steakhouse",
+      "kind": "restaurant",
+      "at": [
+        26.34461,
+        -81.80667
+      ],
+      "cuisine": "american;steak",
+      "address": "27230 Bay Landing Drive"
+    },
+    {
+      "id": "w524527804",
+      "name": "Carrabba's Italian Grill",
+      "kind": "restaurant",
+      "at": [
+        26.34553,
+        -81.80665
+      ],
+      "cuisine": "italian",
+      "address": "27220 Bay Landing Drive"
+    },
+    {
+      "id": "w524557381",
+      "name": "Bonita Boat Center",
+      "kind": "yes",
+      "at": [
+        26.33503,
+        -81.807
+      ]
+    },
+    {
+      "id": "w524557383",
+      "name": "Chase",
+      "kind": "bank",
+      "at": [
+        26.33375,
+        -81.80688
+      ],
+      "website": "https://locator.chase.com/fl/bonita-springs/27820-s-tamiami-trl",
+      "hours": "Mo-Fr 09:00-17:00; Sa-Su closed",
+      "checked": "2024-09-17"
+    },
+    {
+      "id": "w524557384",
+      "name": "AutoZone",
+      "kind": "car_parts",
+      "at": [
+        26.33307,
+        -81.80683
+      ],
+      "website": "https://www.autozone.com/locations/fl/bonita-springs/27890-s-tamiami-trl.html"
+    },
+    {
+      "id": "w524557385",
+      "name": "CVS Pharmacy",
+      "kind": "chemist",
+      "at": [
+        26.33303,
+        -81.80544
+      ],
+      "website": "https://www.cvs.com/store-locator/bonita-springs-fl-pharmacies/27841-crown-lake-blvd-po-2327-bonita-springs-fl-34135/storeid=3552"
+    },
+    {
+      "id": "w524557386",
+      "name": "Darker Side Tattoo Studio",
+      "kind": "tattoo",
+      "at": [
+        26.33361,
+        -81.80564
+      ]
+    },
+    {
+      "id": "w524557388",
+      "name": "Palm Casual",
+      "kind": "furniture",
+      "at": [
+        26.33409,
+        -81.80548
+      ],
+      "address": "27801 South Tamiami Trail",
+      "website": "https://palmcasual.com/locations/bonita-springs/",
+      "hours": "Mo-Sa 09:00-17:00; Su off"
+    },
+    {
+      "id": "w524557389",
+      "name": "Advance Auto Parts",
+      "kind": "car_parts",
+      "at": [
+        26.33459,
+        -81.80553
+      ],
+      "website": "https://stores.advanceautoparts.com/fl/bonita-springs/27791-s-tamiami-trl"
+    },
+    {
+      "id": "w524770804",
+      "name": "Burger King",
+      "kind": "fast_food",
+      "at": [
+        26.35057,
+        -81.80702
+      ],
+      "cuisine": "burger",
+      "address": "26799 Tamiami Trail",
+      "website": "https://www.bk.com/store-locator/store/restaurant_7663"
+    },
+    {
+      "id": "w880270366",
+      "name": "7-Eleven",
+      "kind": "convenience",
+      "at": [
+        26.33117,
+        -81.80674
+      ],
+      "website": "https://www.7-eleven.com/locations/fl/bonita-springs/27990-tamiami-trail-40327"
+    },
+    {
+      "id": "w974057219",
+      "name": "Downtown Coffee and Wine Company",
+      "kind": "yes",
+      "at": [
+        26.33752,
+        -81.77922
+      ],
+      "cuisine": "coffee_shop",
+      "address": "27546 old 41 road"
+    }
+  ]
+}

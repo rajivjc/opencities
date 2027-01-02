@@ -1,0 +1,64 @@
+{
+  "id": "w551745816",
+  "name": "Four Freedoms Recreation Center",
+  "by": "unbowedgod",
+  "facts": {
+    "height": {
+      "value": 7,
+      "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_A_2018_LAS_2019/ept-data/10-443-494-510.laz",
+      "checked": "2026-12-26"
+    }
+  },
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/way/551745816/full.json",
+    "https://www.fisheries.noaa.gov/inport/item/59066"
+  ],
+  "notes": "The OSM outline follows the L-shaped recreation center. The 2018 Southwest Florida survey shows a long ridge running northwest, a lower continuation at its northwest end and a cross gable toward the northeast. The main ridge is about 8.3 m above datum with ground near 1.3 m. Eaves, transitions, colors and windows are approximate. Tall tree returns along the edge are excluded.",
+  "sections": [
+    {
+      "outline": [
+        [26.5609631, -81.9622087],
+        [26.56107011, -81.96205745],
+        [26.5611875, -81.9621618],
+        [26.56108317, -81.96231017]
+      ],
+      "top": 7,
+      "roof": "gable",
+      "roofHeight": 2.9,
+      "wall": "#e8e0cc",
+      "roofColor": "#a7a7a1",
+      "windows": "separate",
+      "ridge": "short"
+    },
+    {
+      "outline": [
+        [26.56108317, -81.96231017],
+        [26.5611875, -81.9621618],
+        [26.5612474, -81.9622195],
+        [26.5611455, -81.962363]
+      ],
+      "top": 6.25,
+      "roof": "gable",
+      "roofHeight": 2.65,
+      "wall": "#e8e0cc",
+      "roofColor": "#b4b3af",
+      "windows": "separate",
+      "ridge": "short"
+    },
+    {
+      "outline": [
+        [26.56107011, -81.96205745],
+        [26.5611443, -81.9619526],
+        [26.5612614, -81.9620582],
+        [26.5611875, -81.9621618]
+      ],
+      "top": 5.8,
+      "roof": "gable",
+      "roofHeight": 2.5,
+      "wall": "#e8e0cc",
+      "roofColor": "#a7a7a1",
+      "windows": "separate",
+      "ridge": "short"
+    }
+  ]
+}

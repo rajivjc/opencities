@@ -1,0 +1,61 @@
+{
+ "id": "w924521910",
+ "name": "Volta Regional Museum",
+ "by": "dickinsonre",
+ "facts": {},
+ "shapeSources": [
+  "https://www.openstreetmap.org/way/924521910",
+  "https://commons.wikimedia.org/wiki/File:Volta_Regional_Museum.jpg"
+ ],
+ "notes": "Plain blocks on purpose, because we found no date or architect that shows the design is out of copyright. The outline is from OpenStreetMap. No source for a height was found, so the heights and the colors are estimated from an open photo. OpenStreetMap marks the museum as a point, and this is the building at that point.",
+ "sections": [
+  {
+   "outline": [
+    [
+     6.6085272,
+     0.4687856
+    ],
+    [
+     6.6086556,
+     0.4689174
+    ],
+    [
+     6.6087868,
+     0.4687884
+    ],
+    [
+     6.6086584,
+     0.4686566
+    ]
+   ],
+   "top": 4.9,
+   "wall": "#dfe3dc",
+   "windows": "none"
+  },
+  {
+   "outline": [
+    [
+     6.6085132,
+     0.4687855
+    ],
+    [
+     6.6086555,
+     0.4689315
+    ],
+    [
+     6.6088008,
+     0.4687885
+    ],
+    [
+     6.6086585,
+     0.4686425
+    ]
+   ],
+   "top": 5.9,
+   "wall": "#c9c5ba",
+   "windows": "none",
+   "base": 4.9,
+   "roofColor": "#a9a498"
+  }
+ ]
+}

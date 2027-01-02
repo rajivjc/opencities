@@ -1,0 +1,28 @@
+{
+  "id": "w389796182",
+  "name": "Q22",
+  "by": "pablo-mano",
+  "facts": {
+    "height": {
+      "value": 195,
+      "source": "https://www.skyscrapercenter.com/warsaw/q22-tower/15468",
+      "checked": "2026-12-25"
+    },
+    "floors": {
+      "value": 42,
+      "source": "https://www.skyscrapercenter.com/warsaw/q22-tower/15468",
+      "checked": "2026-12-25"
+    },
+    "year": {
+      "value": "2016",
+      "source": "https://www.skyscrapercenter.com/warsaw/q22-tower/15468",
+      "checked": "2026-12-25"
+    }
+  },
+  "shapeSources": [
+    "https://www.openstreetmap.org/way/389796182",
+    "https://commons.wikimedia.org/wiki/File:Q22_Warszawa_2016.jpg",
+    "https://commons.wikimedia.org/wiki/File:Q22_z_WTT.jpg"
+  ],
+  "notes": "195 m includes the mast. The roof is at 159 m on the map, and the same page gives 155 m. GUGiK's surface model of April 2025 gives 155 to 159 m."
+}

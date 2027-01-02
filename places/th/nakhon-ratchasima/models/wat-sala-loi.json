@@ -1,0 +1,17 @@
+{
+  "id": "wat-sala-loi",
+  "name": "Wat Sala Loi",
+  "building": "w460464456",
+  "by": "MrBigleg",
+  "at": [
+    14.980707,
+    102.117124
+  ],
+  "source": "https://www.openstreetmap.org/way/460464456",
+  "license": "ODbL-1.0",
+  "near": true,
+  "replaces": [],
+  "notes": "Drawn in code by site/scripts/art/nakhon-ratchasima.mjs. The length and width are the outline on the map. No published height was found. The height of about 15 m and the colors are estimated from openly licensed photos on Wikimedia Commons. A simple shape on purpose, because the hall is modern: only a base, walls and a roof, as plain forms.",
+  "corners": [-133,-15,-45,259,0,-16,0,36,0,-259,0,16,266,-36,90,0,36,0,-259,-36,16,0,36,0,4,0,-94,239,0,-16,0,59,0,-239,0,16,244,-59,66,0,59,0,-239,-59,16,0,59,0,-16,-1,-94,259,0,-17,4,66,54,-260,0,16,263,-66,37,-259,0,17],
+  "faces": [["#a49c90","plain",0,1,2,0,2,3,1,4,5,1,5,2,4,6,7,4,7,5,6,0,3,6,3,7,3,2,5,3,5,7,1,6,4,1,0,6],["#6b3524","plain",8,9,10,8,10,11,9,12,13,9,13,10,12,14,15,12,15,13,14,8,11,14,11,15,11,10,13,11,13,15,9,14,12,9,8,14],["#b8683a","plain",16,17,18,16,18,19,20,21,19,20,19,18,17,20,18,21,16,19,21,20,17,21,17,16]]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "w1131972017",
+  "name": "Building",
+  "by": "unbowedgod",
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/way/1131972017/full.json",
+    "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_A_2018_LAS_2019/ept.json",
+    "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPPlus/ImageServer/exportImage?bbox=-81.7210669,26.5876378,-81.7204841,26.5881588&bboxSR=4326&imageSR=4326&size=480,480&adjustAspectRatio=false&format=jpg&compressionQuality=95&interpolation=RSP_BilinearInterpolation&f=image"
+  ],
+  "notes": "Survey A canopy correction from 11 m. The archived crown extends beyond the footprint. The later aerial shows a low paired roof with driveways. The replacement height, roof form and colors are estimates. The mapped outline is retained.",
+  "sections": [
+    {"outline": [[26.5878543, -81.7208959], [26.5878333, -81.7208417], [26.5878434, -81.7208368], [26.5878198, -81.7207759], [26.5878036, -81.7207837], [26.5877835, -81.7207318], [26.5879288, -81.7206613], [26.5879464, -81.7207064], [26.5879706, -81.7206947], [26.5879977, -81.7207647], [26.5879775, -81.7207745], [26.5879977, -81.7208264]], "base": 0, "top": 5.8, "roof": "gable", "wall": "#dcd6c9", "roofColor": "#9a958d", "windows": "separate", "roofHeight": 2.15}
+  ]
+}

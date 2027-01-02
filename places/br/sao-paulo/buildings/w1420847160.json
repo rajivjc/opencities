@@ -1,0 +1,20 @@
+{
+  "id": "w1420847160",
+  "name": "Hangar do Campo de Marte",
+  "by": "Iucarassi",
+  "shapeSources": [
+    "https://www.openstreetmap.org/way/1420847160",
+    "https://data.inpe.br/bdc/stac/v1/collections/CB4A-WPM-PCA-FUSED-1/items/CBERS4A_WPM_PCA_RGB321_20250227_203_143"
+  ],
+  "notes": "OpenStreetMap gives the footprint and identifies this as a hangar. The height and sliding door layout are estimated from the span. Roof pitch and colors are estimates using the February 2025 INPE image.",
+  "sections": [
+    {"outline":[[-23.5128223,-46.6385733],[-23.5127576,-46.6381667],[-23.5122258,-46.6382764],[-23.5122339,-46.6383352],[-23.5123974,-46.6383019],[-23.5124037,-46.6383391],[-23.5123768,-46.638346],[-23.5124271,-46.6386516]],"top":9,"wall":"#c7c7bc","windows":"none","roof":"gable","roofHeight":1.7,"roofColor":"#afb4b6"},
+    {"outline":[[-23.5128181,-46.6385641],[-23.5127565,-46.6381769],[-23.5127636,-46.6381755],[-23.5128252,-46.6385628]],"top":6,"wall":"#49565e","windows":"none"},
+    {"outline":[[-23.5128174,-46.6385593],[-23.5128057,-46.6384862],[-23.5128163,-46.6384842],[-23.512828,-46.6385573]],"top":5.75,"wall":"#9caab1","windows":"none"},
+    {"outline":[[-23.5128053,-46.6384838],[-23.5127937,-46.6384107],[-23.5128043,-46.6384087],[-23.512816,-46.6384818]],"top":5.75,"wall":"#8d9ca4","windows":"none"},
+    {"outline":[[-23.5127933,-46.6384083],[-23.5127817,-46.6383352],[-23.5127923,-46.6383331],[-23.5128039,-46.6384063]],"top":5.75,"wall":"#9caab1","windows":"none"},
+    {"outline":[[-23.5127813,-46.6383327],[-23.5127697,-46.6382596],[-23.5127803,-46.6382576],[-23.5127919,-46.6383307]],"top":5.75,"wall":"#8d9ca4","windows":"none"},
+    {"outline":[[-23.5127693,-46.6382572],[-23.5127577,-46.6381841],[-23.5127683,-46.6381821],[-23.5127799,-46.6382552]],"top":5.75,"wall":"#9caab1","windows":"none"},
+    {"outline":[[-23.5128193,-46.6385712],[-23.5127554,-46.6381698],[-23.51277,-46.6381671],[-23.5128339,-46.6385684]],"base":5.75,"top":6.5,"wall":"#acb7b8","windows":"none"}
+  ]
+}

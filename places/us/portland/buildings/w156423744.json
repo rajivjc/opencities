@@ -1,0 +1,19 @@
+{
+ "id": "w156423744",
+ "name": "Portland Union Station",
+ "by": "zhou-boxuan",
+ "shapeSources": [
+  "https://www.usgs.gov/3d-elevation-program",
+  "https://www.openstreetmap.org/way/156423744",
+  "https://commons.wikimedia.org/wiki/File:Portland_Union_Station_from_pedestrian_overpass.jpg",
+  "https://commons.wikimedia.org/wiki/File:Clock_tower_-_Portland_Union_Station_-_Portland,_Oregon_-_DSC01154.jpg"
+ ],
+ "notes": "The original 2019 scan estimate includes the flagpole. The detailed landmark now supplies the shape. The earlier sections and measurements are linked in SOURCES.md.",
+ "facts": {
+  "height": {
+   "value": 55.5,
+   "source": "https://github.com/william-wei-zhu/opencities/blob/43d5d7edeae26f33fb85776eabebeb764878ffe6/places/us/portland/buildings/w156423744.json",
+   "checked": "2026-12-27"
+  }
+ }
+}

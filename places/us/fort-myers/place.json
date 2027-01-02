@@ -1,0 +1,175 @@
+{
+  "id": "us/fort-myers",
+  "name": "Fort Myers",
+  "region": "Florida",
+  "country": "United States",
+  "names": {
+    "zh": {
+      "name": "Fort Myers",
+      "region": "佛罗里达州"
+    },
+    "es": {
+      "name": "Fort Myers",
+      "region": "Florida"
+    },
+    "fr": {
+      "name": "Fort Myers",
+      "region": "Floride"
+    },
+    "ja": {
+      "name": "Fort Myers",
+      "region": "フロリダ州"
+    },
+    "de": {
+      "name": "Fort Myers",
+      "region": "Florida"
+    },
+    "pt": {
+      "name": "Fort Myers",
+      "region": "Flórida"
+    },
+    "it": {
+      "name": "Fort Myers",
+      "region": "Florida"
+    },
+    "ko": {
+      "name": "Fort Myers",
+      "region": "플로리다"
+    },
+    "hi": {
+      "name": "Fort Myers",
+      "region": "फ़्लोरिडा"
+    },
+    "pl": {
+      "name": "Fort Myers",
+      "region": "Floryda"
+    },
+    "ru": {
+      "name": "Форт Майерс",
+      "region": "Флорида"
+    },
+    "he": {
+      "name": "Fort Myers",
+      "region": "פלורידה"
+    },
+    "fi": {
+      "name": "Fort Myers",
+      "region": "Florida"
+    },
+    "ar": {
+      "name": "Fort Myers",
+      "region": "فلوريدا"
+    },
+    "id": {
+      "name": "Fort Myers",
+      "region": "Florida"
+    },
+    "tr": {
+      "name": "Fort Myers",
+      "region": "Florida"
+    },
+    "vi": {
+      "name": "Fort Myers",
+      "region": "Florida"
+    },
+    "ne": {
+      "name": "Fort Myers",
+      "region": "फ्लोरिडा"
+    },
+    "th": {
+      "name": "Fort Myers",
+      "region": "รัฐฟลอริดา"
+    }
+  },
+  "kind": "city",
+  "center": [
+    26.63,
+    -81.884
+  ],
+  "reach": 4000,
+  "population": 68190,
+  "populationSource": "https://www.openstreetmap.org/relation/118879",
+  "qualifies": "Fort Myers has about 68,190 people.",
+  "osm": "relation/118879",
+  "wikidata": "Q506451",
+  "style": "florida",
+  "maintainers": [
+    "unbowedgod"
+  ],
+  "view": {
+    "at": [
+      26.6428,
+      -81.8712
+    ],
+    "facing": 42,
+    "distance": 1350,
+    "rise": 0.32
+  },
+  "walk": {
+    "at": [
+      26.6446,
+      -81.8732
+    ],
+    "facing": 70
+  },
+  "landmarks": [
+    {"id":"w128632086","name":"Edison and Ford Winter Estates","wikidata":"Q5338443","also":["w207535244","w207536373","w128632071","w128632082"],"names":{"zh":"愛迪生暨福特冬季別館","es":"Fincas de Invierno de Edison y Ford"}},
+    {"id":"w215237364","name":"Old Lee County Courthouse","wikidata":"Q7084359","names":{}},
+    {"id":"w362699341","name":"Sidney & Berne Davis Art Center"},
+    {"id":"w912185750","name":"Burroughs Home and Gardens","wikidata":"Q6938910","names":{"fr":"Murphy-Burroughs House"}},
+    {"id":"w173402900","name":"IMAG History & Science Center","wikidata":"Q16901498","names":{}}
+  ],
+  "photos": [
+    800,
+    1840,
+    4200
+  ],
+  "counts": {
+    "mapped": 15527,
+    "drawn": 15527,
+    "recorded": 8,
+    "floors": 274,
+    "guessed": 15245,
+    "sections": 308,
+    "bridges": 55,
+    "trees": 23982,
+    "mappedTrees": 349,
+    "canopy": 23633,
+    "measured": 15236,
+    "notMeasured": 290
+  },
+  "relief": 5,
+  "built": "2026-12-27",
+  "added": "2026-12-27",
+  "famousTrees": [
+    {"species": "Roystonea regia", "streets": ["McGregor Boulevard"], "rows": true, "apart": 13, "tall": 18, "source": "https://www.hmdb.org/m.asp?m=282822", "checked": "2026-12-30"}
+  ],
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights"
+    },
+    {
+      "name": "USDA NAIP through USGS",
+      "license": "Public domain",
+      "url": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip",
+      "used": "Aerial photos, and where trees stand in parks"
+    },
+    {
+      "name": "US Geological Survey 3DEP",
+      "license": "Public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "used": "Building heights and ground heights from the 2019 laser scan"
+    }
+  ],
+  "measured": "2026-12-27",
+  "heights": "Measured by the 2019 laser scan where possible, otherwise from OpenStreetMap or estimated"
+}

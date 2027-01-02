@@ -1,0 +1,175 @@
+{
+  "id": "us/camden",
+  "name": "Camden",
+  "region": "New Jersey",
+  "country": "United States",
+  "names": {
+    "zh": {
+      "name": "Camden",
+      "region": "新泽西州"
+    },
+    "es": {
+      "name": "Camden",
+      "region": "Nueva Jersey"
+    },
+    "fr": {
+      "name": "Camden",
+      "region": "New Jersey"
+    },
+    "ja": {
+      "name": "Camden",
+      "region": "ニュージャージー州"
+    },
+    "de": {
+      "name": "Camden",
+      "region": "New Jersey"
+    },
+    "pt": {
+      "name": "Camden",
+      "region": "Nova Jérsei"
+    },
+    "it": {
+      "name": "Camden",
+      "region": "New Jersey"
+    },
+    "ko": {
+      "name": "캠던",
+      "region": "뉴저지"
+    },
+    "hi": {
+      "name": "Camden",
+      "region": "नया जर्सी"
+    },
+    "pl": {
+      "name": "Camden",
+      "region": "New Jersey"
+    },
+    "ru": {
+      "name": "Камден",
+      "region": "Нью-Джерси"
+    },
+    "he": {
+      "name": "Camden",
+      "region": "ניו ג'רזי"
+    },
+    "fi": {
+      "name": "Camden",
+      "region": "New Jersey"
+    },
+    "ar": {
+      "name": "Camden",
+      "region": "نيو جيرسي"
+    },
+    "id": {
+      "name": "Camden",
+      "region": "New Jersey"
+    },
+    "tr": {
+      "name": "Camden",
+      "region": "New Jersey"
+    },
+    "vi": {
+      "name": "Camden",
+      "region": "New Jersey"
+    },
+    "ne": {
+      "name": "Camden",
+      "region": "New Jersey"
+    },
+    "th": {
+      "name": "แคมเดน",
+      "region": "รัฐนิวเจอร์ซีย์"
+    }
+  },
+  "kind": "city",
+  "center": [
+    39.94471,
+    -75.11961
+  ],
+  "reach": 3200,
+  "population": 77344,
+  "populationSource": "https://www.openstreetmap.org/relation/170683",
+  "qualifies": "Camden has about 77,344 people.",
+  "osm": "relation/170683",
+  "wikidata": "Q138367",
+  "style": "washington",
+  "maintainers": [
+    "Grimnoth"
+  ],
+  "photos": [
+    640,
+    1472,
+    3360
+  ],
+  "most": 12000,
+  "counts": {
+    "mapped": 38502,
+    "drawn": 12000,
+    "recorded": 5093,
+    "floors": 921,
+    "guessed": 5986,
+    "sections": 591,
+    "bridges": 585,
+    "trees": 25403,
+    "mappedTrees": 960,
+    "measured": 0,
+    "notMeasured": 12000,
+    "canopy": 21843,
+    "joined": 25990,
+    "blocks": 11617
+  },
+  "relief": 35,
+  "built": "2026-12-24",
+  "added": "2026-12-24",
+  "landmarks": [
+    {"id":"w29667862","name":"Battleship New Jersey","also":["w268536664"],"names":{"zh":"新泽西号战列舰","es":"USS New Jersey","fr":"USS New Jersey","ja":"戦艦ニュージャージー","de":"USS New Jersey","pt":"USS New Jersey","it":"USS New Jersey","ko":"USS 뉴저지","pl":"USS New Jersey","ru":"USS New Jersey","he":"ניו ג'רזי","fi":"USS New Jersey","ar":"يو إس إس نيوجيرسي","id":"USS New Jersey","tr":"USS New Jersey","vi":"USS New Jersey","th":"ยูเอสเอส นิวเจอร์ซีย์"}},
+    {"id":"r14390914","name":"Adventure Aquarium","names":{"ja":"アドベンチャー水族館"}},
+    {"id":"w29876173","name":"Camden City Hall","names":{}},
+    {"id":"w363048993","name":"Walt Whitman House","names":{"fr":"Maison de Walt Whitman à Camden","tr":"Walt Whitman Evi"}},
+    {"id":"r4713434","name":"The Victor","wikidata":"Q12064152","names":{}}
+  ],
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks, mapped trees and estimated tree positions in southwestern woods"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights where laser measurements are unavailable"
+    },
+    {
+      "name": "US Geological Survey 3DEP",
+      "license": "Public domain",
+      "url": "https://www.fisheries.noaa.gov/inport/item/60138",
+      "used": "Ground and bridge heights from the 2015 Delaware Valley lidar survey"
+    },
+    {
+      "name": "USDA NAIP through USGS",
+      "license": "Public domain",
+      "url": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip",
+      "used": "Aerial photos and near-infrared tree cover across most of the map"
+    }
+  ],
+  "measured": "2026-12-24",
+  "heights": "Building heights from OpenStreetMap, floor counts or estimates. The 2015 Delaware Valley lidar survey supplied ground and bridge heights.",
+  "view": {
+    "at": [
+      39.94645,
+      -75.12285
+    ],
+    "facing": 310,
+    "distance": 1950,
+    "rise": 0.43
+  },
+  "walk": {
+    "at": [
+      39.94489,
+      -75.12094
+    ],
+    "facing": 88
+  }
+}

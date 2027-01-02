@@ -1,0 +1,8 @@
+{
+  "id": "quercus-agrifolia",
+  "name": "Coast live oak",
+  "scientific": "Quercus agrifolia",
+  "parent": "quercus",
+  "alsoCalled": ["Coast live oak"],
+  "shape": "liveoak"
+}

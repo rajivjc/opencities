@@ -1,0 +1,182 @@
+{
+  "id": "gb/portsmouth",
+  "name": "Portsmouth",
+  "region": "England",
+  "country": "United Kingdom",
+  "names": {
+    "zh": {
+      "name": "朴茨茅斯",
+      "region": "英格兰"
+    },
+    "es": {
+      "name": "Portsmouth",
+      "region": "Inglaterra"
+    },
+    "fr": {
+      "name": "Portsmouth",
+      "region": "Angleterre"
+    },
+    "ja": {
+      "name": "ポーツマス",
+      "region": "イングランド"
+    },
+    "de": {
+      "name": "Portsmouth",
+      "region": "England"
+    },
+    "pt": {
+      "name": "Portsmouth",
+      "region": "Inglaterra"
+    },
+    "it": {
+      "name": "Portsmouth",
+      "region": "Inghilterra"
+    },
+    "ko": {
+      "name": "포츠머스",
+      "region": "잉글랜드"
+    },
+    "hi": {
+      "name": "Portsmouth",
+      "region": "England"
+    },
+    "pl": {
+      "name": "Portsmouth",
+      "region": "Anglia"
+    },
+    "ru": {
+      "name": "Портсмут",
+      "region": "Англия"
+    },
+    "he": {
+      "name": "פורטסמות'",
+      "region": "אנגליה"
+    },
+    "fi": {
+      "name": "Portsmouth",
+      "region": "Englanti"
+    },
+    "ar": {
+      "name": "بورتسموث",
+      "region": "إنجلترا"
+    },
+    "id": {
+      "name": "Portsmouth",
+      "region": "England"
+    },
+    "tr": {
+      "name": "Portsmouth",
+      "region": "İngiltere"
+    },
+    "vi": {
+      "name": "Portsmouth",
+      "region": "Anh"
+    },
+    "ne": {
+      "name": "Portsmouth",
+      "region": "England"
+    }
+  },
+  "kind": "city",
+  "center": [
+    50.80002,
+    -1.09061
+  ],
+  "reach": 5000,
+  "population": 198974,
+  "populationSource": "https://www.openstreetmap.org/relation/127167",
+  "qualifies": "Portsmouth has about 198,974 people.",
+  "osm": "relation/127167",
+  "wikidata": "Q72259",
+  "style": "london",
+  "maintainers": [
+    "maldoteth"
+  ],
+  "photos": [
+    1000,
+    2300,
+    5250
+  ],
+  "counts": {
+    "mapped": 41602,
+    "drawn": 40017,
+    "sections": 96364,
+    "bridges": 75,
+    "trees": 90000,
+    "mappedTrees": 3949,
+    "measured": 40114,
+    "notMeasured": 197,
+    "scanned": 14018,
+    "chimneys": 48734,
+    "guessed": 197
+  },
+  "relief": 13,
+  "built": "2026-12-26",
+  "added": "2026-12-26",
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Environment Agency, National LIDAR Programme",
+      "license": "OGL-UK-3.0",
+      "url": "https://www.data.gov.uk/dataset/f0db0249-f17b-4036-9e65-309148c97ce4/national-lidar-programme",
+      "used": "Heights of the ground, roofs, chimneys and trees. Contains public sector information licensed under the Open Government Licence v3.0"
+    },
+    {
+      "name": "Hampshire County Council, aerial photography 2013",
+      "license": "OGL-UK-3.0",
+      "url": "http://hampshire.geodata.soton.ac.uk/",
+      "used": "Photos of the ground and roof colors"
+    },
+    {
+      "name": "Copernicus Sentinel-2",
+      "license": "Copernicus Sentinel data terms",
+      "url": "https://dataspace.copernicus.eu",
+      "used": "Colors of the ground beyond the aerial photos. Contains modified Copernicus Sentinel data 2022 and 2023"
+    },
+    {
+      "name": "maldoteth",
+      "license": "MIT",
+      "url": "https://github.com/maldoteth/world-walk/blob/main/tools/england/portsmouth_victory.py",
+      "used": "Shape of HMS Victory"
+    }
+  ],
+  "landmarks": [
+    {"id":"r11106560","name":"Spinnaker Tower","names":{"zh":"斯賓納克塔","es":"Spinnaker Tower","fr":"Spinnaker Tower","ja":"スピンネーカー・タワー","de":"Spinnaker Tower","pt":"Spinnaker Tower","it":"Spinnaker Tower","pl":"Spinnaker Tower","ru":"Spinnaker Tower","tr":"Spinnaker Tower"}},
+    {"id":"w32393527","name":"HMS Victory","names":{"zh":"胜利号战舰","es":"HMS Victory","fr":"HMS Victory","ja":"ヴィクトリー","de":"HMS Victory","pt":"HMS Victory","it":"HMS Victory","ko":"HMS 빅토리","pl":"HMS Victory","ru":"HMS Victory","he":"אה\"מ ויקטורי","fi":"HMS Victory","ar":"إتش إم إس فكتوري","tr":"HMS Victory","vi":"HMS Victory","th":"เรือหลวงวิกตอรี"}},
+    {"id":"w303687511","name":"Mary Rose Museum","names":{"es":"Mary Rose Museum","ja":"メアリー・ローズ博物館","de":"Mary Rose Museum"}},
+    {"id":"w32394647","name":"Portsmouth Cathedral","names":{"zh":"朴次茅斯座堂","es":"Catedral de Santo Tomás","fr":"Cathédrale de Portsmouth","de":"Kathedrale von Portsmouth","it":"Cattedrale di Portsmouth","pl":"Katedra w Portsmouth","ru":"Портсмутский собор","fi":"Portsmouthin tuomiokirkko","tr":"Portsmouth Katedrali"}},
+    {"id":"r16431","name":"Southsea Castle","names":{"fr":"Château de Southsea","ja":"サウスシー城","de":"Southsea Castle","he":"מצודת סאות'סי","tr":"Southsea Kalesi"}}
+  ],
+  "view": {
+    "at": [
+      50.7955,
+      -1.10859
+    ],
+    "facing": 40,
+    "distance": 900,
+    "rise": 0.25
+  },
+  "walk": {
+    "at": [
+      50.79654,
+      -1.10434
+    ],
+    "facing": 241,
+    "rise": -0.12
+  },
+  "photoSpots": {
+    "near": [
+      50.79654,
+      -1.10434
+    ],
+    "mid": [
+      50.79654,
+      -1.10434
+    ]
+  }
+}

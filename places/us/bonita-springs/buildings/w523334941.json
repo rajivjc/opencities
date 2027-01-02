@@ -1,0 +1,38 @@
+{
+  "id": "w523334941",
+  "name": "Outbuilding",
+  "by": "unbowedgod",
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/way/523334941/full.json",
+    "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_B_2018_LAS_2019/ept.json"
+  ],
+  "notes": "Survey B recorded overhanging trees over this 94 square meter low-rise structure. Single-story height and neutral colors estimated. Checked 2026-12-27.",
+  "sections": [
+    {
+      "outline": [
+        [
+          26.3737093,
+          -81.7950721
+        ],
+        [
+          26.3737121,
+          -81.7949478
+        ],
+        [
+          26.37378,
+          -81.7949497
+        ],
+        [
+          26.3737772,
+          -81.795074
+        ]
+      ],
+      "top": 4,
+      "wall": "#d5cfc2",
+      "roofColor": "#9b9d99",
+      "windows": "none",
+      "roof": "gable",
+      "roofHeight": 0.7
+    }
+  ]
+}

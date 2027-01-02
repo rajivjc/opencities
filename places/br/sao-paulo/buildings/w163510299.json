@@ -1,0 +1,29 @@
+{
+  "id": "w163510299",
+  "name": "Estação Berrini",
+  "by": "Iucarassi",
+  "shapeSources": [
+    "https://www.openstreetmap.org/way/163510299",
+    "https://www.openstreetmap.org/way/975825545",
+    "https://www.openstreetmap.org/way/972944362",
+    "https://www.openstreetmap.org/way/972944363",
+    "https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_Berrini_S%C3%A3o_Paulo_March_2012-20.jpg",
+    "https://commons.wikimedia.org/wiki/File:Plataforma_Esta%C3%A7%C3%A3o_Berrini_(2).jpg",
+    "https://commons.wikimedia.org/wiki/File:Plataforma_Esta%C3%A7%C3%A3o_Berrini_(3).jpg",
+    "https://commons.wikimedia.org/wiki/File:Plataforma_Esta%C3%A7%C3%A3o_Berrini_(4).jpg",
+    "https://commons.wikimedia.org/wiki/File:Plataforma_Esta%C3%A7%C3%A3o_Berrini.jpg",
+    "https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_Vila_Ol%C3%ADmpia_(Linha_9,_CPTM).jpg",
+    "https://commons.wikimedia.org/wiki/File:Cidade_Jardim,_S%C3%A3o_Paulo,_Brasil_-_panoramio_(1).jpg"
+  ],
+  "notes": "The separate island shelter is w163510295. A plain pitched roof suggests the vault above the elevated concourse. Dimensions, heights and colors are estimates from the mapped outline and photographs.",
+  "sections": [
+    {"outline":[[-23.6047183,-46.6967948],[-23.6047269,-46.696766],[-23.6046885,-46.6967523],[-23.6046799,-46.6967811]],"top":11.8,"wall":"#b7a78d","roofColor":"#b7a78d","windows":"none"},
+    {"outline":[[-23.6046862,-46.6968736],[-23.6047437,-46.6966817],[-23.6046668,-46.6966543],[-23.6046094,-46.6968462]],"base":7.93,"top":8.5,"wall":"#b7a78d","roofColor":"#b7a78d","windows":"none"},
+    {"outline":[[-23.6046902,-46.6968255],[-23.6047209,-46.6967231],[-23.6046799,-46.6967085],[-23.6046492,-46.6968109]],"base":8.5,"top":11.74,"wall":"#4c636a","roofColor":"#4c636a","windows":"glass"},
+    {"outline":[[-23.6047746,-46.6969098],[-23.6048346,-46.6967095],[-23.6045782,-46.6966182],[-23.6045186,-46.6968186]],"base":11.73,"top":14.1,"wall":"#c7c4b8","roofColor":"#c7c4b8","windows":"none","roof":"gable","roofHeight":2.12,"ridge":"short"},
+    {"outline":[[-23.6046817,-46.6968717],[-23.6046832,-46.6968667],[-23.6046786,-46.696865],[-23.6046771,-46.6968701]],"top":11.79,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.6046186,-46.6968492],[-23.6046201,-46.6968441],[-23.6046155,-46.6968425],[-23.604614,-46.6968475]],"top":11.79,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.6047376,-46.6966854],[-23.6047391,-46.6966804],[-23.6047345,-46.6966787],[-23.604733,-46.6966838]],"top":11.79,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.6046744,-46.6966629],[-23.6046759,-46.6966578],[-23.6046713,-46.6966562],[-23.6046698,-46.6966612]],"top":11.79,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"}
+  ]
+}

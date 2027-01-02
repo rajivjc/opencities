@@ -1,0 +1,33 @@
+{
+  "id": "w163514665",
+  "name": "Acesso à Estação Cidade Jardim",
+  "by": "Iucarassi",
+  "shapeSources": [
+    "https://www.openstreetmap.org/way/163514665",
+    "https://www.openstreetmap.org/way/967742170",
+    "https://www.openstreetmap.org/way/228077209",
+    "https://www.openstreetmap.org/way/521878451",
+    "https://commons.wikimedia.org/wiki/File:Cidade_Jardim,_S%C3%A3o_Paulo,_Brasil_-_panoramio_(1).jpg",
+    "https://commons.wikimedia.org/wiki/File:Cidade_Jardim,_S%C3%A3o_Paulo,_Brasil_-_panoramio.jpg",
+    "https://commons.wikimedia.org/wiki/File:Plataforma_Esta%C3%A7%C3%A3o_Cidade_Jardim_(4).jpg",
+    "https://commons.wikimedia.org/wiki/File:Inaugura%C3%A7%C3%A3o_da_esta%C3%A7%C3%A3o_CPTM_Vila_Ol%C3%ADmpia_Sustent%C3%A1vel_(51218092611).jpg",
+    "https://commons.wikimedia.org/wiki/File:Entrada_Esta%C3%A7%C3%A3o_Vila_Ol%C3%ADmpia.jpg"
+  ],
+  "notes": "The roof splits in two for the raised approach to Cidade Jardim. Dimensions, heights and colors are estimates from the mapped outline and photographs.",
+  "sections": [
+    {"outline":[[-23.5849371,-46.6902717],[-23.5848338,-46.6903055],[-23.5848729,-46.6904477],[-23.5849762,-46.6904139]],"base":4.050000000000001,"top":4.36,"wall":"#c7c4b8","roofColor":"#c7c4b8","windows":"none"},
+    {"outline":[[-23.5849362,-46.6902753],[-23.5849321,-46.6902766],[-23.5849332,-46.6902809],[-23.5849374,-46.6902796]],"top":4.11,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.5848405,-46.6903066],[-23.5848364,-46.6903079],[-23.5848376,-46.6903123],[-23.5848417,-46.6903109]],"top":4.11,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.5849356,-46.6902766],[-23.5848375,-46.6903087],[-23.5848381,-46.6903109],[-23.5849362,-46.6902788]],"base":2.92,"top":4.050000000000001,"wall":"#4c636a","roofColor":"#4c636a","windows":"glass"},
+    {"outline":[[-23.5849725,-46.6904072],[-23.5849683,-46.6904085],[-23.5849695,-46.6904128],[-23.5849736,-46.6904115]],"top":4.11,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.5848768,-46.6904385],[-23.5848726,-46.6904398],[-23.5848738,-46.6904441],[-23.584878,-46.6904428]],"top":4.11,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.5849719,-46.6904085],[-23.5848738,-46.6904406],[-23.5848744,-46.6904428],[-23.5849725,-46.6904107]],"base":2.92,"top":4.050000000000001,"wall":"#4c636a","roofColor":"#4c636a","windows":"glass"},
+    {"outline":[[-23.5847564,-46.6903308],[-23.5845791,-46.6903889],[-23.5846183,-46.6905311],[-23.5847955,-46.6904731]],"base":4.050000000000001,"top":4.36,"wall":"#c7c4b8","roofColor":"#c7c4b8","windows":"none"},
+    {"outline":[[-23.5847555,-46.6903344],[-23.5847514,-46.6903358],[-23.5847526,-46.6903401],[-23.5847567,-46.6903387]],"top":4.11,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.5845858,-46.6903899],[-23.5845817,-46.6903913],[-23.5845829,-46.6903956],[-23.584587,-46.6903943]],"top":4.11,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.5847549,-46.6903357],[-23.5845828,-46.6903921],[-23.5845835,-46.6903943],[-23.5847555,-46.690338]],"base":2.92,"top":4.050000000000001,"wall":"#4c636a","roofColor":"#4c636a","windows":"glass"},
+    {"outline":[[-23.5847918,-46.6904663],[-23.5847876,-46.6904676],[-23.5847888,-46.690472],[-23.584793,-46.6904706]],"top":4.11,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.5846221,-46.6905218],[-23.584618,-46.6905232],[-23.5846191,-46.6905275],[-23.5846233,-46.6905261]],"top":4.11,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.5847912,-46.6904676],[-23.5846191,-46.6905239],[-23.5846197,-46.6905262],[-23.5847918,-46.6904699]],"base":2.92,"top":4.050000000000001,"wall":"#4c636a","roofColor":"#4c636a","windows":"glass"}
+  ]
+}

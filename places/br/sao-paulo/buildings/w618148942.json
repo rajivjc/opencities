@@ -1,0 +1,13 @@
+{
+  "id": "w618148942",
+  "name": "Galpão do Campo de Marte",
+  "by": "Iucarassi",
+  "shapeSources": [
+    "https://www.openstreetmap.org/way/618148942",
+    "https://data.inpe.br/bdc/stac/v1/collections/CB4A-WPM-PCA-FUSED-1/items/CBERS4A_WPM_PCA_RGB321_20250227_203_143"
+  ],
+  "notes": "The footprint and municipal height come from OpenStreetMap. The roof pitch and colors are estimates using the February 2025 INPE image.",
+  "sections": [
+    {"outline":[[-23.506898,-46.6347939],[-23.5069671,-46.6341033],[-23.5070372,-46.6341111],[-23.5070381,-46.6341042],[-23.5074729,-46.6341601],[-23.5074675,-46.6342042],[-23.5074917,-46.6342071],[-23.5074962,-46.634164],[-23.5075411,-46.6341699],[-23.5075402,-46.6341738],[-23.5075816,-46.6341806],[-23.5075618,-46.6343766],[-23.5074747,-46.6343648],[-23.5074845,-46.6342766],[-23.5074603,-46.6342737],[-23.5073974,-46.6348536],[-23.5073282,-46.6348409],[-23.5071378,-46.6348233]],"top":9.307,"wall":"#c7c7bc","windows":"none","roof":"gable","roofHeight":1.8,"roofColor":"#afb4b6"}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "w1116156362",
+  "name": "Building",
+  "by": "unbowedgod",
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/way/1116156362/full.json",
+    "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_A_2018_LAS_2019/ept.json",
+    "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPPlus/ImageServer/exportImage?bbox=-81.7074937,26.6010123,-81.7069511,26.6014974&bboxSR=4326&imageSR=4326&size=480,480&adjustAspectRatio=false&format=jpg&compressionQuality=95&interpolation=RSP_BilinearInterpolation&f=image"
+  ],
+  "notes": "Survey A canopy correction from 14.5 m. The archived cloud is a tree crown with no matching upper roof plane. The later aerial shows a pitched roof and driveway. The replacement height, roof form and colors are estimates. The mapped outline is retained.",
+  "sections": [
+    {"outline": [[26.6013453, -81.7071779], [26.6013433, -81.707249], [26.6013098, -81.7072479], [26.6013084, -81.7073], [26.6011589, -81.707295], [26.601161, -81.7072172], [26.6012098, -81.7072189], [26.6012122, -81.7071331], [26.6013142, -81.7071366], [26.6013131, -81.7071768]], "base": 0, "top": 5.5, "roof": "gable", "wall": "#dcd6c9", "roofColor": "#9a958d", "windows": "separate", "roofHeight": 1.95}
+  ]
+}

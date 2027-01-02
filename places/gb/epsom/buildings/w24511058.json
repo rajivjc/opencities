@@ -1,0 +1,181 @@
+{
+  "id": "w24511058",
+  "name": "Epsom Downs Racecourse",
+  "by": "maldoteth",
+  "facts": {},
+  "shapeSources": [
+    "https://www.data.gov.uk/dataset/f0db0249-f17b-4036-9e65-309148c97ce4/national-lidar-programme"
+  ],
+  "notes": "Plain blocks at the heights measured in the national laser scan, without windows or decoration. The colors are estimated from openly licensed photos.",
+  "sections": [
+    {
+      "outline": [
+        [
+          51.313179,
+          -0.255922
+        ],
+        [
+          51.313147,
+          -0.255234
+        ],
+        [
+          51.313451,
+          -0.255197
+        ],
+        [
+          51.313484,
+          -0.255885
+        ]
+      ],
+      "top": 23,
+      "wall": "#e2e2de",
+      "roofColor": "#a9adb0",
+      "windows": "none"
+    },
+    {
+      "outline": [
+        [
+          51.31322,
+          -0.255831
+        ],
+        [
+          51.313194,
+          -0.255272
+        ],
+        [
+          51.313409,
+          -0.255246
+        ],
+        [
+          51.313435,
+          -0.255805
+        ]
+      ],
+      "top": 26.3,
+      "base": 23,
+      "wall": "#e2e2de",
+      "roofColor": "#a9adb0",
+      "windows": "none"
+    },
+    {
+      "outline": [
+        [
+          51.313139,
+          -0.255062
+        ],
+        [
+          51.313078,
+          -0.253772
+        ],
+        [
+          51.313383,
+          -0.253736
+        ],
+        [
+          51.313443,
+          -0.255026
+        ]
+      ],
+      "top": 21.2,
+      "wall": "#e2e2de",
+      "roofColor": "#a9adb0",
+      "windows": "none"
+    },
+    {
+      "outline": [
+        [
+          51.313069,
+          -0.254638
+        ],
+        [
+          51.313049,
+          -0.254208
+        ],
+        [
+          51.313098,
+          -0.254202
+        ],
+        [
+          51.313119,
+          -0.254632
+        ]
+      ],
+      "top": 21.8,
+      "wall": "#e2e2de",
+      "roofColor": "#a9adb0",
+      "windows": "none"
+    },
+    {
+      "outline": [
+        [
+          51.31313,
+          -0.255928
+        ],
+        [
+          51.313098,
+          -0.25524
+        ],
+        [
+          51.313147,
+          -0.255234
+        ],
+        [
+          51.313179,
+          -0.255922
+        ]
+      ],
+      "top": 2.6,
+      "wall": "#e2e2de",
+      "roofColor": "#a9adb0",
+      "windows": "none"
+    },
+    {
+      "outline": [
+        [
+          51.31309,
+          -0.255068
+        ],
+        [
+          51.313069,
+          -0.254638
+        ],
+        [
+          51.313119,
+          -0.254632
+        ],
+        [
+          51.313139,
+          -0.255062
+        ]
+      ],
+      "top": 3.5,
+      "wall": "#e2e2de",
+      "roofColor": "#a9adb0",
+      "windows": "none"
+    },
+    {
+      "outline": [
+        [
+          51.313049,
+          -0.254208
+        ],
+        [
+          51.313033,
+          -0.253864
+        ],
+        [
+          51.313082,
+          -0.253858
+        ],
+        [
+          51.313098,
+          -0.254202
+        ]
+      ],
+      "top": 3.5,
+      "wall": "#e2e2de",
+      "roofColor": "#a9adb0",
+      "windows": "none"
+    }
+  ]
+}

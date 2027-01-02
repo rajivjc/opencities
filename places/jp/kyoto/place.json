@@ -1,0 +1,243 @@
+{
+  "id": "jp/kyoto",
+  "name": "Kyoto",
+  "region": "Kyoto Prefecture",
+  "country": "Japan",
+  "names": {
+    "zh": {
+      "name": "京都市",
+      "region": "京都府"
+    },
+    "es": {
+      "name": "Kioto",
+      "region": "Prefectura de Kioto"
+    },
+    "fr": {
+      "name": "Kyoto",
+      "region": "Préfecture de Kyoto"
+    },
+    "ja": {
+      "name": "京都市",
+      "region": "京都府"
+    },
+    "de": {
+      "name": "Kyōto",
+      "region": "Präfektur Kyōto"
+    },
+    "pt": {
+      "name": "Quioto",
+      "region": "Prefeitura de Quioto"
+    },
+    "it": {
+      "name": "Kyoto",
+      "region": "Prefettura di Kyoto"
+    },
+    "ko": {
+      "name": "교토시",
+      "region": "교토부"
+    },
+    "hi": {
+      "name": "क्योटो"
+    },
+    "pl": {
+      "name": "Kioto",
+      "region": "Prefektura Kioto"
+    },
+    "ru": {
+      "name": "Киото",
+      "region": "Киото"
+    },
+    "he": {
+      "name": "קיוטו",
+      "region": "מחוז קיוטו"
+    },
+    "fi": {
+      "name": "Kioto"
+    },
+    "ar": {
+      "name": "كيوتو",
+      "region": "محافظة كيوتو"
+    },
+    "id": {
+      "name": "Kyoto",
+      "region": "Prefektur Kyoto"
+    },
+    "tr": {
+      "name": "Kyoto"
+    },
+    "vi": {
+      "name": "Kyōto"
+    },
+    "ne": {
+      "name": "क्योटो"
+    },
+    "th": {
+      "name": "เกียวโต"
+    }
+  },
+  "kind": "city",
+  "center": [
+    35.003,
+    135.7625
+  ],
+  "reach": 5000,
+  "population": 1475183,
+  "populationSource": "https://www.openstreetmap.org/relation/357794",
+  "qualifies": "Kyoto has about 1,475,183 people.",
+  "osm": "relation/357794",
+  "wikidata": "Q34600",
+  "style": "kyoto",
+  "maintainers": [
+    "trxphxle"
+  ],
+  "photos": [
+    1000,
+    2300,
+    5250
+  ],
+  "most": 44200,
+  "counts": {
+    "mapped": 298275,
+    "drawn": 44200,
+    "recorded": 41788,
+    "floors": 232,
+    "guessed": 2180,
+    "sections": 19625,
+    "bridges": 357,
+    "trees": 66848,
+    "mappedTrees": 6848,
+    "joined": 254075,
+    "blocks": 71884,
+    "canopy": 468048
+  },
+  "relief": 312,
+  "built": "2026-12-27",
+  "added": "2026-12-27",
+  "view": {
+    "at": [
+      34.99462,
+      135.7852
+    ],
+    "facing": 311,
+    "distance": 140,
+    "rise": 0.34,
+    "lookUp": 4
+  },
+  "walk": {
+    "at": [
+      34.97994,
+      135.74776
+    ],
+    "facing": 94
+  },
+  "landmarks": [
+    {"id":"w403551677","name":"Kinkaku-ji","wikidata":"Q270983","names":{"zh":"鹿苑寺","es":"Kinkaku-ji","fr":"Kinkaku-ji","ja":"鹿苑寺","de":"Kinkaku-ji","pt":"Kinkaku-ji","it":"Kinkaku-ji","ko":"로쿠온지","hi":"किंकाकू जी","pl":"Kinkaku-ji","ru":"Кинкаку-дзи","he":"המקדש המוזהב","fi":"Kinkaku-ji","ar":"كينكاكو-جي","id":"Kinkaku-ji","tr":"Kinkaku-ji","vi":"Kinkakuji","th":"คิงกากูจิ"}},
+    {"id":"w370314436","name":"Nijō Castle","wikidata":"Q1013399","names":{"zh":"二条城","es":"Castillo Nijō","fr":"Château de Nijō","ja":"元離宮二条城","de":"Burg Nijō","pt":"Castelo de Nijō","it":"Castello Nijō","ko":"니조성","pl":"Nijo zamek","ru":"Нидзё","he":"טירת ניג'ו","fi":"Nijōn linna","id":"Istana Nijo","tr":"Nijō Kalesi","th":"ปราสาทนิโจ"}},
+    {"id":"w187657226","name":"Tō-ji","wikidata":"Q1046403","names":{"zh":"东寺","es":"Templo Tō-ji","fr":"Temple de l'Est","ja":"東寺","de":"Tō-ji","pt":"Kyo-o-gokoku-ji","it":"Tō-ji","ko":"도지","pl":"Tō-ji","ru":"То-дзи","fi":"Tō-ji","id":"Tō-ji","tr":"Tō-ji","vi":"Tōji","th":"โทจิ"}},
+    {"id":"w105449733","name":"Fushimi Inari-taisha","wikidata":"Q714828","names":{"zh":"伏见稻荷大社","es":"Fushimi Inari-taisha","fr":"Fushimi Inari-taisha","ja":"伏見稲荷大社","de":"Fushimi Inari-Taisha","pt":"Fushimi Inari-taisha","it":"Santuario di Fushimi Inari-taisha","ko":"후시미 이나리 신사","pl":"Fushimi Inari-taisha","ru":"Фусими Инари","he":"מקדש פושימי אינארי","fi":"Fushimi Inari-taisha","ar":"فوشيمي إناري","id":"Kuil Agung Fushimi Inari","tr":"Fushimi inari tapınağı","vi":"Đại xã Fushimi Inari","th":"ศาลเจ้าฟุชิมิ อินะริ"}},
+    {"id":"w102164590","name":"Kiyomizu-dera","wikidata":"Q221716","names":{"zh":"清水寺","fr":"Kiyomizu-dera","ja":"清水寺","ko":"기요미즈데라","hi":"कियोमीजू-डेरा","ru":"Киёмидзу-дэра","he":"מקדש קיומיזו","ar":"معبد كيوميزو","id":"Kiyomizudera","tr":"Kiyomizu Tapınağı","vi":"Chùa Otowasan Kiyomizu","th":"คิโยมิซูเดระ"}}
+  ],
+  "blossoms": {"from": "03-26", "to": "04-10", "source": "https://ja.kyoto.travel/flower/sakura/single.php?flower_id=1104", "checked": "2026-12-30"},
+  "famousTrees": [
+    {"species": "Prunus x yedoensis", "parks": [[35.0037, 135.7806]], "count": 680, "source": "https://rurubu.jp/andmore/article/5763", "checked": "2026-12-30"}
+  ],
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights"
+    },
+    {
+      "name": "Project PLATEAU, Ministry of Land, Infrastructure, Transport and Tourism (Japan), edited by OpenCities",
+      "license": "CC BY 4.0, also usable under the ODbL",
+      "url": "https://www.mlit.go.jp/plateau/",
+      "used": "Ground heights, shapes of some landmarks, and heights of buildings that the map has no height for"
+    },
+    {
+      "name": "ESA WorldCover project 2021, contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium",
+      "license": "CC BY 4.0",
+      "url": "https://esa-worldcover.org/en/data-access",
+      "used": "Where there is farmland, and where wild trees stand"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Contains modified Copernicus Sentinel data 2024, and GSI Japan photos edited by OpenCities",
+      "license": "Copernicus Sentinel data terms (free, full and open), and Public Data License 1.0 (Japan), compatible with CC BY 4.0",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html",
+      "used": "Aerial photos"
+    },
+    {"name":"andyszy","license":"MIT","url":"https://github.com/william-wei-zhu/opencities/blob/main/site/scripts/art/kyoto-ninenzaka.mjs","used":"Paving and steps of Ninenzaka"}
+  ]
+}

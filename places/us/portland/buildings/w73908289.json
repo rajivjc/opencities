@@ -1,0 +1,19 @@
+{
+ "id": "w73908289",
+ "name": "Pittock Mansion",
+ "by": "zhou-boxuan",
+ "shapeSources": [
+  "https://www.usgs.gov/3d-elevation-program",
+  "https://www.openstreetmap.org/way/73908289",
+  "https://commons.wikimedia.org/wiki/File:Pittock_Mansion_from_rear.jpg",
+  "https://commons.wikimedia.org/wiki/File:Pittock_Mansion_(2026).jpg"
+ ],
+ "notes": "Retains the original estimated 18.2 m overall height. The detailed landmark replaces the eight sections. The central stack reaches about 301.7 m above sea level in the 2019 scan, with nearby grade about 283.5 m. See SOURCES.md for the survey, sloping site and original approximation.",
+ "facts": {
+  "height": {
+   "value": 18.2,
+   "source": "https://github.com/william-wei-zhu/opencities/blob/43d5d7edeae26f33fb85776eabebeb764878ffe6/places/us/portland/buildings/w73908289.json",
+   "checked": "2026-12-28"
+  }
+ }
+}

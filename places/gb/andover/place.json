@@ -1,0 +1,165 @@
+{
+  "id": "gb/andover",
+  "name": "Andover",
+  "region": "England",
+  "country": "United Kingdom",
+  "names": {
+    "zh": {
+      "name": "Andover",
+      "region": "英格兰"
+    },
+    "es": {
+      "name": "Andover",
+      "region": "Inglaterra"
+    },
+    "fr": {
+      "name": "Andover",
+      "region": "Angleterre"
+    },
+    "ja": {
+      "name": "Andover",
+      "region": "イングランド"
+    },
+    "de": {
+      "name": "Andover",
+      "region": "England"
+    },
+    "pt": {
+      "name": "Andover",
+      "region": "Inglaterra"
+    },
+    "it": {
+      "name": "Andover",
+      "region": "Inghilterra"
+    },
+    "ko": {
+      "name": "Andover",
+      "region": "잉글랜드"
+    },
+    "hi": {
+      "name": "Andover",
+      "region": "England"
+    },
+    "pl": {
+      "name": "Andover",
+      "region": "Anglia"
+    },
+    "ru": {
+      "name": "Эндовер",
+      "region": "Англия"
+    },
+    "he": {
+      "name": "Andover",
+      "region": "אנגליה"
+    },
+    "fi": {
+      "name": "Andover",
+      "region": "Englanti"
+    },
+    "ar": {
+      "name": "Andover",
+      "region": "إنجلترا"
+    },
+    "id": {
+      "name": "Andover",
+      "region": "England"
+    },
+    "tr": {
+      "name": "Andover",
+      "region": "İngiltere"
+    },
+    "vi": {
+      "name": "Andover",
+      "region": "Anh"
+    },
+    "ne": {
+      "name": "Andover",
+      "region": "England"
+    }
+  },
+  "kind": "city",
+  "center": [
+    51.20782,
+    -1.47933
+  ],
+  "reach": 3500,
+  "population": 37851,
+  "populationSource": "https://www.openstreetmap.org/relation/2557262",
+  "qualifies": "Andover has about 37,851 people.",
+  "osm": "relation/2557262",
+  "wikidata": "Q492805",
+  "style": "london",
+  "maintainers": [
+    "maldoteth"
+  ],
+  "photos": [
+    700,
+    1610,
+    3675
+  ],
+  "counts": {
+    "mapped": 18502,
+    "drawn": 19485,
+    "sections": 46918,
+    "bridges": 71,
+    "trees": 90000,
+    "mappedTrees": 1181,
+    "measured": 19125,
+    "notMeasured": 380,
+    "scanned": 983,
+    "chimneys": 16888,
+    "guessed": 380
+  },
+  "relief": 62,
+  "built": "2026-12-26",
+  "added": "2026-12-26",
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Environment Agency, National LIDAR Programme",
+      "license": "OGL-UK-3.0",
+      "url": "https://www.data.gov.uk/dataset/f0db0249-f17b-4036-9e65-309148c97ce4/national-lidar-programme",
+      "used": "Heights of the ground, roofs, chimneys and trees. Contains public sector information licensed under the Open Government Licence v3.0"
+    },
+    {
+      "name": "Hampshire County Council, aerial photography 2013",
+      "license": "OGL-UK-3.0",
+      "url": "http://hampshire.geodata.soton.ac.uk/",
+      "used": "Photos of the ground and roof colors"
+    },
+    {
+      "name": "maldoteth",
+      "license": "MIT",
+      "url": "https://github.com/maldoteth/world-walk/blob/main/tools/england/andover_guildhall.py",
+      "used": "Shape of The Guildhall"
+    }
+  ],
+  "landmarks": [
+    {"id":"w101482625","name":"Andover Guildhall","names":{},"wikidata":"Q17539454"},
+    {"id":"w177487027","name":"St Mary's Church","names":{},"wikidata":"Q26555260"},
+    {"id":"w177719091","name":"Andover Museum"},
+    {"id":"w239069586","name":"The Lights"},
+    {"id":"w1380691144","name":"Chantry Centre"}
+  ],
+  "view": {
+    "at": [
+      51.20721,
+      -1.47951
+    ],
+    "facing": 15,
+    "distance": 130,
+    "rise": 0.33
+  },
+  "walk": {
+    "at": [
+      51.2092,
+      -1.47881
+    ],
+    "facing": 183
+  }
+}

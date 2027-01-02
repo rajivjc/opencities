@@ -1,0 +1,36 @@
+{
+  "id": "w524034866",
+  "name": "Utility Shelter",
+  "by": "unbowedgod",
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/way/524034866/full.json",
+    "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_B_2018_LAS_2019/ept.json"
+  ],
+  "notes": "Survey B recorded a 19.5 m tree line overhanging this 57 square meter rear parking utility shelter. Single-story height and colors estimated. Checked 2026-12-27.",
+  "sections": [
+    {
+      "outline": [
+        [
+          26.2915649,
+          -81.7984797
+        ],
+        [
+          26.29152,
+          -81.7984416
+        ],
+        [
+          26.29157,
+          -81.7983683
+        ],
+        [
+          26.2916149,
+          -81.7984064
+        ]
+      ],
+      "top": 3.5,
+      "wall": "#d5cfc2",
+      "roofColor": "#9b9d99",
+      "windows": "none"
+    }
+  ]
+}

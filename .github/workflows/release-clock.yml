@@ -1,0 +1,38 @@
+name: Release clock
+# Starts "Release" 25 minutes before each of RELEASE_TIMES and right after it, because GitHub skips most scheduled starts. The rules are in site/scripts/release-clock.mjs.
+# Each run waits for the timer of the environment "clock", 30 minutes, which takes no machine. Then it looks at the time, and starts the next run.
+on:
+  workflow_run: # Starts the chain again if it ever breaks
+    workflows: [Release]
+    types: [completed]
+    branches: [main]
+  schedule:
+    - cron: "13,43 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: write # To start "Release" and the next run of this
+concurrency: release-clock
+jobs:
+  clock:
+    if: github.repository == 'william-wei-zhu/opencities' && github.ref == 'refs/heads/main' && vars.RELEASE == 'on' && vars.RELEASE_TIMES != ''
+    environment:
+      name: clock
+      deployment: false # Nothing is deployed here
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+      RELEASE_TIMES: ${{ vars.RELEASE_TIMES }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+          sparse-checkout: site/scripts
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node site/scripts/release-clock.mjs --go
+      - if: ${{ !cancelled() }} # Also after a failure, so that one bad answer from GitHub doesn't stop the clock
+        run: node site/scripts/release-clock.mjs --next

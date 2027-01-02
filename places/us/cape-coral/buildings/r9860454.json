@@ -1,0 +1,17 @@
+{
+  "id": "r9860454",
+  "name": "Cape Coral Bridge",
+  "by": "unbowedgod",
+  "facts": {
+    "height": {
+      "value": 19,
+      "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_A_2018_LAS_2019/ept-data/10-488-494-510.laz",
+      "checked": "2026-12-26"
+    }
+  },
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/relation/9860454.json",
+    "https://www.fisheries.noaa.gov/inport/item/59066"
+  ],
+  "notes": "Approximate high point of the road surface above the map zero, from USGS bridge deck returns near the channel. This is not navigation clearance. The simplified Cape Coral scene peaks at 14.9 m on one roadway and 13.2 m on the other. Click blocks follow those drawn surfaces. The OSM relation covers both roadways."
+}

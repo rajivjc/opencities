@@ -1,0 +1,29 @@
+{
+  "id": "w183853727",
+  "name": "Japan House São Paulo",
+  "by": "Iucarassi",
+  "shapeSources": [
+    "https://www.openstreetmap.org/way/183853727",
+    "https://www.openstreetmap.org/node/4896103322",
+    "https://kkaa.co.jp/en/project/japan-house-sao-paulo/",
+    "https://japanhousesp.com.br/jhsponline/sobre-a-fachada-da-jhsp/",
+    "https://japanhousesp.com.br/novidade/madeira-washi-e-concreto-a-receita-do-arquiteto-kengo-kuma-para-a-japan-house-sao-paulo/",
+    "https://commons.wikimedia.org/wiki/File:Japan_House_(1).jpg",
+    "https://commons.wikimedia.org/wiki/File:Japan_House_em_2025.jpg"
+  ],
+  "notes": "The museum gives 36 by 11 m for the hinoki screen. I used a simple timber panel above the gate and an estimated three-storey volume behind it. I estimated the roof at 14 m and the rear plant at 16.6 m from the architect's photographs. The map's single 24.15 m height for the plot appears too high for those three floors. Colors, setbacks and the concrete side screen are estimates.",
+  "sections": [
+    {"outline":[[-23.5705337,-46.6447989],[-23.570742,-46.6445387],[-23.5706297,-46.6444317],[-23.5706013,-46.6444672],[-23.5705881,-46.6444546],[-23.5705408,-46.6445136],[-23.5705567,-46.6445288],[-23.570547,-46.644541],[-23.5704446,-46.6444434],[-23.5703217,-46.6445969]],"top":13.72,"wall":"#38393a","roofColor":"#b4b1a6","windows":"bands"},
+    {"outline":[[-23.5705337,-46.6447989],[-23.570742,-46.6445387],[-23.5706297,-46.6444317],[-23.5706013,-46.6444672],[-23.5705881,-46.6444546],[-23.5705408,-46.6445136],[-23.5705567,-46.6445288],[-23.570547,-46.644541],[-23.5704446,-46.6444434],[-23.5703217,-46.6445969]],"base":13.7,"top":14.03,"wall":"#c9c5b9","roofColor":"#c9c5b9","windows":"none"},
+    {"outline":[[-23.5705299,-46.6445678],[-23.5704435,-46.6444854],[-23.5703679,-46.6445798],[-23.5704543,-46.6446622]],"base":14.01,"top":16.62,"wall":"#8b8c83","roofColor":"#8b8c83","windows":"none"},
+    {"outline":[[-23.5706406,-46.6445087],[-23.5705908,-46.6444612],[-23.5705466,-46.6445164],[-23.5705964,-46.6445639]],"base":14.02,"top":15.14,"wall":"#636766","roofColor":"#636766","windows":"none"},
+    {"outline":[[-23.5707282,-46.6445726],[-23.5707254,-46.6445699],[-23.5705383,-46.6448035],[-23.5705412,-46.6448062]],"top":3.29,"wall":"#c5965d","roofColor":"#c5965d","windows":"none"},
+    {"outline":[[-23.5707449,-46.6445402],[-23.5707425,-46.644538],[-23.5705332,-46.6447993],[-23.5705356,-46.6448016]],"base":3.28,"top":13.61,"wall":"#41484a","roofColor":"#41484a","windows":"glass"},
+    {"outline":[[-23.5707539,-46.6445423],[-23.5707521,-46.6445406],[-23.5705393,-46.6448063],[-23.5705412,-46.644808]],"base":3.29,"top":14.29,"wall":"#ceaa78","roofColor":"#b99165","windows":"none"},
+    {"outline":[[-23.5707509,-46.6445452],[-23.5707427,-46.6445373],[-23.5705332,-46.6447989],[-23.5705415,-46.6448068]],"base":3.29,"top":3.43,"wall":"#594a39","roofColor":"#594a39","windows":"none"},
+    {"outline":[[-23.5707509,-46.6445452],[-23.5707427,-46.6445373],[-23.5705332,-46.6447989],[-23.5705415,-46.6448068]],"base":13.49,"top":13.63,"wall":"#594a39","roofColor":"#594a39","windows":"none"},
+    {"outline":[[-23.5707445,-46.6445357],[-23.5706334,-46.6444299],[-23.5706308,-46.6444332],[-23.5707419,-46.6445391]],"base":3.3,"top":13.27,"wall":"#d1cdc4","roofColor":"#d1cdc4","windows":"separate"},
+    {"outline":[[-23.5707341,-46.6445248],[-23.5706806,-46.6444739],[-23.5706777,-46.6444775],[-23.5707312,-46.6445285]],"top":3.34,"wall":"#41484a","roofColor":"#41484a","windows":"glass"},
+    {"outline":[[-23.5707385,-46.6445214],[-23.5706834,-46.6444688],[-23.570677,-46.6444768],[-23.5707321,-46.6445294]],"base":3.12,"top":3.4,"wall":"#3e3933","roofColor":"#3e3933","windows":"none"}
+  ]
+}

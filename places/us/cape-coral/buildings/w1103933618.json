@@ -1,0 +1,60 @@
+{
+  "id": "w1103933618",
+  "name": "Building w1103933618",
+  "by": "unbowedgod",
+  "facts": {
+    "height": {
+      "value": 3.4,
+      "source": "https://www.fisheries.noaa.gov/inport/item/59066",
+      "checked": "2026-12-26"
+    }
+  },
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/way/1103933618/full.json"
+  ],
+  "notes": "1-story residential outbuilding; 2018 USGS scan read 19.5 m due to overhanging tree canopy. Filtered local roof return is 3.4 m; wall and roof colors typical.",
+  "sections": [
+    {
+      "outline": [
+        [
+          26.6058587,
+          -81.891939
+        ],
+        [
+          26.6058377,
+          -81.8919059
+        ],
+        [
+          26.6058234,
+          -81.8919173
+        ],
+        [
+          26.6058144,
+          -81.8919032
+        ],
+        [
+          26.6057702,
+          -81.8919382
+        ],
+        [
+          26.6057884,
+          -81.8919668
+        ],
+        [
+          26.6058014,
+          -81.8919565
+        ],
+        [
+          26.6058132,
+          -81.8919751
+        ]
+      ],
+      "base": 0,
+      "top": 3.4,
+      "roof": "flat",
+      "wall": "#e4dfd4",
+      "roofColor": "#b4b0a7",
+      "windows": "separate"
+    }
+  ]
+}

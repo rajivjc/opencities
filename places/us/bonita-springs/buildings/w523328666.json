@@ -1,0 +1,38 @@
+{
+  "id": "w523328666",
+  "name": "Outbuilding",
+  "by": "unbowedgod",
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/way/523328666/full.json",
+    "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_A_2018_LAS_2019/ept.json"
+  ],
+  "notes": "Survey A captured overhanging slash pine canopy up to 21.7 m beside a 4.4 m interior roof median on this 46 square meter outbuilding. Single-story height and neutral colors estimated. Checked 2026-12-27.",
+  "sections": [
+    {
+      "outline": [
+        [
+          26.3732916,
+          -81.7946091
+        ],
+        [
+          26.3732937,
+          -81.794518
+        ],
+        [
+          26.373338,
+          -81.7945193
+        ],
+        [
+          26.373336,
+          -81.7946104
+        ]
+      ],
+      "top": 4.5,
+      "wall": "#d5cfc2",
+      "roofColor": "#9b9d99",
+      "windows": "none",
+      "roof": "gable",
+      "roofHeight": 0.8
+    }
+  ]
+}

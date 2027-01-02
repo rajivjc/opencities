@@ -1,0 +1,14 @@
+{
+  "id": "w1156515323",
+  "name": "Building",
+  "by": "unbowedgod",
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/way/1156515323/full.json",
+    "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_A_2018_LAS_2019/ept.json",
+    "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPPlus/ImageServer/exportImage?bbox=-81.6360231,26.6184687,-81.6355007,26.6189359&bboxSR=4326&imageSR=4326&size=480,480&adjustAspectRatio=false&format=jpg&compressionQuality=95&interpolation=RSP_BilinearInterpolation&f=image"
+  ],
+  "notes": "Survey A canopy correction from 10.5 m. A pitched surface rises to about 6 m. The 9 to 16 m returns continue outside the walls into crowns to the east and south. The replacement height, roof form and colors are estimates. The mapped outline is retained.",
+  "sections": [
+    {"outline": [[26.6187868, -81.6357012], [26.618731, -81.6356998], [26.6187316, -81.6356692], [26.6186655, -81.6356676], [26.6186649, -81.6356982], [26.6186254, -81.6356973], [26.6186226, -81.635842], [26.6186814, -81.6358435], [26.6186816, -81.6358312], [26.6187265, -81.6358323], [26.6187262, -81.6358476], [26.6187509, -81.6358482], [26.6187512, -81.6358329], [26.6187842, -81.6358337]], "base": 0, "top": 6.15, "roof": "gable", "wall": "#dcd6c9", "roofColor": "#9a958d", "windows": "separate", "roofHeight": 2.55}
+  ]
+}

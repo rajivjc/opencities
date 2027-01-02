@@ -1,0 +1,38 @@
+{
+  "id": "w523984644",
+  "name": "Utility Shed",
+  "by": "unbowedgod",
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/way/523984644/full.json",
+    "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_A_2018_LAS_2019/ept.json"
+  ],
+  "notes": "Survey A recorded overhanging pine canopy up to 20.3 m across this 70 square meter single-story utility shed (lower interior returns near 4.4 m). Height and metal roof colors estimated. Checked 2026-12-27.",
+  "sections": [
+    {
+      "outline": [
+        [
+          26.3704216,
+          -81.7887712
+        ],
+        [
+          26.3703303,
+          -81.7887712
+        ],
+        [
+          26.3703303,
+          -81.7888409
+        ],
+        [
+          26.3704216,
+          -81.7888409
+        ]
+      ],
+      "top": 4.5,
+      "wall": "#d5cfc2",
+      "roofColor": "#9b9d99",
+      "windows": "none",
+      "roof": "gable",
+      "roofHeight": 0.7
+    }
+  ]
+}

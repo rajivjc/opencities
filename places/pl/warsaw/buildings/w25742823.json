@@ -1,0 +1,28 @@
+{
+  "id": "w25742823",
+  "name": "LIM Center",
+  "by": "pablo-mano",
+  "facts": {
+    "height": {
+      "value": 170,
+      "source": "https://www.skyscrapercenter.com/building/centrum-lim/4308",
+      "checked": "2026-12-25"
+    },
+    "floors": {
+      "value": 43,
+      "source": "https://www.skyscrapercenter.com/building/centrum-lim/4308",
+      "checked": "2026-12-25"
+    },
+    "year": {
+      "value": "1989",
+      "source": "https://www.skyscrapercenter.com/building/centrum-lim/4308",
+      "checked": "2026-12-25"
+    }
+  },
+  "shapeSources": [
+    "https://www.openstreetmap.org/way/25742823",
+    "https://commons.wikimedia.org/wiki/File:Warszawa_Hotel_Marriott_2011.jpg",
+    "https://commons.wikimedia.org/wiki/File:Widok_z_PKiN_na_hotel_Marriott_i_Dworzec_Centralny_w_Warszawie_2008.jpg"
+  ],
+  "notes": "170 m includes the mast. The roof is at 140 m on the same page. GUGiK's surface model of April 2025 also gives 140 m for the roof, but 183 m for the mast, and photos agree with it. The model shows the taller mast."
+}

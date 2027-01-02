@@ -1,0 +1,138 @@
+{
+ "id": "w486574317",
+ "name": "Waterside Balustrade",
+ "by": "tongtongflyaway",
+ "shapeSources": [
+  "https://www.openstreetmap.org/way/486574317",
+  "https://www.cddfct.cn/go-c11.htm",
+  "https://commons.wikimedia.org/wiki/File:Du_Fu_Thatched_Cottage_-_Chengdu_20161121.jpg",
+  "https://commons.wikimedia.org/wiki/File:Du_Fu_Thatched_Cottage_35279-Chengdu_(48746758958).jpg"
+ ],
+ "notes": "The outline is the map's. We found no published height, so the heights, the slope of the roof and the columns are estimates. Colors are from photos of the park.",
+ "sections": [
+  {
+   "outline": [
+    [30.6629198, 104.0243937],
+    [30.6628567, 104.0243448],
+    [30.6628293, 104.0243925],
+    [30.6628924, 104.0244414]
+   ],
+   "top": 0.5,
+   "wall": "#a7a39a",
+   "roofColor": "#b1ada3",
+   "windows": "none"
+  },
+  {
+   "outline": [
+    [30.6629108, 104.0243978],
+    [30.6628569, 104.024356],
+    [30.6628383, 104.0243884],
+    [30.6628922, 104.0244302]
+   ],
+   "base": 0.5,
+   "top": 3.2,
+   "wall": "#dcd7cb",
+   "windows": "none"
+  },
+  {
+   "outline": [
+    [30.6629163, 104.0243941],
+    [30.6629133, 104.0243918],
+    [30.6629113, 104.0243953],
+    [30.6629143, 104.0243976]
+   ],
+   "base": 0.5,
+   "top": 3.2,
+   "wall": "#5a3a2e",
+   "windows": "none"
+  },
+  {
+   "outline": [
+    [30.6628885, 104.0243726],
+    [30.6628855, 104.0243703],
+    [30.6628835, 104.0243737],
+    [30.6628865, 104.0243761]
+   ],
+   "base": 0.5,
+   "top": 3.2,
+   "wall": "#5a3a2e",
+   "windows": "none"
+  },
+  {
+   "outline": [
+    [30.6628607, 104.024351],
+    [30.6628577, 104.0243487],
+    [30.6628557, 104.0243522],
+    [30.6628587, 104.0243545]
+   ],
+   "base": 0.5,
+   "top": 3.2,
+   "wall": "#5a3a2e",
+   "windows": "none"
+  },
+  {
+   "outline": [
+    [30.6628934, 104.024434],
+    [30.6628904, 104.0244317],
+    [30.6628884, 104.0244352],
+    [30.6628914, 104.0244375]
+   ],
+   "base": 0.5,
+   "top": 3.2,
+   "wall": "#5a3a2e",
+   "windows": "none"
+  },
+  {
+   "outline": [
+    [30.6628656, 104.0244125],
+    [30.6628626, 104.0244101],
+    [30.6628606, 104.0244136],
+    [30.6628636, 104.0244159]
+   ],
+   "base": 0.5,
+   "top": 3.2,
+   "wall": "#5a3a2e",
+   "windows": "none"
+  },
+  {
+   "outline": [
+    [30.6628378, 104.0243909],
+    [30.6628348, 104.0243886],
+    [30.6628328, 104.0243921],
+    [30.6628358, 104.0243944]
+   ],
+   "base": 0.5,
+   "top": 3.2,
+   "wall": "#5a3a2e",
+   "windows": "none"
+  },
+  {
+   "outline": [
+    [30.6629198, 104.0243937],
+    [30.6628567, 104.0243448],
+    [30.6628293, 104.0243925],
+    [30.6628924, 104.0244414]
+   ],
+   "base": 2.9,
+   "top": 4.9,
+   "roof": "gable",
+   "roofHeight": 1.7,
+   "wall": "#d5d0c4",
+   "roofColor": "#6b6f70",
+   "windows": "none"
+  },
+  {
+   "outline": [
+    [30.6629072, 104.0244156],
+    [30.6628441, 104.0243667],
+    [30.6628419, 104.0243706],
+    [30.662905, 104.0244195]
+   ],
+   "base": 4.5,
+   "top": 5.25,
+   "wall": "#54585a",
+   "roofColor": "#54585a",
+   "windows": "none"
+  }
+ ]
+}

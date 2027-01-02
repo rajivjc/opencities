@@ -1,0 +1,13 @@
+{
+  "id": "r5333011",
+  "name": "Kyoto Tower",
+  "by": "trxphxle",
+  "facts": {
+    "height": {
+      "value": 131,
+      "source": "https://www.kyoto-tower.jp/about/",
+      "checked": "2026-12-26"
+    }
+  },
+  "notes": "The height counts from the street and includes the hotel under the tower. The shape is in models."
+}

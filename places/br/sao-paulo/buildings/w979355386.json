@@ -1,0 +1,20 @@
+{
+  "id": "w979355386",
+  "name": "Bicicletário da Estação Vila Olímpia",
+  "by": "Iucarassi",
+  "shapeSources": [
+    "https://www.openstreetmap.org/way/979355386",
+    "https://www.openstreetmap.org/way/163510297",
+    "https://www.openstreetmap.org/way/228075926",
+    "https://commons.wikimedia.org/wiki/File:Inaugura%C3%A7%C3%A3o_da_esta%C3%A7%C3%A3o_CPTM_Vila_Ol%C3%ADmpia_Sustent%C3%A1vel_(51218092611).jpg",
+    "https://commons.wikimedia.org/wiki/File:Entrada_Esta%C3%A7%C3%A3o_Vila_Ol%C3%ADmpia.jpg"
+  ],
+  "notes": "A small canopy below the station entrance marks the mapped bicycle parking. Dimensions, heights and colors are estimates from the mapped outline and photographs.",
+  "sections": [
+    {"outline":[[-23.5938611,-46.6919915],[-23.5937356,-46.6919822],[-23.5937286,-46.6920946],[-23.593854,-46.6921039]],"base":2.6,"top":2.83,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.5938598,-46.6919927],[-23.5938568,-46.6919925],[-23.5938566,-46.6919958],[-23.5938596,-46.691996]],"top":2.65,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.5938532,-46.6920993],[-23.5938501,-46.692099],[-23.5938499,-46.6921024],[-23.593853,-46.6921026]],"top":2.65,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.5937397,-46.6919837],[-23.5937367,-46.6919835],[-23.5937365,-46.6919868],[-23.5937395,-46.6919871]],"top":2.65,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.5937331,-46.6920903],[-23.59373,-46.6920901],[-23.5937298,-46.6920934],[-23.5937329,-46.6920936]],"top":2.65,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"}
+  ]
+}

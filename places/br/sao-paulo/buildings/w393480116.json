@@ -1,0 +1,23 @@
+{
+  "id": "w393480116",
+  "name": "Passarela de Integração Metrô-CPTM",
+  "by": "Iucarassi",
+  "shapeSources": [
+    "https://www.openstreetmap.org/way/393480116",
+    "https://www.openstreetmap.org/way/320130376",
+    "https://www.openstreetmap.org/way/163514663",
+    "https://www.openstreetmap.org/way/734284595",
+    "https://www.openstreetmap.org/way/163117998",
+    "https://commons.wikimedia.org/wiki/File:Pinheiros,_Linha_9-Esmeralda_da_CPTM_,_S%C3%A3o_Paulo,_Brazil.jpg",
+    "https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_Pinheiros_do_Metr%C3%B4_-_vista_da_Esta%C3%A7%C3%A3o_Pinheiros_da_CPTM_-_panoramio.jpg",
+    "https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_Pinheiros_CPTM_-_Avenida_Na%C3%A7%C3%B5es_Unidas_-_panoramio.jpg",
+    "https://commons.wikimedia.org/wiki/File:Plataforma_Esta%C3%A7%C3%A3o_Pinheiros_Linha_9_(5).jpg",
+    "https://commons.wikimedia.org/wiki/File:Vista_da_passarela_de_transfer%C3%AAncia_da_Esta%C3%A7%C3%A3o_Pinheiros.jpg"
+  ],
+  "notes": "The covered transfer from the south end of the Pinheiros island crosses the railway and road on the way to the metro. Dimensions, heights and colors are estimates from the mapped outline and photographs.",
+  "sections": [
+    {"outline":[[-23.567342,-46.7026684],[-23.5672942,-46.7020903],[-23.567221,-46.7021172],[-23.567268,-46.7026956]],"base":6.7,"top":7.35,"wall":"#a64c38","roofColor":"#a64c38","windows":"none"},
+    {"outline":[[-23.567342,-46.7026684],[-23.5672942,-46.7020903],[-23.567221,-46.7021172],[-23.567268,-46.7026956]],"base":7.35,"top":11.27,"wall":"#4c636a","roofColor":"#4c636a","windows":"glass"},
+    {"outline":[[-23.5673442,-46.7026676],[-23.5672963,-46.7020895],[-23.5672189,-46.702118],[-23.5672659,-46.7026964]],"base":11.27,"top":11.62,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"}
+  ]
+}

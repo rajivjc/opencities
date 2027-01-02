@@ -1,0 +1,7 @@
+{
+  "id": "cupressocyparis",
+  "name": "Leyland cypress",
+  "scientific": "Cupressocyparis",
+  "parent": "conifer",
+  "alsoCalled": ["Hesperotropsis", "Cuprocyparis"]
+}

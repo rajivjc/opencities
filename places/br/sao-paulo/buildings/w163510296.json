@@ -1,0 +1,29 @@
+{
+  "id": "w163510296",
+  "name": "Estação Vila Olímpia",
+  "by": "Iucarassi",
+  "shapeSources": [
+    "https://www.openstreetmap.org/way/163510296",
+    "https://www.openstreetmap.org/way/974106487",
+    "https://www.openstreetmap.org/way/228076142",
+    "https://www.openstreetmap.org/way/972944362",
+    "https://www.openstreetmap.org/way/972944363",
+    "https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_Vila_Ol%C3%ADmpia_(Linha_9,_CPTM).jpg",
+    "https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_Vila_Ol%C3%ADmpia_%E2%80%A2_pain%C3%A9is_solares_no_telhado_da_plataforma.jpg",
+    "https://commons.wikimedia.org/wiki/File:Plataforma_Esta%C3%A7%C3%A3o_Vila_Ol%C3%ADmpia_(2).jpg",
+    "https://commons.wikimedia.org/wiki/File:Plataforma_Esta%C3%A7%C3%A3o_Vila_Ol%C3%ADmpia_(3).jpg",
+    "https://commons.wikimedia.org/wiki/File:Linha_9_Esta%C3%A7%C3%A3o_Vila_Ol%C3%ADmpia.jpg",
+    "https://commons.wikimedia.org/wiki/File:Plataforma_Esta%C3%A7%C3%A3o_Vila_Ol%C3%ADmpia.jpg"
+  ],
+  "notes": "The roof over the tracks is separate from the long shelters on the island. A plain pitched roof suggests the vault above the elevated concourse. Dimensions, heights and colors are estimates from the mapped outline and photographs.",
+  "sections": [
+    {"outline":[[-23.593534,-46.6927471],[-23.5935368,-46.6927169],[-23.5934967,-46.6927123],[-23.5934937,-46.6927425]],"top":11.8,"wall":"#b7a78d","roofColor":"#b7a78d","windows":"none"},
+    {"outline":[[-23.5935178,-46.6928315],[-23.5935369,-46.6926306],[-23.5934579,-46.6926212],[-23.5934361,-46.6928217]],"base":7.93,"top":8.5,"wall":"#b7a78d","roofColor":"#b7a78d","windows":"none"},
+    {"outline":[[-23.5935123,-46.6927835],[-23.5935227,-46.6926763],[-23.5934803,-46.6926715],[-23.593469,-46.6927786]],"base":8.5,"top":11.74,"wall":"#4c636a","roofColor":"#4c636a","windows":"glass"},
+    {"outline":[[-23.593613,-46.6928459],[-23.5936295,-46.6926359],[-23.5933668,-46.6926039],[-23.5933401,-46.6928126]],"base":11.73,"top":14.1,"wall":"#c7c4b8","roofColor":"#c7c4b8","windows":"none","roof":"gable","roofHeight":2.12,"ridge":"short"},
+    {"outline":[[-23.593513,-46.6928306],[-23.5935135,-46.6928253],[-23.5935086,-46.6928248],[-23.5935081,-46.69283]],"top":11.79,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.5934458,-46.6928227],[-23.5934463,-46.6928174],[-23.5934415,-46.6928168],[-23.5934409,-46.692822]],"top":11.79,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.5935317,-46.6926357],[-23.5935322,-46.6926304],[-23.5935275,-46.6926299],[-23.593527,-46.6926351]],"top":11.79,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.5934667,-46.692628],[-23.5934673,-46.6926228],[-23.5934625,-46.6926221],[-23.593462,-46.6926274]],"top":11.79,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"}
+  ]
+}

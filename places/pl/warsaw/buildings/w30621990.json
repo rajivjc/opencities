@@ -1,0 +1,27 @@
+{
+  "id": "w30621990",
+  "name": "Rondo 1",
+  "by": "pablo-mano",
+  "facts": {
+    "height": {
+      "value": 192,
+      "source": "https://rondo1.pl/en/about-building/",
+      "checked": "2026-12-25"
+    },
+    "floors": {
+      "value": 40,
+      "source": "https://www.skyscrapercenter.com/building/rondo-1/3416",
+      "checked": "2026-12-25"
+    },
+    "year": {
+      "value": "2006",
+      "source": "https://www.skyscrapercenter.com/building/rondo-1/3416",
+      "checked": "2026-12-25"
+    }
+  },
+  "shapeSources": [
+    "https://www.openstreetmap.org/way/30621990",
+    "https://commons.wikimedia.org/wiki/File:Rondo_1_Warszawa_-_widok_z_Prostej.jpg"
+  ],
+  "notes": "192 m includes the mast. The roof is at 159 m on the same page."
+}

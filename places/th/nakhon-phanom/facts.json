@@ -1,0 +1,17 @@
+{
+"w45015051":{"name":"Thakhek Tourism Information Center","use":"information"},
+"w246800413":{"name":"Khammouane Mekong Hotel","use":"hotel"},
+"w246800419":{"name":"Le bouton d'or boutique hotel","height":10.8,"use":"hotel"},
+"w274568737":{"name":"Province Dept Finances","use":"government"},
+"w392493170":{"name":"Global House"},
+"w415268680":{"name":"Le bouton d'or","use":"restaurant"},
+"w863521696":{"name":"LANDMARK NAKHONPHANOM HOTEL","height":14.2,"use":"hotel","website":"https://hotellandmarknakhonphanom.business.site/"},
+"w1444104565":{"name":"Phra That Nakhon","use":"attraction"},
+"w1444116193":{"name":"Saeng Sing Kaeo Pier","use":"ferry_terminal"},
+"w1445677545":{"name":"Thai Samakkhi Caffee","use":"cafe"},
+"w1445687503":{"name":"Governor's Residence Museum","use":"museum"},
+"w1465507959":{"name":"ศาลากลงจังหวัดนครพนม","use":"townhall"},
+"n11212240099":{"name":"Saint Anna's Church"},
+"n5813049354":{"name":"Phaya Si Satta Nakharat"},
+"w867191443":{"name":"Vietnamese Memorial Clock Tower"}
+}

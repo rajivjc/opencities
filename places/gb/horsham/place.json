@@ -1,0 +1,165 @@
+{
+  "id": "gb/horsham",
+  "name": "Horsham",
+  "region": "England",
+  "country": "United Kingdom",
+  "names": {
+    "zh": {
+      "name": "Horsham",
+      "region": "英格兰"
+    },
+    "es": {
+      "name": "Horsham",
+      "region": "Inglaterra"
+    },
+    "fr": {
+      "name": "Horsham",
+      "region": "Angleterre"
+    },
+    "ja": {
+      "name": "Horsham",
+      "region": "イングランド"
+    },
+    "de": {
+      "name": "Horsham",
+      "region": "England"
+    },
+    "pt": {
+      "name": "Horsham",
+      "region": "Inglaterra"
+    },
+    "it": {
+      "name": "Horsham",
+      "region": "Inghilterra"
+    },
+    "ko": {
+      "name": "호셤",
+      "region": "잉글랜드"
+    },
+    "hi": {
+      "name": "Horsham",
+      "region": "England"
+    },
+    "pl": {
+      "name": "Horsham",
+      "region": "Anglia"
+    },
+    "ru": {
+      "name": "Horsham",
+      "region": "Англия"
+    },
+    "he": {
+      "name": "Horsham",
+      "region": "אנגליה"
+    },
+    "fi": {
+      "name": "Horsham",
+      "region": "Englanti"
+    },
+    "ar": {
+      "name": "Horsham",
+      "region": "إنجلترا"
+    },
+    "id": {
+      "name": "Horsham",
+      "region": "England"
+    },
+    "tr": {
+      "name": "Horsham",
+      "region": "İngiltere"
+    },
+    "vi": {
+      "name": "Horsham",
+      "region": "Anh"
+    },
+    "ne": {
+      "name": "Horsham",
+      "region": "England"
+    }
+  },
+  "kind": "city",
+  "center": [
+    51.06303,
+    -0.3295
+  ],
+  "reach": 3500,
+  "population": 50934,
+  "populationSource": "https://www.wikidata.org/wiki/Q177544",
+  "qualifies": "Horsham has about 50,934 people.",
+  "osm": "node/17722528",
+  "wikidata": "Q177544",
+  "style": "london",
+  "maintainers": [
+    "maldoteth"
+  ],
+  "photos": [
+    700,
+    1610,
+    3675
+  ],
+  "counts": {
+    "mapped": 27768,
+    "drawn": 26846,
+    "sections": 58376,
+    "bridges": 60,
+    "trees": 90000,
+    "mappedTrees": 2223,
+    "measured": 26269,
+    "notMeasured": 637,
+    "scanned": 846,
+    "chimneys": 19539,
+    "guessed": 637
+  },
+  "relief": 64,
+  "built": "2026-12-26",
+  "added": "2026-12-26",
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Environment Agency, National LIDAR Programme",
+      "license": "OGL-UK-3.0",
+      "url": "https://www.data.gov.uk/dataset/f0db0249-f17b-4036-9e65-309148c97ce4/national-lidar-programme",
+      "used": "Heights of the ground, roofs, chimneys and trees. Contains public sector information licensed under the Open Government Licence v3.0"
+    },
+    {
+      "name": "Copernicus Sentinel-2",
+      "license": "Copernicus Sentinel data terms",
+      "url": "https://dataspace.copernicus.eu",
+      "used": "Colors of the ground. Contains modified Copernicus Sentinel data 2022 and 2023"
+    },
+    {
+      "name": "maldoteth",
+      "license": "MIT",
+      "url": "https://github.com/maldoteth/world-walk/blob/main/tools/england/horsham_st_mary.py",
+      "used": "Shape of St Mary's Church"
+    }
+  ],
+  "landmarks": [
+    {"id":"w122748316","name":"St Mary's Church","names":{},"wikidata":"Q17529111"},
+    {"id":"w304683750","name":"Horsham Museum","names":{"tr":"Horsham Müzesi"},"wikidata":"Q17532562"},
+    {"id":"w308877980","name":"The Capitol","names":{"es":"Capitol Horsham","fr":"Capitol Horsham","de":"Capitol Horsham"},"wikidata":"Q7721250"},
+    {"id":"w154803586","name":"Swan Walk"},
+    {"id":"w370315369","name":"Warnham Mill","wikidata":"Q26575318","names":{}}
+  ],
+  "view": {
+    "at": [
+      51.059086,
+      -0.330999
+    ],
+    "facing": 5,
+    "distance": 190,
+    "rise": 0.24
+  },
+  "walk": {
+    "at": [
+      51.06283,
+      -0.33061
+    ],
+    "facing": 117
+  }
+}

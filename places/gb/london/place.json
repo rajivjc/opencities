@@ -1,0 +1,126 @@
+{
+  "id": "gb/london",
+  "name": "London",
+  "region": "England",
+  "country": "United Kingdom",
+  "names": {
+    "zh": {"name": "伦敦", "region": "英格兰"},
+    "es": {"name": "Londres", "region": "Inglaterra"},
+    "fr": {"name": "Londres", "region": "Angleterre"},
+    "ja": {"name": "ロンドン", "region": "イングランド"},
+    "de": {"name": "London", "region": "England"},
+    "pt": {"name": "Londres", "region": "Inglaterra"},
+    "it": {"name": "Londra", "region": "Inghilterra"},
+    "ko": {"name": "런던", "region": "잉글랜드"},
+    "hi": {"name": "लंदन", "region": "इंग्लैंड"},
+    "pl": {"name": "Londyn", "region": "Anglia"},
+    "ru": {"name": "Лондон", "region": "Англия"},
+    "he": {"name": "לונדון", "region": "אנגליה"},
+    "fi": {"name": "Lontoo", "region": "Englanti"},
+    "ar": {"name": "لندن", "region": "إنجلترا"},
+    "id": {"name": "London", "region": "Inggris"},
+    "tr": {"name": "Londra", "region": "İngiltere"},
+    "vi": {"name": "Luân Đôn", "region": "Anh"},
+    "ne": {"name": "लन्डन", "region": "England"},
+    "th": {"name": "ลอนดอน", "region": "อังกฤษ"}
+  },
+  "kind": "city",
+  "center": [
+    51.5055,
+    -0.124
+  ],
+  "reach": 6500,
+  "population": 8908083,
+  "populationSource": "https://www.openstreetmap.org/relation/175342",
+  "qualifies": "London has about 8,908,083 people.",
+  "osm": "relation/175342",
+  "wikidata": "Q84",
+  "style": "london",
+  "cobbles": {},
+  "maintainers": [
+    "altanapps",
+    "william-wei-zhu"
+  ],
+  "photos": null,
+  "counts": {
+    "mapped": 238100,
+    "drawn": 41727,
+    "recorded": 409,
+    "floors": 18267,
+    "guessed": 23051,
+    "sections": 12628,
+    "bridges": 479,
+    "trees": 173499,
+    "mappedTrees": 95979,
+    "listedTrees": 150000
+  },
+  "relief": 81,
+  "built": "2026-12-24",
+  "added": "2026-12-24",
+  "view": {
+    "at": [
+      51.5005,
+      -0.1243
+    ],
+    "facing": 238,
+    "distance": 560,
+    "rise": 0.2
+  },
+  "landmarks": [
+    {"id":"w123557148","name":"Big Ben","also":["r1567699"],"names":{"zh":"大本钟","es":"Big Ben","fr":"Big Ben","ja":"ビッグ・ベン","de":"Big Ben","pt":"Big Ben","it":"Big Ben","ko":"빅 벤","hi":"बिग बेन","pl":"Big Ben","ru":"Биг-Бен","he":"ביג בן","fi":"Big Ben","ar":"بيغ بن","id":"Big Ben","tr":"Big Ben","vi":"Big Ben","th":"บิกเบน"}},
+    {"id":"w367652787","name":"Tower Bridge","wikidata":"Q83125","names":{"zh":"伦敦塔桥","es":"Puente de la Torre","fr":"Tower Bridge","ja":"タワーブリッジ","de":"Tower Bridge","pt":"Tower Bridge","it":"Tower Bridge","ko":"타워 브리지","hi":"टावर ब्रिज","pl":"Tower Bridge","ru":"Тауэрский мост","he":"גשר מצודת לונדון","fi":"Tower Bridge","ar":"جسر البرج","id":"Jembatan Menara","tr":"Tower Köprüsü","vi":"Cầu Tháp Luân Đôn","th":"ทาวเวอร์บริดจ์"}},
+    {"id":"w369135772","name":"Tower of London","names":{"zh":"伦敦塔","es":"Torre de Londres","fr":"Tour de Londres","ja":"ロンドン塔","de":"Tower of London","pt":"Torre de Londres","it":"Torre di Londra","ko":"런던 탑","hi":"लंदन टावर","pl":"Tower of London","ru":"Лондонский Тауэр","he":"מצודת לונדון","ar":"البرج الأبيض","tr":"Beyaz Kale"}},
+    {"id":"w204068874","name":"London Eye","names":{"zh":"伦敦眼","es":"London Eye","fr":"London Eye","ja":"ロンドン・アイ","de":"London Eye","pt":"London Eye","it":"London Eye","ko":"런던 아이","pl":"London Eye","ru":"Лондонский глаз","he":"לונדון איי","fi":"London Eye","ar":"عين لندن","id":"Mata London","tr":"London Eye","vi":"Mắt Luân Đôn","th":"ลอนดอนอาย"}},
+    {"id":"r5208404","name":"Buckingham Palace","names":{"zh":"白金汉宫","es":"Palacio de Buckingham","fr":"Palais de Buckingham","ja":"バッキンガム宮殿","de":"Buckingham Palace","pt":"Palácio de Buckingham","it":"Buckingham Palace","ko":"버킹엄 궁전","hi":"बकिंघम पैलेस","pl":"Pałac Buckingham","ru":"Букингемский дворец","he":"ארמון בקינגהאם","fi":"Buckinghamin palatsi","ar":"قصر بكنغهام","id":"Istana Buckingham","tr":"Buckingham Sarayı","vi":"Cung điện Buckingham","ne":"बकिंघम प्यालेस","th":"พระราชวังบักกิงแฮม"}}
+  ],
+  "tallGrass": [
+    {"id":"r15765300","name":"Pryors Field, Hampstead Heath","kind":"meadow","high":0.6,"source":"https://camdocs.camden.gov.uk/CMWebDrawer/Record/9307618/file/document","checked":"2026-12-30","notes":"The survey names the grasses, mostly Yorkshire fog, cocksfoot and common bent. How high they stand before the yearly cut is estimated."},
+    {"id":"r15809824","name":"Hampstead Heath, north of Parliament Hill","kind":"meadow","high":0.6,"source":"https://camdocs.camden.gov.uk/CMWebDrawer/Record/9307618/file/document","checked":"2026-12-30","notes":"The survey names the grasses, mostly Yorkshire fog, cocksfoot and common bent. How high they stand before the yearly cut is estimated."},
+    {"id":"r15809825","name":"Hampstead Heath, below Kenwood","kind":"meadow","high":0.6,"source":"https://camdocs.camden.gov.uk/CMWebDrawer/Record/9307618/file/document","checked":"2026-12-30","notes":"The survey names the grasses, mostly Yorkshire fog, cocksfoot and common bent. How high they stand before the yearly cut is estimated."}
+  ],
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights"
+    },
+    {
+      "name": "Boris Bikes, Altan Tutar and contributors",
+      "license": "MIT",
+      "url": "https://github.com/terminum-labs/boris-bikes",
+      "used": "Shapes of 30 landmarks"
+    },
+    {
+      "name": "Environment Agency, National LIDAR Programme",
+      "license": "Open Government Licence v3.0",
+      "url": "https://environment.data.gov.uk/survey",
+      "used": "Shapes of The Oval, Lambeth Palace and Kensington Palace, and a check on where trees stand in parks"
+    },
+    {
+      "name": "Greater London Authority and GiGL, London Public Realm Trees, November 2025",
+      "license": "Open Government Licence v3.0",
+      "url": "https://data.london.gov.uk/dataset/london-public-realm-trees-2r45m",
+      "used": "Positions, heights and species of trees on streets and in parks"
+    },
+    {"name":"andyszy","license":"MIT","url":"https://github.com/william-wei-zhu/opencities/blob/main/site/scripts/art/london-exhibition-road.mjs","used":"Paving of Exhibition Road"}
+  ],
+  "walk": {
+    "at": [
+      51.5014,
+      -0.1198
+    ],
+    "facing": 262
+  },
+  "famousTrees": [
+    {"species": "Platanus x hispanica", "walks": [{"line": [[51.50227, -0.13953], [51.50635, -0.12962]], "wide": 50}], "source": "https://historicengland.org.uk/listing/the-list/list-entry/1000483", "checked": "2026-12-30"},
+    {"species": "Platanus x hispanica", "parks": [[51.5095, -0.1457]], "source": "https://historicengland.org.uk/listing/the-list/list-entry/1000516", "checked": "2026-12-30"},
+    {"species": "Platanus x hispanica", "streets": ["Victoria Embankment", "Northumberland Avenue"], "rows": true, "apart": 14, "tall": 20, "source": "https://www.londonmuseum.org.uk/collections/london-stories/whats-london-plane-tree/", "checked": "2026-12-30"}
+  ]
+}

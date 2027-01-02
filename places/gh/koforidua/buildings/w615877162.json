@@ -1,0 +1,148 @@
+{
+ "id": "w615877162",
+ "name": "Ascension Presbyterian Church",
+ "by": "dickinsonre",
+ "facts": {},
+ "shapeSources": [
+  "https://www.openstreetmap.org/way/615877162",
+  "https://commons.wikimedia.org/wiki/File:Ascension_Presbyterian_Church,_Koforidua.jpg"
+ ],
+ "notes": "Plain blocks on purpose, because we found no date or architect that shows the design is out of copyright. The outline is from OpenStreetMap. No source for a height was found, so the heights, the end where the tower stands and the colors are estimated from an open photo.",
+ "sections": [
+  {
+   "outline": [
+    [
+     6.0871514,
+     -0.2607889
+    ],
+    [
+     6.0869882,
+     -0.2607827
+    ],
+    [
+     6.0869938,
+     -0.2606359
+    ],
+    [
+     6.086945,
+     -0.260634
+    ],
+    [
+     6.0869491,
+     -0.2605268
+    ],
+    [
+     6.0870044,
+     -0.2605289
+    ],
+    [
+     6.0870074,
+     -0.2604516
+    ],
+    [
+     6.0871617,
+     -0.2604575
+    ],
+    [
+     6.087159,
+     -0.2605286
+    ],
+    [
+     6.0872109,
+     -0.2605306
+    ],
+    [
+     6.0872056,
+     -0.2606709
+    ],
+    [
+     6.0871559,
+     -0.260669
+    ]
+   ],
+   "top": 7,
+   "wall": "#e9ecc9",
+   "windows": "none"
+  },
+  {
+   "outline": [
+    [
+     6.087,
+     -0.2607917
+    ],
+    [
+     6.0869883,
+     -0.2604549
+    ],
+    [
+     6.0871538,
+     -0.2604491
+    ],
+    [
+     6.0871655,
+     -0.2607859
+    ]
+   ],
+   "top": 14.4,
+   "wall": "#b0904f",
+   "windows": "none",
+   "base": 7,
+   "roof": "gable",
+   "roofHeight": 7.2,
+   "roofColor": "#b0904f"
+  },
+  {
+   "outline": [
+    [
+     6.0869465,
+     -0.260676
+    ],
+    [
+     6.0869414,
+     -0.2605307
+    ],
+    [
+     6.0872094,
+     -0.2605213
+    ],
+    [
+     6.0872145,
+     -0.2606666
+    ]
+   ],
+   "top": 13.4,
+   "wall": "#b0904f",
+   "windows": "none",
+   "base": 7,
+   "roof": "gable",
+   "roofHeight": 6.2,
+   "roofColor": "#b0904f"
+  },
+  {
+   "outline": [
+    [
+     6.087053,
+     -0.2608124
+    ],
+    [
+     6.0870512,
+     -0.26076
+    ],
+    [
+     6.0871033,
+     -0.2607582
+    ],
+    [
+     6.0871051,
+     -0.2608106
+    ]
+   ],
+   "top": 32,
+   "wall": "#e9ecc9",
+   "windows": "none",
+   "roof": "pointed",
+   "roofHeight": 8,
+   "roofColor": "#e9ecc9"
+  }
+ ]
+}

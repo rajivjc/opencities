@@ -1,0 +1,238 @@
+{
+  "id": "gb/exmoor-national-park",
+  "name": "Exmoor National Park",
+  "region": "England",
+  "country": "United Kingdom",
+  "names": {
+    "zh": {
+      "name": "Exmoor National Park",
+      "region": "英格兰"
+    },
+    "es": {
+      "name": "Exmoor National Park",
+      "region": "Inglaterra"
+    },
+    "fr": {
+      "name": "Exmoor National Park",
+      "region": "Angleterre"
+    },
+    "ja": {
+      "name": "Exmoor National Park",
+      "region": "イングランド"
+    },
+    "de": {
+      "name": "Exmoor-Nationalpark",
+      "region": "England"
+    },
+    "pt": {
+      "name": "Exmoor National Park",
+      "region": "Inglaterra"
+    },
+    "it": {
+      "name": "Exmoor National Park",
+      "region": "Inghilterra"
+    },
+    "ko": {
+      "name": "Exmoor National Park",
+      "region": "잉글랜드"
+    },
+    "hi": {
+      "name": "Exmoor National Park",
+      "region": "England"
+    },
+    "pl": {
+      "name": "Exmoor National Park",
+      "region": "Anglia"
+    },
+    "ru": {
+      "name": "Exmoor National Park",
+      "region": "Англия"
+    },
+    "he": {
+      "name": "Exmoor National Park",
+      "region": "אנגליה"
+    },
+    "fi": {
+      "name": "Exmoor National Park",
+      "region": "Englanti"
+    },
+    "ar": {
+      "name": "Exmoor National Park",
+      "region": "إنجلترا"
+    },
+    "id": {
+      "name": "Exmoor National Park",
+      "region": "England"
+    },
+    "tr": {
+      "name": "Exmoor National Park",
+      "region": "İngiltere"
+    },
+    "vi": {
+      "name": "Exmoor National Park",
+      "region": "Anh"
+    },
+    "ne": {
+      "name": "Exmoor National Park",
+      "region": "England"
+    },
+    "th": {
+      "name": "Exmoor National Park",
+      "region": "England"
+    }
+  },
+  "kind": "park",
+  "center": [
+    51.15,
+    -3.65
+  ],
+  "reach": 15000,
+  "population": null,
+  "populationSource": null,
+  "qualifies": "Exmoor National Park is a protected national or major park.",
+  "osm": "relation/86909",
+  "wikidata": "Q593627",
+  "style": "exmoor",
+  "maintainers": [
+    "jasoncartwright"
+  ],
+  "photos": [
+    3000,
+    6900,
+    15750
+  ],
+  "photoSpots": {
+    "near": [
+      51.2303,
+      -3.836
+    ],
+    "mid": [
+      51.1835,
+      -3.446
+    ]
+  },
+  "counts": {
+    "mapped": 6480,
+    "drawn": 17222,
+    "recorded": 16766,
+    "floors": 45,
+    "guessed": 411,
+    "sections": 6227,
+    "bridges": 16,
+    "trees": 90526,
+    "mappedTrees": 526
+  },
+  "relief": 453,
+  "built": "2026-12-26",
+  "added": "2026-12-26",
+  "view": {
+    "at": [
+      51.2335,
+      -3.853
+    ],
+    "facing": 120,
+    "distance": 900,
+    "rise": 0.2
+  },
+  "landmarks": [
+    {
+      "id": "w279579285",
+      "name": "Dunster Castle",
+      "wikidata": "Q2969173",
+      "names": {
+        "fr": "Château de Dunster",
+        "de": "Dunster Castle",
+        "pt": "Castelo de Dunster",
+        "it": "Castello di Dunster",
+        "ru": "Замок Данстер",
+        "fi": "Dunsterin linna",
+        "tr": "Dunster Kalesi"
+      }
+    },
+    {
+      "id": "w366452697",
+      "name": "Valley of Rocks",
+      "wikidata": "Q7912364",
+      "also": [
+        "w1119186733"
+      ],
+      "names": {
+        "ru": "Долина камней"
+      }
+    },
+    {
+      "id": "w160356373",
+      "name": "Tarr Steps",
+      "wikidata": "Q17530233",
+      "names": {
+        "fr": "Tarr Steps",
+        "de": "Tarr Steps",
+        "ru": "Тарр Степс"
+      }
+    },
+    {
+      "id": "n431363823",
+      "name": "Dunkery Beacon",
+      "wikidata": "Q5315367",
+      "names": {
+        "fr": "Dunkery Hill",
+        "ja": "ダンカリー峰",
+        "pl": "Dunkery Hill",
+        "he": "דאנקרי ביקון"
+      }
+    },
+    {
+      "id": "w60256296",
+      "name": "Lynton and Lynmouth Cliff Railway",
+      "wikidata": "Q1541864",
+      "names": {
+        "fr": "Lynton and Lynmouth Cliff Railway",
+        "ja": "リントン・アンド・リンマス・クリフ鉄道",
+        "de": "Lynton and Lynmouth Cliff Railway",
+        "pt": "Lynton and Lynmouth Cliff Railway",
+        "it": "Lynton and Lynmouth Cliff Railway"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "The mountains beyond the map"
+    },
+    {
+      "name": "Environment Agency, LIDAR Composite 1 m (2022), edited by OpenCities",
+      "license": "OGL-UK-3.0",
+      "url": "https://environment.data.gov.uk/survey",
+      "notice": "© Environment Agency copyright and/or database right 2022. All rights reserved.",
+      "used": "Bare ground, heights and shapes of roofs, and the shapes of the Valley of Rocks, Tarr Steps and the landmarks of Dunster"
+    },
+    {
+      "name": "Overture Maps Foundation, from Microsoft Global ML Building Footprints",
+      "license": "ODbL-1.0",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "used": "Houses that OpenStreetMap doesn't have"
+    },
+    {
+      "name": "Contains modified Copernicus Sentinel data 2020",
+      "license": "Copernicus Sentinel data terms (free, full and open)",
+      "url": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "used": "Aerial photos"
+    }
+  ],
+  "walk": {
+    "at": [
+      51.23185,
+      -3.8512
+    ],
+    "facing": 285,
+    "rise": 0.05
+  }
+}

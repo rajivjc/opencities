@@ -1,0 +1,13 @@
+{
+  "id": "w288051617",
+  "name": "the b Kyoto Sanjo",
+  "by": "trxphxle",
+  "facts": {
+    "height": {
+      "value": 23.4,
+      "source": "https://www.mlit.go.jp/plateau/",
+      "checked": "2026-12-26"
+    }
+  },
+  "notes": "The map gives 6 m, which looks like its number of floors. The height here is what the city's 3D model measured."
+}

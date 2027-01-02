@@ -1,0 +1,96 @@
+{
+  "id": "w524102607",
+  "name": "Wonder Gardens",
+  "by": "unbowedgod",
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/way/524102607/full.json",
+    "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPPlus/ImageServer/exportImage?bbox=-81.78009668,26.34301771,-81.77899419,26.34400585&bboxSR=4326&imageSR=4326&size=640,640&adjustAspectRatio=false&format=jpg&compressionQuality=95&interpolation=RSP_BilinearInterpolation&f=image",
+    "https://wondergardens.org/wp-content/uploads/2024/06/2024.3-Final-guest-map-of-Wonder-Gardens-1024x1024.png",
+    "https://wondergardens.org/maps-habitats/",
+    "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_B_2018_LAS_2019/ept.json"
+  ],
+  "notes": "The visitor map and NAIP put the Welcome Center on adjacent way 524102609. This is the lower garden wing north of the banyan. Survey B shows a long shallow roof with a step at its north edge and a 5 m high line. The canopy masks the south end. Its extent, the east return, roof pitch and colors are estimated. Checked 2026-12-27.",
+  "sections": [
+    {
+      "outline": [
+        [
+          26.3435424,
+          -81.77967323
+        ],
+        [
+          26.3435424,
+          -81.7794828
+        ],
+        [
+          26.3435963,
+          -81.7794828
+        ],
+        [
+          26.3435963,
+          -81.77967323
+        ]
+      ],
+      "top": 3.8,
+      "wall": "#e0ddc8",
+      "roofColor": "#c3cbc5",
+      "windows": "none",
+      "roof": "slope",
+      "roofHeight": 0.95,
+      "slopeToward": 0
+    },
+    {
+      "outline": [
+        [
+          26.34346964,
+          -81.77967323
+        ],
+        [
+          26.34346964,
+          -81.7794828
+        ],
+        [
+          26.3435424,
+          -81.7794828
+        ],
+        [
+          26.3435424,
+          -81.77967323
+        ]
+      ],
+      "top": 5,
+      "wall": "#d1d7c3",
+      "roofColor": "#acc4c9",
+      "windows": "separate",
+      "roof": "slope",
+      "roofHeight": 1.3,
+      "slopeToward": 180
+    },
+    {
+      "outline": [
+        [
+          26.34352174,
+          -81.7794828
+        ],
+        [
+          26.34352174,
+          -81.77935752
+        ],
+        [
+          26.3435963,
+          -81.77935752
+        ],
+        [
+          26.3435963,
+          -81.7794828
+        ]
+      ],
+      "top": 3.6,
+      "wall": "#d9d7c2",
+      "roofColor": "#d0d2c8",
+      "windows": "none",
+      "roof": "slope",
+      "roofHeight": 0.8,
+      "slopeToward": 0
+    }
+  ]
+}

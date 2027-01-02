@@ -1,0 +1,19 @@
+{
+  "id": "w439299413",
+  "name": "Acesso à Estação Saúde",
+  "by": "Iucarassi",
+  "shapeSources": [
+    "https://www.openstreetmap.org/way/439299413",
+    "https://www.openstreetmap.org/node/3878753077"
+  ],
+  "notes": "The mapped building gives the footprint and height. The access node places the recessed entry. I estimated the opening widths and depths, fascia, glazing and colors. The band indicates the line.",
+  "sections": [
+    {"outline":[[-23.6184753,-46.639025],[-23.6184055,-46.6390026],[-23.6184408,-46.6388736],[-23.618443,-46.6388743],[-23.6184383,-46.6388914],[-23.6184952,-46.6389097],[-23.6184998,-46.6388926],[-23.6185104,-46.638896]],"top":3.38,"wall":"#b5afa2","roofColor":"#b5afa2","windows":"none"},
+    {"outline":[[-23.6185104,-46.638896],[-23.6184753,-46.639025],[-23.6184055,-46.6390026],[-23.6184408,-46.6388736]],"base":3.38,"top":3.67,"wall":"#797e7c","roofColor":"#bcbab1","windows":"none"},
+    {"outline":[[-23.6184429,-46.6388744],[-23.6184421,-46.6388774],[-23.618444,-46.638878],[-23.6184448,-46.638875]],"top":3.38,"wall":"#4d585b","roofColor":"#4d585b","windows":"none"},
+    {"outline":[[-23.6184998,-46.6388927],[-23.618499,-46.6388957],[-23.6184971,-46.6388951],[-23.6184979,-46.6388921]],"top":3.38,"wall":"#4d585b","roofColor":"#4d585b","windows":"none"},
+    {"outline":[[-23.6184386,-46.6388902],[-23.6184383,-46.6388914],[-23.6184952,-46.6389097],[-23.6184955,-46.6389085]],"top":3.38,"wall":"#36535c","roofColor":"#36535c","windows":"glass"},
+    {"outline":[[-23.6184447,-46.6388749],[-23.6184437,-46.6388786],[-23.618497,-46.6388958],[-23.618498,-46.6388921]],"base":2.92,"top":3.38,"wall":"#4d585b","roofColor":"#4d585b","windows":"none"},
+    {"outline":[[-23.6184455,-46.6388747],[-23.6184453,-46.6388753],[-23.6184974,-46.638892],[-23.6184975,-46.6388914]],"base":2.965,"top":3.335,"wall":"#2656a9","roofColor":"#2656a9","windows":"none"}
+  ]
+}

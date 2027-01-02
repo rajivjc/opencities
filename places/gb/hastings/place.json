@@ -1,0 +1,193 @@
+{
+  "id": "gb/hastings",
+  "name": "Hastings",
+  "region": "England",
+  "country": "United Kingdom",
+  "names": {
+    "zh": {
+      "name": "Hastings",
+      "region": "英格兰"
+    },
+    "es": {
+      "name": "Hastings",
+      "region": "Inglaterra"
+    },
+    "fr": {
+      "name": "Hastings",
+      "region": "Angleterre"
+    },
+    "ja": {
+      "name": "Hastings",
+      "region": "イングランド"
+    },
+    "de": {
+      "name": "Hastings",
+      "region": "England"
+    },
+    "pt": {
+      "name": "Hastings",
+      "region": "Inglaterra"
+    },
+    "it": {
+      "name": "Hastings",
+      "region": "Inghilterra"
+    },
+    "ko": {
+      "name": "Hastings",
+      "region": "잉글랜드"
+    },
+    "hi": {
+      "name": "Hastings",
+      "region": "England"
+    },
+    "pl": {
+      "name": "Hastings",
+      "region": "Anglia"
+    },
+    "ru": {
+      "name": "Гастингс",
+      "region": "Англия"
+    },
+    "he": {
+      "name": "Hastings",
+      "region": "אנגליה"
+    },
+    "fi": {
+      "name": "Hastings",
+      "region": "Englanti"
+    },
+    "ar": {
+      "name": "هيستينغز",
+      "region": "إنجلترا"
+    },
+    "id": {
+      "name": "Hastings",
+      "region": "England"
+    },
+    "tr": {
+      "name": "Hastings",
+      "region": "İngiltere"
+    },
+    "vi": {
+      "name": "Hastings",
+      "region": "Anh"
+    },
+    "ne": {
+      "name": "Hastings",
+      "region": "England"
+    }
+  },
+  "kind": "city",
+  "center": [
+    50.85511,
+    0.58219
+  ],
+  "reach": 4000,
+  "population": 92855,
+  "populationSource": "https://www.openstreetmap.org/relation/131199",
+  "qualifies": "Hastings has about 92,855 people.",
+  "osm": "relation/131199",
+  "wikidata": "Q29245",
+  "style": "london",
+  "maintainers": [
+    "maldoteth"
+  ],
+  "photos": [
+    800,
+    1840,
+    4200
+  ],
+  "counts": {
+    "mapped": 32125,
+    "drawn": 28042,
+    "sections": 57253,
+    "bridges": 9,
+    "trees": 90000,
+    "mappedTrees": 5790,
+    "measured": 27737,
+    "notMeasured": 491,
+    "scanned": 2050,
+    "chimneys": 18408,
+    "guessed": 491
+  },
+  "relief": 148,
+  "built": "2026-12-26",
+  "added": "2026-12-26",
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Environment Agency, National LIDAR Programme",
+      "license": "OGL-UK-3.0",
+      "url": "https://www.data.gov.uk/dataset/f0db0249-f17b-4036-9e65-309148c97ce4/national-lidar-programme",
+      "used": "Heights of the ground, roofs, chimneys and trees. Contains public sector information licensed under the Open Government Licence v3.0"
+    },
+    {
+      "name": "Copernicus Sentinel-2",
+      "license": "Copernicus Sentinel data terms",
+      "url": "https://dataspace.copernicus.eu",
+      "used": "Colors of the ground. Contains modified Copernicus Sentinel data 2022 and 2023"
+    },
+    {
+      "name": "maldoteth",
+      "license": "MIT",
+      "url": "https://github.com/maldoteth/world-walk/blob/main/tools/england/hastings_pier.py",
+      "used": "Shape of Hastings Pier"
+    },
+    {
+      "name": "maldoteth",
+      "license": "MIT",
+      "url": "https://github.com/maldoteth/world-walk/blob/main/tools/england/hastings_castle.py",
+      "used": "Shape of Hastings Castle"
+    },
+    {
+      "name": "maldoteth",
+      "license": "MIT",
+      "url": "https://github.com/maldoteth/world-walk/blob/main/tools/england/hastings_net_huts.py",
+      "used": "Shape of Net Huts"
+    },
+    {
+      "name": "Overture Maps Foundation, from OpenStreetMap",
+      "license": "ODbL-1.0",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "used": "Which main roads are one-way"
+    }
+  ],
+  "landmarks": [
+    {"id":"w27102675","name":"Hastings Castle"},
+    {"id":"w416518866","name":"Hastings Pier"},
+    {"id":"w1335944122","name":"Net Huts"},
+    {"id":"w183832482","name":"Marine Court","names":{}},
+    {"id":"w676246795","name":"White Rock Theatre","names":{}}
+  ],
+  "view": {
+    "at": [
+      50.85592,
+      0.59425
+    ],
+    "facing": 288,
+    "distance": 150,
+    "rise": 0.3
+  },
+  "walk": {
+    "at": [
+      50.85291,
+      0.5694
+    ],
+    "facing": 106
+  },
+  "photoSpots": {
+    "near": [
+      50.85291,
+      0.5694
+    ],
+    "mid": [
+      50.85291,
+      0.5694
+    ]
+  }
+}

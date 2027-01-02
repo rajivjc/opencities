@@ -1,0 +1,60 @@
+{
+  "id": "w541240492",
+  "name": "Building on Rua António Pedro",
+  "by": "ee02217",
+  "shapeSources": [
+    "https://dados.gov.pt/pt/datasets/ortofotos-25-cm-portugal-continental-2025/",
+    "https://www.openstreetmap.org/way/541240492"
+  ],
+  "notes": "The heights and the slopes of the roof are measured in the national laser scan of 2024 (height models of 50 cm), and the colors are from the official aerial photo of 2025. The outline is OpenStreetMap's.",
+  "sections": [
+    {
+      "outline": [
+        [
+          38.7295057,
+          -9.1352149
+        ],
+        [
+          38.7295134,
+          -9.1353185
+        ],
+        [
+          38.7294815,
+          -9.1353219
+        ],
+        [
+          38.729477,
+          -9.1352183
+        ]
+      ],
+      "top": 16.5,
+      "roof": "flat",
+      "roofColor": "#a49c97"
+    },
+    {
+      "outline": [
+        [
+          38.7295134,
+          -9.1353185
+        ],
+        [
+          38.7295057,
+          -9.1352149
+        ],
+        [
+          38.7295713,
+          -9.1352068
+        ],
+        [
+          38.7295803,
+          -9.1353104
+        ]
+      ],
+      "top": 17.5,
+      "roof": "slope",
+      "roofHeight": 6.5,
+      "slopeToward": 342,
+      "roofColor": "#c8c1ba"
+    }
+  ]
+}

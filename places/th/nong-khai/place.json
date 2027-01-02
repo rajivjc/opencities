@@ -1,0 +1,154 @@
+{
+  "id": "th/nong-khai",
+  "name": "Nong Khai",
+  "region": "Nong Khai Province",
+  "country": "Thailand",
+  "names": {
+    "zh": {
+      "name": "廊开",
+      "region": "廊开府"
+    },
+    "fr": {
+      "name": "Nong Khai",
+      "region": "Nong Khai"
+    },
+    "ja": {
+      "name": "ノーンカーイ",
+      "region": "ノーンカーイ県"
+    },
+    "ru": {
+      "name": "Нонгкхай",
+      "region": "Нонгкхай"
+    },
+    "th": {
+      "name": "หนองคาย",
+      "region": "จังหวัดหนองคาย"
+    }
+  },
+  "kind": "city",
+  "center": [
+    17.884,
+    102.749
+  ],
+  "reach": 4000,
+  "elevation": 167.7,
+  "population": 35000,
+  "populationSource": "https://www.openstreetmap.org/node/257903226",
+  "qualifies": "Nong Khai has about 35,000 people.",
+  "osm": "node/257903226",
+  "wikidata": "Q327737",
+  "style": "isan",
+  "maintainers": [
+    "MrBigleg"
+  ],
+  "photos": null,
+  "counts": {
+    "mapped": 433,
+    "drawn": 433,
+    "recorded": 360,
+    "floors": 7,
+    "guessed": 66,
+    "sections": 14,
+    "bridges": 10,
+    "trees": 60000,
+    "mappedTrees": 0,
+    "joined": 41916,
+    "blocks": 23697,
+    "canopy": 253836
+  },
+  "relief": 24,
+  "built": "2026-12-26",
+  "added": "2026-12-26",
+  "view": {
+    "at": [
+      17.8995,
+      102.769
+    ],
+    "facing": 250,
+    "distance": 420,
+    "rise": 0.2
+  },
+  "walk": {
+    "at": [
+      17.89885,
+      102.7686
+    ],
+    "facing": 45,
+    "rise": -0.1
+  },
+  "landmarks": [
+    {"id":"w1356957975","name":"First Thai–Lao Friendship Bridge","wikidata":"Q917862","names":{"zh":"泰老友谊大桥","es":"Puente de la Amistad entre Tailandia y Laos","fr":"Pont de l'amitié lao-thaïlandaise","ja":"タイ＝ラオス友好橋","de":"Erste Thai-Lao-Freundschaftsbrücke","pt":"Ponte da Amizade Tailândia-Laos","it":"Primo ponte dell'amicizia thai-lao","ko":"우정의 다리","pl":"Most przyjaźni tajsko-laotańskiej","ru":"Мост тайско-лаосской дружбы","he":"גשר הידידות התאו-לאוסי הראשון","fi":"Ensimmäinen Thaimaan–Laosin ystävyyden silta","id":"Jembatan Persahabatan Thailand-Laos","tr":"Tayland-Laos Dostluk Köprüsü","vi":"Cầu Hữu nghị Thái-Lào","th":"สะพานมิตรภาพไทย–ลาว แห่งที่ 1"}},
+    {"id":"n919885420","name":"Sala Kaeo Ku","wikidata":"Q353944","names":{"fr":"Sala Keoku","ja":"サラケオク","de":"Sala Kaeo Ku","ru":"Сала Кеоку","th":"ศาลาแก้วกู่"}},
+    {"id":"w334828560","name":"Wat Pho Chai","also":["w1415097352"],"names":{"ja":"ワット・ポーチャイ","de":"Wat Pho Chai","th":"วัดโพธิ์ชัย"},"wikidata":"Q13020926"},
+    {"id":"w1415105526","name":"Phra That La Nong","names":{"th":"พระธาตุหล้าหนอง"}},
+    {"id":"w334828614","name":"Wat Hai Sok","wikidata":"Q102250661","names":{"de":"Wat Hai Sok","th":"วัดหายโศก"}}
+  ],
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights along the water"
+    },
+    {
+      "name": "OpenGeoHub, GEDTM30 v1.2, edited by OpenCities",
+      "license": "CC BY 4.0",
+      "url": "https://zenodo.org/records/18887460",
+      "used": "Ground heights"
+    },
+    {
+      "name": "Overture Maps Foundation, from Microsoft Global ML Building Footprints and Google Open Buildings",
+      "license": "ODbL-1.0 (Microsoft); CC BY 4.0, also offered under ODbL-1.0 (Google)",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "used": "Houses that OpenStreetMap doesn't have"
+    },
+    {
+      "name": "ESA WorldCover project 2021, contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium",
+      "license": "CC BY 4.0",
+      "url": "https://esa-worldcover.org/en/data-access",
+      "used": "Where there is farmland, and where wild trees stand"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal (2023)",
+      "license": "CC BY 4.0, also offered under ODbL-1.0",
+      "url": "https://sites.research.google/gr/open-buildings/temporal/",
+      "used": "Heights that nobody recorded"
+    }
+  ]
+}

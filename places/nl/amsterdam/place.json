@@ -1,0 +1,179 @@
+{
+  "id": "nl/amsterdam",
+  "name": "Amsterdam",
+  "region": "North Holland",
+  "country": "Netherlands",
+  "names": {
+    "zh": {
+      "name": "阿姆斯特丹",
+      "region": "北荷兰"
+    },
+    "es": {
+      "name": "Ámsterdam",
+      "region": "Holanda Septentrional"
+    },
+    "fr": {
+      "name": "Amsterdam",
+      "region": "Hollande-Septentrionale"
+    },
+    "ja": {
+      "name": "アムステルダム",
+      "region": "北ホラント州"
+    },
+    "de": {
+      "name": "Amsterdam",
+      "region": "Nordholland"
+    },
+    "pt": {
+      "name": "Amesterdão",
+      "region": "Noord-Holland"
+    },
+    "it": {
+      "name": "Amsterdam",
+      "region": "Olanda Settentrionale"
+    },
+    "ko": {
+      "name": "암스테르담",
+      "region": "노르트홀란트"
+    },
+    "hi": {
+      "name": "ऐम्स्टर्डैम",
+      "region": "Noord-Holland"
+    },
+    "pl": {
+      "name": "Amsterdam",
+      "region": "Holandia Północna"
+    },
+    "ru": {
+      "name": "Амстердам",
+      "region": "Северная Голландия"
+    },
+    "he": {
+      "name": "אמסטרדם",
+      "region": "Noord-Holland"
+    },
+    "fi": {
+      "name": "Amsterdam",
+      "region": "Pohjois-Holland"
+    },
+    "ar": {
+      "name": "آمستردام",
+      "region": "شمال هولندا"
+    },
+    "id": {
+      "name": "Amsterdam",
+      "region": "Noord-Holland"
+    },
+    "tr": {
+      "name": "Amsterdam",
+      "region": "Noord-Holland"
+    },
+    "vi": {
+      "name": "Amsterdam",
+      "region": "Noord-Holland"
+    },
+    "ne": {
+      "name": "आम्स्टर्डम",
+      "region": "Noord-Holland"
+    },
+    "th": {
+      "name": "อัมสเตอร์ดัม",
+      "region": "Noord-Holland"
+    }
+  },
+  "kind": "city",
+  "center": [
+    52.3685,
+    4.893
+  ],
+  "reach": 4000,
+  "elevation": 0,
+  "population": 921468,
+  "populationSource": "https://www.openstreetmap.org/relation/271110",
+  "qualifies": "Amsterdam has about 921,468 people.",
+  "osm": "relation/271110",
+  "wikidata": "Q727",
+  "style": "amsterdam",
+  "maintainers": [
+    "trxphxle"
+  ],
+  "photos": [
+    800,
+    1840,
+    4200
+  ],
+  "most": 44200,
+  "counts": {
+    "mapped": 88508,
+    "drawn": 44200,
+    "recorded": 43881,
+    "floors": 63,
+    "guessed": 256,
+    "sections": 34491,
+    "bridges": 1120,
+    "trees": 121907,
+    "mappedTrees": 61907,
+    "joined": 44308,
+    "blocks": 21535,
+    "canopy": 107442
+  },
+  "relief": 11,
+  "built": "2026-12-27",
+  "added": "2026-12-27",
+  "view": {
+    "at": [
+      52.3738,
+      4.8845
+    ],
+    "facing": 12,
+    "distance": 330,
+    "rise": 0.22
+  },
+  "walk": {
+    "at": [
+      52.37272,
+      4.88269
+    ],
+    "facing": 19,
+    "rise": -0.12
+  },
+  "landmarks": [
+    {"id":"w431070185","name":"Rijksmuseum","names":{"de":"Rijksmuseum"}},
+    {"id":"r3580875","name":"Royal Palace of Amsterdam","names":{"zh":"阿姆斯特丹王宫","es":"Palacio Real de Ámsterdam","fr":"Palais royal d'Amsterdam","ja":"アムステルダム王宮","de":"Paleis op de Dam","pt":"Palácio Real de Amesterdão","it":"Palazzo Reale","ko":"네덜란드 왕궁","pl":"Pałac Królewski w Amsterdamie","ru":"Королевский дворец","he":"הארמון המלכותי של אמסטרדם","fi":"Amsterdamin kuninkaallinen palatsi","ar":"القصر الملكي في أمستردام","id":"Istana Raja Amsterdam","tr":"Amsterdam Kraliyet Sarayı","vi":"Cung điện Hoàng gia Amsterdam"}},
+    {"id":"w99205257","name":"Westerkerk","names":{"zh":"西教堂","fr":"Westerkerk","ja":"ウェスターケルク","de":"Westerkerk","pt":"Westerkerk","it":"Westerkerk","hi":"वेस्टरकर्क","pl":"Westerkerk","ru":"Вестеркерк","he":"הכנסייה המערבית","fi":"Westerkerk","id":"Westerkerk","tr":"Westerkerk","vi":"Westerkerk"}},
+    {"id":"w57856845","name":"Amsterdam Centraal","names":{"zh":"阿姆斯特丹中央車站","es":"Estación Central de Ámsterdam","fr":"Amsterdam-centrale","ja":"アムステルダム中央駅","de":"Bahnhof Amsterdam Centraal","pt":"Amsterdam Centraal","it":"Stazione di Amsterdam Centrale","ko":"암스테르담 센트랄역","pl":"Amsterdam Centraal","ru":"Центральный вокзал Амстердама","he":"תחנת הרכבת המרכזית של אמסטרדם","fi":"Amsterdamin keskusrautatieasema","ar":"المحطة المركزية في أمستردام","id":"Stasiun Amsterdam Centraal","tr":"Amsterdam Garı"}},
+    {"id":"w269052487","name":"De Gooyer","names":{"zh":"德古依爾風車","fr":"De Gooyer","it":"De Gooyer"}}
+  ],
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights"
+    },
+    {
+      "name": "3DBAG by tudelft3d and 3DGI, edited by OpenCities",
+      "license": "CC BY 4.0",
+      "url": "https://docs.3dbag.nl/en/copyright/",
+      "used": "Heights, levels and shapes of roofs"
+    },
+    {
+      "name": "Actueel Hoogtebestand Nederland (AHN4), Rijkswaterstaat, edited by OpenCities",
+      "license": "CC0 1.0",
+      "url": "https://www.ahn.nl/",
+      "used": "Positions and heights of trees"
+    },
+    {
+      "name": "Beeldmateriaal Nederland, Luchtfoto 2025, 25 cm, through PDOK",
+      "license": "CC BY 4.0",
+      "url": "https://data.overheid.nl/dataset/80585-luchtfoto-beeldmateriaal-2025-25cm-rgb-open-data",
+      "used": "Aerial photos, and where trees stand in parks"
+    }
+  ]
+}

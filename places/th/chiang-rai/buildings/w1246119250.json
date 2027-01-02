@@ -1,0 +1,117 @@
+{
+ "id": "w1246119250",
+ "name": "White hall of Wat Huay Pla Kang",
+ "by": "MrBigleg",
+ "shapeSources": [
+  "https://www.openstreetmap.org/way/1246119250",
+  "https://commons.wikimedia.org/wiki/File:Chiang_Rai_-_Wat_Huay_Pla_Kang_(2026)_-_img_01.jpg"
+ ],
+ "notes": "The height of about 20 m is estimated from photos. It is a modern building, so it is only a plain shape, without its stucco and dragon stairs.",
+ "sections": [
+  {
+   "outline": [
+    [
+     19.9491853,
+     99.8063356
+    ],
+    [
+     19.9491716,
+     99.8067549
+    ],
+    [
+     19.9493467,
+     99.8067614
+    ],
+    [
+     19.9493604,
+     99.8063421
+    ]
+   ],
+   "top": 3,
+   "windows": "none",
+   "wall": "#dcdfe0",
+   "roofColor": "#dcdfe0"
+  },
+  {
+   "outline": [
+    [
+     19.9492071,
+     99.8063658
+    ],
+    [
+     19.9491953,
+     99.8067264
+    ],
+    [
+     19.9493249,
+     99.8067312
+    ],
+    [
+     19.9493367,
+     99.8063706
+    ]
+   ],
+   "base": 3,
+   "top": 10,
+   "windows": "none",
+   "wall": "#f3f3f0",
+   "roofColor": "#f3f3f0"
+  },
+  {
+   "outline": [
+    [
+     19.9491847,
+     99.8063566
+    ],
+    [
+     19.9491723,
+     99.8067339
+    ],
+    [
+     19.9493473,
+     99.8067404
+    ],
+    [
+     19.9493597,
+     99.8063631
+    ]
+   ],
+   "base": 6,
+   "top": 12.4,
+   "windows": "none",
+   "wall": "#f3f3f0",
+   "roofColor": "#f3f3f0",
+   "roof": "gable",
+   "roofHeight": 6,
+   "ridge": "long"
+  },
+  {
+   "outline": [
+    [
+     19.9492094,
+     99.8063491
+    ],
+    [
+     19.9491965,
+     99.8067432
+    ],
+    [
+     19.9493226,
+     99.8067479
+    ],
+    [
+     19.9493355,
+     99.8063538
+    ]
+   ],
+   "base": 9.6,
+   "top": 20,
+   "windows": "none",
+   "wall": "#f3f3f0",
+   "roofColor": "#f3f3f0",
+   "roof": "gable",
+   "roofHeight": 9.6,
+   "ridge": "long"
+  }
+ ]
+}

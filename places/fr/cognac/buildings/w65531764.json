@@ -1,0 +1,31 @@
+{
+ "id": "w65531764",
+ "name": "Building on the quay",
+ "by": "cybrtheque",
+ "shapeSources": [
+  "https://www.data.gouv.fr/datasets/mns-lidar-hd",
+  "https://geoservices.ign.fr/bdortho",
+  "https://commons.wikimedia.org/wiki/File:Cognac_16_Quai_M.-Hennessy_depuis_Pont-Neuf-2014.jpg"
+ ],
+ "notes": "Heights and roofs were measured in IGN's laser scan. Wall colors and windows are estimated from photos.",
+ "sections": [
+  {
+   "outline": [
+    [45.6979106, -0.3306417],
+    [45.6980121, -0.3306142],
+    [45.6980157, -0.3307225],
+    [45.6980022, -0.3307412],
+    [45.6979662, -0.3307366],
+    [45.697932, -0.3307852],
+    [45.6979253, -0.3307404]
+   ],
+   "top": 12.9,
+   "wall": "#d9cfb9",
+   "roofColor": "#8a6a5a",
+   "windows": "separate",
+   "roof": "slope",
+   "roofHeight": 2.1,
+   "slopeToward": 357
+  }
+ ]
+}

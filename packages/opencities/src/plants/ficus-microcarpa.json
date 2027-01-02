@@ -1,0 +1,8 @@
+{
+  "id": "ficus-microcarpa",
+  "name": "Chinese banyan",
+  "scientific": "Ficus microcarpa",
+  "parent": "ficus",
+  "alsoCalled": ["Chinese banyan"],
+  "shape": "banyan"
+}

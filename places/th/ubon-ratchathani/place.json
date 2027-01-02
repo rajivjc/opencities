@@ -1,0 +1,190 @@
+{
+  "id": "th/ubon-ratchathani",
+  "name": "Ubon Ratchathani",
+  "region": "Ubon Ratchathani Province",
+  "country": "Thailand",
+  "names": {
+    "zh": {
+      "name": "乌汶",
+      "region": "乌汶府"
+    },
+    "fr": {
+      "name": "Ubon Ratchathani",
+      "region": "Ubon Ratchathani"
+    },
+    "ja": {
+      "name": "ウボンラーチャターニー",
+      "region": "ウボンラーチャターニー県"
+    },
+    "ru": {
+      "name": "Убонратчатхани",
+      "region": "Убонратчатхани"
+    },
+    "th": {
+      "name": "อุบลราชธานี",
+      "region": "จังหวัดอุบลราชธานี"
+    }
+  },
+  "kind": "city",
+  "center": [
+    15.236,
+    104.856
+  ],
+  "reach": 3600,
+  "elevation": 120.3,
+  "population": 74977,
+  "populationSource": "https://www.openstreetmap.org/relation/17770583",
+  "qualifies": "Ubon Ratchathani has about 74,977 people.",
+  "osm": "relation/17770583",
+  "wikidata": "Q132179",
+  "style": "isan",
+  "maintainers": [
+    "MrBigleg"
+  ],
+  "photos": null,
+  "counts": {
+    "mapped": 2463,
+    "drawn": 2463,
+    "recorded": 1481,
+    "floors": 815,
+    "guessed": 167,
+    "sections": 173,
+    "bridges": 66,
+    "trees": 60000,
+    "mappedTrees": 0,
+    "joined": 43603,
+    "blocks": 23516,
+    "canopy": 280516
+  },
+  "relief": 19,
+  "built": "2026-12-27",
+  "added": "2026-12-26",
+  "view": {
+    "at": [
+      15.26345,
+      104.83966
+    ],
+    "facing": 150,
+    "distance": 310,
+    "rise": 0.17
+  },
+  "walk": {
+    "at": [
+      15.26292,
+      104.83953
+    ],
+    "facing": 13,
+    "rise": -0.15
+  },
+  "landmarks": [
+    {
+      "id": "w753310700",
+      "name": "Wat Phra That Nong Bua",
+      "wikidata": "Q58826572",
+      "names": {
+        "de": "Wat Phra That Nong Bua",
+        "th": "วัดพระธาตุหนองบัว"
+      }
+    },
+    {
+      "id": "w1413704116",
+      "name": "Wat Thung Si Mueang",
+      "wikidata": "Q57833223",
+      "names": {
+        "de": "Wat Thung Si Mueang",
+        "th": "วัดทุ่งศรีเมือง"
+      }
+    },
+    {
+      "id": "r19977094",
+      "name": "Ubon Ratchathani National Museum",
+      "names": {
+        "th": "พิพิธภัณฑสถานแห่งชาติ อุบลราชธานี",
+        "de": "Ubon Ratchathani Nationalmuseum",
+        "ru": "Национальный музей Убонратчатхани"
+      }
+    },
+    {
+      "id": "w556961845",
+      "name": "Wat Maha Wanaram",
+      "wikidata": "Q13020795",
+      "names": {
+        "de": "Wat Maha Wanaram",
+        "th": "วัดมหาวนาราม"
+      }
+    },
+    {
+      "id": "w1562170553",
+      "name": "Wat Si Ubon Rattanaram",
+      "wikidata": "Q13020837",
+      "names": {
+        "th": "วัดศรีอุบลรัตนาราม"
+      }
+    }
+  ],
+  "private": [
+    "w723059318"
+  ],
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights along the water"
+    },
+    {
+      "name": "OpenGeoHub, GEDTM30 v1.2, edited by OpenCities",
+      "license": "CC BY 4.0",
+      "url": "https://zenodo.org/records/18887460",
+      "used": "Ground heights"
+    },
+    {
+      "name": "Overture Maps Foundation, from Microsoft Global ML Building Footprints and Google Open Buildings",
+      "license": "ODbL-1.0 (Microsoft); CC BY 4.0, also offered under ODbL-1.0 (Google)",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "used": "Houses that OpenStreetMap doesn't have"
+    },
+    {
+      "name": "ESA WorldCover project 2021, contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium",
+      "license": "CC BY 4.0",
+      "url": "https://esa-worldcover.org/en/data-access",
+      "used": "Where there is farmland, and where wild trees stand"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal (2023)",
+      "license": "CC BY 4.0, also offered under ODbL-1.0",
+      "url": "https://sites.research.google/gr/open-buildings/temporal/",
+      "used": "Heights that nobody recorded"
+    }
+  ]
+}

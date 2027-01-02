@@ -1,0 +1,13 @@
+{
+  "id": "w431070185",
+  "name": "Rijksmuseum",
+  "by": "trxphxle",
+  "facts": {
+    "height": {
+      "value": 62,
+      "source": "https://service.pdok.nl/rws/ahn/wcs/v1_0?service=WCS&version=2.0.1&request=GetCoverage&coverageId=dsm_05m&format=image/tiff&subset=x(120702,120872)&subset=y(485821,485991)",
+      "checked": "2026-12-26"
+    }
+  },
+  "notes": "This is the top of its two tallest towers in the laser scan AHN4, 62.4 m above the ground around the museum, and the other tower is about a meter lower. 3DBAG stops at 54 m, because it leaves out thin points. The link gives that square of the scan as a picture of heights above sea level. The highest is 63.1 m, and the ground here is 0.7 m."
+}

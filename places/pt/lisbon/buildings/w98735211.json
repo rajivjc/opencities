@@ -1,0 +1,118 @@
+{
+  "id": "w98735211",
+  "name": "Building in Arroios",
+  "by": "ee02217",
+  "shapeSources": [
+    "https://dados.gov.pt/pt/datasets/ortofotos-25-cm-portugal-continental-2025/",
+    "https://github.com/ee02217/opencities/blob/pr-pictures/lisbon-clay-roofs-ee02217-cc-by-4.0.jpg",
+    "https://www.openstreetmap.org/way/98735211"
+  ],
+  "notes": "The heights and the slopes of the roof are measured in the national laser scan of 2024 (height models of 50 cm), and the colors are from the official aerial photo of 2025. The outline is OpenStreetMap's.",
+  "sections": [
+    {
+      "outline": [
+        [
+          38.7326718,
+          -9.1357732
+        ],
+        [
+          38.7327967,
+          -9.135684
+        ],
+        [
+          38.7328133,
+          -9.1357185
+        ],
+        [
+          38.7326903,
+          -9.135806
+        ]
+      ],
+      "top": 21.5,
+      "roof": "slope",
+      "roofHeight": 1.5,
+      "slopeToward": 299,
+      "roofColor": "#af725b"
+    },
+    {
+      "outline": [
+        [
+          38.7327828,
+          -9.1356558
+        ],
+        [
+          38.7327967,
+          -9.135684
+        ],
+        [
+          38.7326718,
+          -9.1357732
+        ],
+        [
+          38.7326705,
+          -9.1357709
+        ],
+        [
+          38.732693,
+          -9.1357536
+        ],
+        [
+          38.732666,
+          -9.1356845
+        ],
+        [
+          38.7326795,
+          -9.135673
+        ],
+        [
+          38.732666,
+          -9.1356442
+        ],
+        [
+          38.7327064,
+          -9.1356097
+        ],
+        [
+          38.7327199,
+          -9.1356442
+        ],
+        [
+          38.7327379,
+          -9.1356327
+        ],
+        [
+          38.7327558,
+          -9.1356788
+        ]
+      ],
+      "top": 21.5,
+      "roof": "slope",
+      "roofHeight": 1.5,
+      "slopeToward": 119,
+      "roofColor": "#af725b"
+    },
+    {
+      "outline": [
+        [
+          38.7326903,
+          -9.135806
+        ],
+        [
+          38.7328133,
+          -9.1357185
+        ],
+        [
+          38.7328277,
+          -9.1357479
+        ],
+        [
+          38.7327064,
+          -9.1358342
+        ]
+      ],
+      "top": 17.0,
+      "roof": "flat",
+      "roofColor": "#af725b"
+    }
+  ]
+}

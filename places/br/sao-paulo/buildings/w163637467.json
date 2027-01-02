@@ -1,0 +1,32 @@
+{
+  "id": "w163637467",
+  "name": "Estação Cidade Universitária",
+  "by": "Iucarassi",
+  "shapeSources": [
+    "https://www.openstreetmap.org/way/163637467",
+    "https://www.openstreetmap.org/way/163637473",
+    "https://www.openstreetmap.org/way/228078251",
+    "https://www.openstreetmap.org/way/734284595",
+    "https://www.openstreetmap.org/way/163117998",
+    "https://commons.wikimedia.org/wiki/File:Bitola_Mista_USP-CPTM.jpg",
+    "https://commons.wikimedia.org/wiki/File:Cidade_Universit%C3%A1ria_Ponte_Passarelas.jpg",
+    "https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_Cidade_Universit%C3%A1ria_da_CPTM_(1)_-_panoramio.jpg",
+    "https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_Cidade_Universit%C3%A1ria_da_CPTM_(3)_-_panoramio.jpg",
+    "https://commons.wikimedia.org/wiki/File:L8_USP.JPG",
+    "https://commons.wikimedia.org/wiki/File:Plataforma_Esta%C3%A7%C3%A3o_Cidade_Universit%C3%A1ria_(2).jpg",
+    "https://commons.wikimedia.org/wiki/File:Plataforma_Esta%C3%A7%C3%A3o_Cidade_Universit%C3%A1ria_(3).jpg",
+    "https://commons.wikimedia.org/wiki/File:Testeiras_novas_USP_L9.jpg"
+  ],
+  "notes": "The brick and glass hall at Cidade Universitária extends from the island across the eastern track. The railway carries the island shelters. Dimensions, heights and colors are estimates from the mapped outline and photographs.",
+  "sections": [
+    {"outline":[[-23.5576567,-46.7118711],[-23.5575148,-46.7117806],[-23.5574721,-46.7118609],[-23.5576144,-46.7119506]],"base":7.94,"top":8.5,"wall":"#a64c38","roofColor":"#a64c38","windows":"none"},
+    {"outline":[[-23.5576531,-46.711871],[-23.5575166,-46.711784],[-23.5574757,-46.7118609],[-23.5576126,-46.7119472]],"base":8.5,"top":12.92,"wall":"#4c636a","roofColor":"#4c636a","windows":"glass"},
+    {"outline":[[-23.557661,-46.7118699],[-23.5575137,-46.7117759],[-23.5574678,-46.7118621],[-23.5576156,-46.7119553]],"base":12.92,"top":13.38,"wall":"#c7c4b8","roofColor":"#c7c4b8","windows":"none"},
+    {"outline":[[-23.5576488,-46.7118708],[-23.5576454,-46.7118686],[-23.5576428,-46.7118733],[-23.5576462,-46.7118755]],"top":8,"wall":"#c7c4b8","roofColor":"#c7c4b8","windows":"none"},
+    {"outline":[[-23.5576128,-46.7119385],[-23.5576094,-46.7119363],[-23.5576068,-46.7119411],[-23.5576103,-46.7119432]],"top":8,"wall":"#c7c4b8","roofColor":"#c7c4b8","windows":"none"},
+    {"outline":[[-23.5576136,-46.7118484],[-23.5576102,-46.7118462],[-23.5576077,-46.7118509],[-23.5576111,-46.7118531]],"top":8,"wall":"#c7c4b8","roofColor":"#c7c4b8","windows":"none"},
+    {"outline":[[-23.5575776,-46.7119162],[-23.5575741,-46.7119141],[-23.5575716,-46.7119188],[-23.557575,-46.711921]],"top":8,"wall":"#c7c4b8","roofColor":"#c7c4b8","windows":"none"},
+    {"outline":[[-23.5575204,-46.711789],[-23.557517,-46.7117868],[-23.5575144,-46.7117916],[-23.5575178,-46.7117937]],"top":8,"wall":"#c7c4b8","roofColor":"#c7c4b8","windows":"none"},
+    {"outline":[[-23.5574841,-46.7118572],[-23.5574807,-46.7118551],[-23.5574781,-46.7118599],[-23.5574816,-46.711862]],"top":8,"wall":"#c7c4b8","roofColor":"#c7c4b8","windows":"none"}
+  ]
+}

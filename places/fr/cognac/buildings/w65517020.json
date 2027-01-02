@@ -1,0 +1,198 @@
+{
+ "id": "w65517020",
+ "name": "Building on the quay",
+ "by": "cybrtheque",
+ "shapeSources": [
+  "https://www.data.gouv.fr/datasets/mns-lidar-hd",
+  "https://geoservices.ign.fr/bdortho",
+  "https://commons.wikimedia.org/wiki/File:Cognac_16_Quai_M.-Hennessy_depuis_Pont-Neuf-2014.jpg"
+ ],
+ "notes": "Heights and roofs were measured in IGN's laser scan. Wall colors and windows are estimated from photos.",
+ "sections": [
+  {
+   "outline": [
+    [45.6959512, -0.332121],
+    [45.6959287, -0.3320273],
+    [45.6960017, -0.331986],
+    [45.6960266, -0.3320804]
+   ],
+   "top": 12.1,
+   "wall": "#cfc4ab",
+   "roofColor": "#8a6a5a",
+   "windows": "separate",
+   "roof": "slope",
+   "roofHeight": 2.4,
+   "slopeToward": 247
+  },
+  {
+   "outline": [
+    [45.6959831, -0.3322411],
+    [45.6959559, -0.3321404],
+    [45.6959512, -0.332121],
+    [45.6960266, -0.3320804],
+    [45.6960584, -0.3322007]
+   ],
+   "top": 11.1,
+   "wall": "#cfc4ab",
+   "roofColor": "#8a6a5a",
+   "windows": "separate",
+   "roof": "slope",
+   "roofHeight": 2.8,
+   "slopeToward": 202
+  },
+  {
+   "outline": [
+    [45.6960584, -0.3322007],
+    [45.6960017, -0.331986],
+    [45.6960174, -0.3319771],
+    [45.6960436, -0.3319624],
+    [45.6961005, -0.332178]
+   ],
+   "top": 11.1,
+   "wall": "#cfc4ab",
+   "roofColor": "#8a6a5a",
+   "windows": "separate",
+   "roof": "slope",
+   "roofHeight": 2,
+   "slopeToward": 21
+  },
+  {
+   "outline": [
+    [45.696001, -0.332307],
+    [45.6959837, -0.332243],
+    [45.6959831, -0.3322411],
+    [45.6960626, -0.3321984],
+    [45.6960801, -0.3322645]
+   ],
+   "top": 10.8,
+   "wall": "#cfc4ab",
+   "roofColor": "#8a6a5a",
+   "windows": "separate",
+   "roof": "slope",
+   "roofHeight": 2.5,
+   "slopeToward": 192
+  },
+  {
+   "outline": [
+    [45.6960205, -0.3323789],
+    [45.6960163, -0.3323631],
+    [45.696001, -0.332307],
+    [45.6960801, -0.3322645],
+    [45.6960991, -0.3323367]
+   ],
+   "top": 12.4,
+   "wall": "#cfc4ab",
+   "roofColor": "#8a6a5a",
+   "windows": "separate",
+   "roof": "slope",
+   "roofHeight": 2.5,
+   "slopeToward": 128
+  },
+  {
+   "outline": [
+    [45.6961103, -0.3323789],
+    [45.6961018, -0.3323834],
+    [45.6960323, -0.3324221],
+    [45.6960205, -0.3323789],
+    [45.6960991, -0.3323367]
+   ],
+   "top": 11.8,
+   "wall": "#cfc4ab",
+   "roofColor": "#8a6a5a",
+   "windows": "separate",
+   "roof": "slope",
+   "roofHeight": 1.7,
+   "slopeToward": 280
+  },
+  {
+   "outline": [
+    [45.6960928, -0.3323126],
+    [45.6960626, -0.3321984],
+    [45.6961005, -0.332178],
+    [45.6961307, -0.3322922]
+   ],
+   "top": 11.8,
+   "wall": "#cfc4ab",
+   "roofColor": "#8a6a5a",
+   "windows": "separate",
+   "roof": "slope",
+   "roofHeight": 8.8,
+   "slopeToward": 151
+  },
+  {
+   "outline": [
+    [45.6961482, -0.3323585],
+    [45.6961103, -0.3323789],
+    [45.6960928, -0.3323126],
+    [45.6961307, -0.3322922]
+   ],
+   "top": 12.4,
+   "wall": "#cfc4ab",
+   "roofColor": "#8a6a5a",
+   "windows": "separate",
+   "roof": "slope",
+   "roofHeight": 3.2,
+   "slopeToward": 291
+  },
+  {
+   "outline": [
+    [45.6960989, -0.332172],
+    [45.6960436, -0.3319624],
+    [45.6960729, -0.3319458],
+    [45.6961284, -0.3321561]
+   ],
+   "top": 7.7,
+   "wall": "#cfc4ab",
+   "roofColor": "#8a6a5a",
+   "windows": "separate",
+   "roof": "slope",
+   "roofHeight": 4.8,
+   "slopeToward": 28
+  },
+  {
+   "outline": [
+    [45.6961047, -0.3320432],
+    [45.6961418, -0.3320309],
+    [45.6961555, -0.3321004],
+    [45.6961626, -0.3321377],
+    [45.6961284, -0.3321561],
+    [45.6960729, -0.3319458],
+    [45.6960791, -0.3319423]
+   ],
+   "top": 3.2,
+   "wall": "#cfc4ab",
+   "roofColor": "#8a6a5a",
+   "windows": "separate"
+  },
+  {
+   "outline": [
+    [45.6961626, -0.3321377],
+    [45.6961936, -0.3322996],
+    [45.6961402, -0.3323283],
+    [45.6960989, -0.332172]
+   ],
+   "top": 11.9,
+   "wall": "#cfc4ab",
+   "roofColor": "#8a6a5a",
+   "windows": "separate",
+   "roof": "slope",
+   "roofHeight": 1.9,
+   "slopeToward": 42
+  },
+  {
+   "outline": [
+    [45.6961936, -0.3322996],
+    [45.6961996, -0.3323308],
+    [45.6961482, -0.3323585],
+    [45.6961402, -0.3323283]
+   ],
+   "top": 11.4,
+   "wall": "#cfc4ab",
+   "roofColor": "#8a6a5a",
+   "windows": "separate",
+   "roof": "slope",
+   "roofHeight": 2.8,
+   "slopeToward": 287
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "w524698199",
+  "name": "Outbuilding",
+  "by": "unbowedgod",
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/way/524698199/full.json",
+    "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_B_2018_LAS_2019/ept.json"
+  ],
+  "notes": "Survey B recorded dense 22.4 m tree canopy surrounding and overhanging this 89 square meter structure. Single-story height and neutral colors estimated. Checked 2026-12-27.",
+  "sections": [
+    {
+      "outline": [
+        [
+          26.3514619,
+          -81.7662827
+        ],
+        [
+          26.3514597,
+          -81.7661827
+        ],
+        [
+          26.3513937,
+          -81.7661844
+        ],
+        [
+          26.351395,
+          -81.7662444
+        ],
+        [
+          26.3513633,
+          -81.7662453
+        ],
+        [
+          26.3513642,
+          -81.7662853
+        ]
+      ],
+      "top": 4,
+      "wall": "#d5cfc2",
+      "roofColor": "#9b9d99",
+      "windows": "none",
+      "roof": "gable",
+      "roofHeight": 0.7
+    }
+  ]
+}

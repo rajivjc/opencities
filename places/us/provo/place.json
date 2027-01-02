@@ -1,0 +1,208 @@
+{
+  "id": "us/provo",
+  "name": "Provo",
+  "region": "Utah",
+  "country": "United States",
+  "names": {
+    "zh": {
+      "name": "Provo",
+      "region": "犹他州"
+    },
+    "es": {
+      "name": "Provo",
+      "region": "Utah"
+    },
+    "fr": {
+      "name": "Provo",
+      "region": "Utah"
+    },
+    "ja": {
+      "name": "Provo",
+      "region": "ユタ州"
+    },
+    "de": {
+      "name": "Provo",
+      "region": "Utah"
+    },
+    "pt": {
+      "name": "Provo",
+      "region": "Utah"
+    },
+    "it": {
+      "name": "Provo",
+      "region": "Utah"
+    },
+    "ko": {
+      "name": "프로보",
+      "region": "유타"
+    },
+    "hi": {
+      "name": "Provo",
+      "region": "यूटा"
+    },
+    "pl": {
+      "name": "Provo",
+      "region": "Utah"
+    },
+    "ru": {
+      "name": "Прово",
+      "region": "Юта"
+    },
+    "he": {
+      "name": "Provo",
+      "region": "יוטה"
+    },
+    "fi": {
+      "name": "Provo",
+      "region": "Utah"
+    },
+    "ar": {
+      "name": "Provo",
+      "region": "يوتا"
+    },
+    "id": {
+      "name": "Provo",
+      "region": "Utah"
+    },
+    "tr": {
+      "name": "Provo",
+      "region": "Utah"
+    },
+    "vi": {
+      "name": "Provo",
+      "region": "Utah"
+    },
+    "ne": {
+      "name": "Provo",
+      "region": "Utah"
+    },
+    "th": {
+      "name": "Provo",
+      "region": "Utah"
+    }
+  },
+  "kind": "city",
+  "center": [
+    40.23373,
+    -111.65871
+  ],
+  "reach": 6000,
+  "population": 115162,
+  "populationSource": "https://www.openstreetmap.org/relation/198903",
+  "qualifies": "Provo has about 115,162 people.",
+  "osm": "relation/198903",
+  "wikidata": "Q23443",
+  "style": "rockies",
+  "private": ["w562924811"],
+  "maintainers": [
+    "tbrecheisen"
+  ],
+  "photos": [
+    1200,
+    2760,
+    6300
+  ],
+  "photoSpots": {
+    "near": [
+      40.23266,
+      -111.65931
+    ],
+    "mid": [
+      40.23266,
+      -111.65931
+    ]
+  },
+  "counts": {
+    "mapped": 28263,
+    "drawn": 26000,
+    "recorded": 11,
+    "floors": 469,
+    "guessed": 25520,
+    "sections": 707,
+    "bridges": 155,
+    "trees": 49325,
+    "mappedTrees": 2345,
+    "canopy": 46980,
+    "measured": 25744,
+    "notMeasured": 251
+  },
+  "relief": 1224,
+  "built": "2026-12-27",
+  "added": "2026-12-27",
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights"
+    },
+    {
+      "name": "USDA NAIP through USGS",
+      "license": "Public domain",
+      "url": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip",
+      "used": "Aerial photos, and where trees stand in parks"
+    },
+    {
+      "name": "US Geological Survey 3DEP",
+      "license": "Public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "used": "Building heights and ground heights from the 2019 and 2016 laser scans"
+    },
+    {
+      "name": "tbrecheisen",
+      "license": "MIT",
+      "url": "https://github.com/william-wei-zhu/opencities/blob/main/site/scripts/art/provo-city-center-temple.mjs",
+      "used": "Shape of Provo City Center Temple"
+    },
+    {
+      "name": "tbrecheisen",
+      "license": "MIT",
+      "url": "https://github.com/william-wei-zhu/opencities/blob/main/site/scripts/art/provo-city-center-temple-grounds.mjs",
+      "used": "Shape of Provo City Center Temple grounds"
+    },
+    {
+      "name": "tbrecheisen",
+      "license": "MIT",
+      "url": "https://github.com/william-wei-zhu/opencities/blob/main/site/scripts/art/provo-temple-pavilion.mjs",
+      "used": "Shape of Temple grounds pavilion"
+    },
+    {
+      "name": "tbrecheisen",
+      "license": "MIT",
+      "url": "https://github.com/william-wei-zhu/opencities/blob/main/site/scripts/art/provo-temple-fountain.mjs",
+      "used": "Shape of Temple fountain"
+    }
+  ],
+  "measured": "2026-12-27",
+  "heights": "Measured by the 2019 and 2016 laser scans where possible, otherwise from OpenStreetMap or estimated",
+  "view": {
+    "at": [
+      40.231858,
+      -111.659692
+    ],
+    "facing": 20,
+    "distance": 60,
+    "rise": 0.2
+  },
+  "walk": {
+    "at": [
+      40.232211,
+      -111.659306
+    ],
+    "facing": 0,
+    "rise": -0.22
+  },
+  "landmarks": [
+    {"id":"w423053845","name":"Provo City Center Temple","names":{"zh":"普若佛市中心聖殿","es":"Templo del centro de la ciudad de Provo","fr":"Temple mormon de Provo City","de":"Provo City Center Tempel"}},
+    {"id":"r2129406","name":"Harold B. Lee Library","names":{"zh":"哈羅德·B·李紀念圖書館","fr":"Bibliothèque Harold B. Lee","ja":"ハロルド B. リー図書館","de":"Harold B. Lee Library","it":"Harold B. Lee Library"}},
+    {"id":"w83857518","name":"Marriott Center"},
+    {"id":"w213876673","name":"Provo Historic Courthouse"},
+    {"id":"w40746193","name":"BYU Museum of Art","names":{"es":"Brigham Young University Museum of Art","fr":"Brigham Young University Museum of Art","de":"Brigham Young University Museum of Art","it":"Brigham Young University Museum of Art","pl":"Brigham Young University Museum of Art","ru":"Brigham Young University Museum of Art","id":"Brigham Young University Museum of Art"}}
+  ]
+}

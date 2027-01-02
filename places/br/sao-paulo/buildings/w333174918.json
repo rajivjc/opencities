@@ -1,0 +1,35 @@
+{
+  "id": "w333174918",
+  "name": "Edifício Matarazzo",
+  "by": "Iucarassi",
+  "shapeSources": [
+    "https://www.openstreetmap.org/way/333174918",
+    "https://arquitalianasaopaulo.iau.usp.br/obras/edificio-conde-luiz-eduardo-matarazzo-palacio-do-anhangabau/",
+    "https://prefeitura.sp.gov.br/web/se/w/noticias/65329",
+    "https://prefeitura.sp.gov.br/w/ap%C3%B3s-restauro-pr%C3%A9dio-hist%C3%B3rico-da-prefeitura-no-centro-%C3%A9-reaberto-%C3%A0-visita%C3%A7%C3%A3o-pelo-programa-vai-de-roteiro",
+    "https://commons.wikimedia.org/wiki/File:Jardim_na_cobertura_do_Edif%C3%ADcio_Matarazzo.jpg",
+    "https://commons.wikimedia.org/wiki/File:Matarazzo_Building_-_A.jpg",
+    "https://commons.wikimedia.org/wiki/File:O_Edificio_Matarazzo_e_o_viaduto_do_Cha.jpg",
+    "https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_do_Anhangaba%C3%BA_(Ed._Matarazzo)_01.JPG"
+  ],
+  "notes": "The 65.68 m map height is a guide from the lower street. The entrance faces the viaduct, above the mean ground of this sloping lot. Heights over that mean, cornices, garden beds, rear pavilion and colors are estimates.",
+  "sections": [
+    {"outline":[[-23.5476759,-46.6377655],[-23.5479167,-46.6374638],[-23.5475681,-46.6371325],[-23.5473273,-46.6374342]],"top":3.5,"wall":"#aba08d","roofColor":"#c4b494","windows":"separate"},
+    {"outline":[[-23.5476759,-46.6377653],[-23.5479166,-46.6374639],[-23.5475681,-46.6371327],[-23.5473274,-46.6374341]],"top":16.45,"wall":"#d9d3c4","roofColor":"#d9d3c4","windows":"separate","base":3.5},
+    {"outline":[[-23.5476751,-46.6377542],[-23.5479064,-46.6374645],[-23.5475689,-46.6371438],[-23.5473376,-46.6374335]],"top":40.3,"wall":"#b9af9d","roofColor":"#d9d3c4","windows":"separate","base":16.45},
+    {"outline":[[-23.5476759,-46.6377655],[-23.5477356,-46.6376907],[-23.547666,-46.6376246],[-23.5476063,-46.6376994]],"top":40.3,"wall":"#d9d3c4","roofColor":"#d9d3c4","windows":"separate","base":16.45},
+    {"outline":[[-23.5473968,-46.6375003],[-23.5474565,-46.6374255],[-23.547387,-46.6373594],[-23.5473273,-46.6374342]],"top":40.3,"wall":"#d9d3c4","roofColor":"#d9d3c4","windows":"separate","base":16.45},
+    {"outline":[[-23.547857,-46.6375386],[-23.5479167,-46.6374638],[-23.5478472,-46.6373977],[-23.5477875,-46.6374725]],"top":40.3,"wall":"#d9d3c4","roofColor":"#d9d3c4","windows":"separate","base":16.45},
+    {"outline":[[-23.547578,-46.6372734],[-23.5476377,-46.6371986],[-23.5475681,-46.6371325],[-23.5475084,-46.6372073]],"top":40.3,"wall":"#d9d3c4","roofColor":"#d9d3c4","windows":"separate","base":16.45},
+    {"outline":[[-23.5476759,-46.6377653],[-23.5479166,-46.6374639],[-23.5475681,-46.6371327],[-23.5473274,-46.6374341]],"top":44.6,"wall":"#d9d3c4","roofColor":"#d9d3c4","windows":"separate","base":40.3},
+    {"outline":[[-23.5476776,-46.6377884],[-23.5479378,-46.6374625],[-23.5475664,-46.6371096],[-23.5473062,-46.6374355]],"top":45.28,"wall":"#e4dece","roofColor":"#e4dece","windows":"none","base":44.6},
+    {"outline":[[-23.5476755,-46.6377599],[-23.5479116,-46.6374642],[-23.5475685,-46.6371381],[-23.5473324,-46.6374338]],"top":55.63,"wall":"#d9d3c4","roofColor":"#c4b494","windows":"separate","base":45.28},
+    {"outline":[[-23.5476891,-46.6376806],[-23.5478415,-46.6374897],[-23.5477488,-46.6374017],[-23.5475964,-46.6375925]],"top":58.41,"wall":"#4e595d","roofColor":"#858880","windows":"glass","base":55.63},
+    {"outline":[[-23.5476829,-46.6377185],[-23.547875,-46.6374779],[-23.5477549,-46.6373637],[-23.5475628,-46.6376044]],"top":58.58,"wall":"#858880","roofColor":"#858880","windows":"none","base":58.41},
+    {"outline":[[-23.5473978,-46.6374504],[-23.5475925,-46.6372065],[-23.5475597,-46.6371753],[-23.547365,-46.6374192]],"top":56.11,"wall":"#aba08d","roofColor":"#637640","windows":"none","base":55.63},
+    {"outline":[[-23.5475688,-46.6376368],[-23.5475869,-46.6376141],[-23.5474091,-46.6374452],[-23.547391,-46.6374679]],"top":56.11,"wall":"#aba08d","roofColor":"#637640","windows":"none","base":55.63},
+    {"outline":[[-23.5477277,-46.6373548],[-23.5477476,-46.63733],[-23.5476111,-46.6372003],[-23.5475913,-46.6372251]],"top":56.11,"wall":"#aba08d","roofColor":"#637640","windows":"none","base":55.63},
+    {"outline":[[-23.5475608,-46.6374943],[-23.5475923,-46.6374548],[-23.5475055,-46.6373723],[-23.547474,-46.6374118]],"top":56.11,"wall":"#aba08d","roofColor":"#637640","windows":"none","base":55.63},
+    {"outline":[[-23.5476103,-46.6374631],[-23.5476799,-46.6373759],[-23.5476473,-46.6373449],[-23.5475776,-46.6374321]],"top":56.11,"wall":"#aba08d","roofColor":"#637640","windows":"none","base":55.63}
+  ]
+}

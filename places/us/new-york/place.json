@@ -1,0 +1,144 @@
+{
+  "id": "us/new-york",
+  "name": "New York",
+  "region": "New York",
+  "country": "United States",
+  "names": {
+    "zh": {"name": "纽约", "region": "纽约州"},
+    "es": {"name": "Nueva York", "region": "Nueva York"},
+    "fr": {"name": "New York", "region": "New York"},
+    "ja": {"name": "ニューヨーク", "region": "ニューヨーク州"},
+    "de": {"name": "New York", "region": "New York"},
+    "pt": {"name": "Nova York", "region": "Nova York"},
+    "it": {"name": "New York", "region": "New York"},
+    "ko": {"name": "뉴욕", "region": "뉴욕주"},
+    "hi": {"name": "न्यूयॉर्क", "region": "न्यूयॉर्क"},
+    "pl": {"name": "Nowy Jork", "region": "Nowy Jork"},
+    "ru": {"name": "Нью-Йорк", "region": "Нью-Йорк"},
+    "he": {"name": "ניו יורק", "region": "ניו יורק"},
+    "fi": {"name": "New York", "region": "New York"},
+    "ar": {"name": "نيويورك", "region": "نيو يورك"},
+    "id": {"name": "Kota New York", "region": "New York"},
+    "tr": {"name": "New York", "region": "New York"},
+    "vi": {"name": "Thành phố New York", "region": "New York"},
+    "ne": {"name": "न्युयोर्क सहर", "region": "New York"},
+    "th": {"name": "นิวยอร์ก", "region": "รัฐนิวยอร์ก"}
+  },
+  "kind": "city",
+  "center": [
+    40.7598,
+    -73.9853
+  ],
+  "reach": 7800,
+  "population": 8467513,
+  "populationSource": "https://www.openstreetmap.org/relation/175905",
+  "qualifies": "New York has about 8,467,513 people.",
+  "osm": "relation/175905",
+  "wikidata": "Q60",
+  "style": "new-york",
+  "maintainers": [
+    "william-wei-zhu"
+  ],
+  "photos": [
+    1560,
+    3588,
+    8190
+  ],
+  "counts": {
+    "mapped": 216123,
+    "drawn": 43940,
+    "recorded": 40470,
+    "floors": 745,
+    "guessed": 2725,
+    "sections": 16379,
+    "bridges": 668,
+    "trees": 99972,
+    "mappedTrees": 99972,
+    "canopy": 135536,
+    "joined": 169702,
+    "blocks": 37097
+  },
+  "relief": 69,
+  "built": "2026-12-24",
+  "added": "2026-12-23",
+  "view": {
+    "at": [
+      40.75,
+      -73.985
+    ],
+    "facing": 5,
+    "distance": 1250,
+    "rise": 0.13,
+    "lookUp": 190
+  },
+  "walk": {
+    "at": [
+      40.7028,
+      -74.0163
+    ],
+    "facing": 25
+  },
+  "landmarks": [
+    {"id":"w32965412","name":"Statue of Liberty","names":{"zh":"自由女神像","es":"Estatua de la Libertad","fr":"Statue de la Liberté","ja":"自由の女神像","de":"Freiheitsstatue","pt":"Estátua da Liberdade","it":"Statua della Libertà","ko":"자유의 여신상","hi":"स्टैचू ऑफ़ लिबर्टी","pl":"Statua Wolności","ru":"Статуя Свободы","he":"פסל החירות","fi":"Vapaudenpatsas","ar":"تمثال الحرية","id":"Patung Libertas","tr":"Özgürlük Heykeli","vi":"Tượng Nữ thần Tự do","ne":"स्ट्याच्यु अफ लिबर्टी","th":"อนุสาวรีย์เทพีเสรีภาพ"}},
+    {"id":"w34633854","name":"Empire State Building","names":{"zh":"帝国大厦","es":"Empire State Building","fr":"Empire State Building","ja":"エンパイア・ステート・ビルディング","de":"Empire State Building","pt":"Empire State Building","it":"Empire State Building","ko":"엠파이어 스테이트 빌딩","hi":"एम्पायर स्टेट बिल्डिंग","pl":"Empire State Building","ru":"Эмпайр-стейт-билдинг","he":"בניין אמפייר סטייט","fi":"Empire State Building","ar":"مبنى إمباير ستيت","id":"Gedung Empire State","tr":"Empire State Binası","vi":"Tòa nhà Empire State","th":"ตึกเอ็มไพร์สเตต"}},
+    {"id":"w375157262","name":"Brooklyn Bridge","wikidata":"Q125006","shape":[{"ends":[[40.70727,-73.99833],[40.7041,-73.99435]],"width":32,"low":34,"high":52},{"ends":[[40.70915,-74.00069],[40.70727,-73.99833]],"width":32,"low":26,"high":50},{"ends":[[40.7041,-73.99435],[40.70206,-73.99166]],"width":32,"low":26,"high":50},{"ends":[[40.707335,-73.998412],[40.707205,-73.998248]],"width":36,"low":0,"high":84},{"ends":[[40.704165,-73.994432],[40.704035,-73.994268]],"width":36,"low":0,"high":84}],"names":{"zh":"布鲁克林大桥","es":"Puente de Brooklyn","fr":"Pont de Brooklyn","ja":"ブルックリン橋","de":"Brooklyn Bridge","pt":"Ponte do Brooklyn","it":"Ponte di Brooklyn","ko":"브루클린교","hi":"ब्रुकलिन ब्रिज","pl":"Most Brookliński","ru":"Бруклинский мост","he":"גשר ברוקלין","fi":"Brooklynin silta","ar":"جسر بروكلين","id":"Jembatan Brooklyn","tr":"Brooklyn Köprüsü","vi":"Cầu Brooklyn","th":"สะพานบรุกลิน"}},
+    {"id":"w42500770","name":"Chrysler Building","names":{"zh":"克莱斯勒大厦","es":"Edificio Chrysler","fr":"Chrysler Building","ja":"クライスラー・ビルディング","de":"Chrysler Building","pt":"Chrysler Building","it":"Chrysler Building","ko":"크라이슬러 빌딩","pl":"Chrysler Building","ru":"Крайслер-билдинг","he":"בניין קרייזלר","fi":"Chrysler Building","ar":"مبنى كرايسلر","id":"Chrysler Building","tr":"Chrysler Binası","vi":"Tòa nhà Chrysler","th":"ตึกไครสเลอร์"}},
+    {"id":"w713565776","name":"One World Trade Center","names":{"zh":"世界贸易中心一号大楼","es":"One World Trade Center","fr":"One World Trade Center","ja":"ワン・ワールド・トレード・センター","de":"One World Trade Center","pt":"One World Trade Center","it":"One World Trade Center","ko":"원 월드 트레이드 센터","hi":"वन वर्ल्ड ट्रेड सेंटर","pl":"One World Trade Center","ru":"Всемирный торговый центр 1","he":"מרכז הסחר העולמי החדש","fi":"One World Trade Center","ar":"مركز التجارة العالمي 1","id":"One World Trade Center","tr":"Özgürlük Kulesi","vi":"Trung tâm Thương mại 1 Thế giới","th":"วันเวิลด์เทรดเซ็นเตอร์"}}
+  ],
+  "cobbles": { "size": [0.2, 0.1] },
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights"
+    },
+    {
+      "name": "NYC Office of Technology and Innovation, Building Footprints",
+      "license": "No restrictions (NYC Administrative Code 23-502)",
+      "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "used": "Heights of buildings that the map has no height for, and when buildings were built"
+    },
+    {
+      "name": "NYC Parks, Forestry Tree Points",
+      "license": "No restrictions (NYC Administrative Code 23-502)",
+      "url": "https://data.cityofnewyork.us/d/hn5i-inap",
+      "used": "Positions and species of trees. Their heights are estimated from the trunk size"
+    },
+    {
+      "name": "NYC Landmarks Preservation Commission, Historic Districts",
+      "license": "No restrictions (NYC Administrative Code 23-502)",
+      "url": "https://data.cityofnewyork.us/d/skyk-mpzq",
+      "used": "Where street signs are brown"
+    },
+    {
+      "name": "NYC Landmarks Preservation Commission, Individual Landmark and Historic District Building Database",
+      "license": "No restrictions (NYC Administrative Code 23-502)",
+      "url": "https://data.cityofnewyork.us/d/gpmc-yuvp",
+      "used": "When listed buildings were built, and which are row houses of brownstone, brick or limestone"
+    },
+    {
+      "name": "USDA NAIP through USGS",
+      "license": "Public domain",
+      "url": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip",
+      "used": "Aerial photos, and where trees stand in parks"
+    },
+    {
+      "name": "sqcgl",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/sqcgl",
+      "used": "Original geometry and materials for the Empire State Building and four buildings near Prince and Mercer Streets"
+    },
+    {"name":"andyszy","license":"MIT","url":"https://github.com/william-wei-zhu/opencities/blob/main/site/scripts/art/new-york-broadway.mjs","used":"Paving, stone blocks, planters and tables of Broadway's plazas"}
+  ],
+  "famousTrees": [
+    {"species": "Ulmus americana", "walks": [{"line": [[40.769832, -73.973986], [40.773304, -73.971908]], "wide": 30}], "source": "https://www.centralparknyc.org/plants/american-elm", "checked": "2026-12-30"},
+    {"species": "Ulmus americana", "streets": ["5th Avenue"], "between": [[40.7646, -73.9732], [40.7968, -73.9494]], "source": "https://www.centralparknyc.org/plants/american-elm", "checked": "2026-12-30"}
+  ]
+}

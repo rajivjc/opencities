@@ -1,0 +1,161 @@
+{
+ "id": "w204897474",
+ "name": "White Temple (Wat Rong Khun)",
+ "by": "MrBigleg",
+ "shapeSources": [
+  "https://www.openstreetmap.org/way/204897474",
+  "https://commons.wikimedia.org/wiki/File:Chiang_Rai_-_Wat_Rong_Khun_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%82%E0%B8%B8%E0%B9%88%E0%B8%99_(2026)_-_img_11.jpg",
+  "https://commons.wikimedia.org/wiki/File:20171107_White_Temple_Chiang_Rai_0221_DxO.jpg"
+ ],
+ "notes": "The heights, about 14.5 m to the ridge and 18 m to the tip of the spire, are estimated from photos and the width on the map. The temple is a modern work of art, so it is only a plain shape, without its carvings and figures.",
+ "sections": [
+  {
+   "outline": [
+    [
+     19.824197,
+     99.7631095
+    ],
+    [
+     19.8241685,
+     99.7633126
+    ],
+    [
+     19.8242662,
+     99.7633281
+    ],
+    [
+     19.8242947,
+     99.763125
+    ]
+   ],
+   "top": 1.5,
+   "windows": "none",
+   "wall": "#dcdfe0",
+   "roofColor": "#dcdfe0"
+  },
+  {
+   "outline": [
+    [
+     19.8242077,
+     99.7631257
+    ],
+    [
+     19.8241832,
+     99.7633004
+    ],
+    [
+     19.8242555,
+     99.7633119
+    ],
+    [
+     19.82428,
+     99.7631372
+    ]
+   ],
+   "base": 1.5,
+   "top": 7.25,
+   "windows": "none",
+   "wall": "#f3f3f0",
+   "roofColor": "#f3f3f0"
+  },
+  {
+   "outline": [
+    [
+     19.8241956,
+     99.7631197
+    ],
+    [
+     19.8241699,
+     99.7633024
+    ],
+    [
+     19.8242676,
+     99.7633179
+    ],
+    [
+     19.8242933,
+     99.7631352
+    ]
+   ],
+   "base": 4.35,
+   "top": 8.99,
+   "windows": "none",
+   "wall": "#f3f3f0",
+   "roofColor": "#f3f3f0",
+   "roof": "gable",
+   "roofHeight": 4.35,
+   "ridge": "long"
+  },
+  {
+   "outline": [
+    [
+     19.8242098,
+     99.7631178
+    ],
+    [
+     19.824183,
+     99.7633086
+    ],
+    [
+     19.8242534,
+     99.7633198
+    ],
+    [
+     19.8242802,
+     99.763129
+    ]
+   ],
+   "base": 6.96,
+   "top": 14.5,
+   "windows": "none",
+   "wall": "#f3f3f0",
+   "roofColor": "#f3f3f0",
+   "roof": "gable",
+   "roofHeight": 6.96,
+   "ridge": "long"
+  },
+  {
+   "outline": [
+    [
+     19.8242261,
+     99.7633222
+    ],
+    [
+     19.8242405,
+     99.7633109
+    ],
+    [
+     19.8242431,
+     99.7632921
+    ],
+    [
+     19.8242325,
+     99.7632768
+    ],
+    [
+     19.8242148,
+     99.763274
+    ],
+    [
+     19.8242004,
+     99.7632853
+    ],
+    [
+     19.8241978,
+     99.7633041
+    ],
+    [
+     19.8242084,
+     99.7633194
+    ]
+   ],
+   "base": 6,
+   "top": 18,
+   "windows": "none",
+   "wall": "#f3f3f0",
+   "roofColor": "#f3f3f0",
+   "roof": "pointed",
+   "roofHeight": 9
+  }
+ ]
+}

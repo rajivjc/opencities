@@ -1,0 +1,23 @@
+{
+  "id": "w407381479",
+  "name": "Edifício da FIESP — torre de serviço",
+  "by": "Iucarassi",
+  "shapeSources": [
+    "https://www.openstreetmap.org/way/407381479",
+    "https://www.openstreetmap.org/way/115800684",
+    "https://www.openstreetmap.org/way/407381463",
+    "https://www.acervos.fau.usp.br/item/6086",
+    "https://repositorio.uel.br/srv-c0003-s01/api/core/bitstreams/aec1b88a-27f0-4846-8fa6-bf00f0aca741/content#page=34",
+    "https://repositorio.uel.br/srv-c0003-s01/api/core/bitstreams/aec1b88a-27f0-4846-8fa6-bf00f0aca741/content#page=58",
+    "https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_da_FIESP_(CC).jpg",
+    "https://commons.wikimedia.org/wiki/File:FIESP_EM_2025.jpg",
+    "https://www.openstreetmap.org/way/563180862"
+  ],
+  "notes": "The map gives the core height of 93.91 m and the separate square outline of the landing pad. I estimated the widths, roof heights, setbacks and colors from the study and photographs.",
+  "sections": [
+    {"outline":[[-23.5639007,-46.6546748],[-23.5636935,-46.6544712],[-23.5636132,-46.6545685],[-23.5638204,-46.6547721]],"top":87.64,"wall":"#313233","roofColor":"#313233","windows":"bands"},
+    {"outline":[[-23.5639507,-46.6546808],[-23.5636778,-46.6544127],[-23.5636581,-46.6544367],[-23.563931,-46.6547047]],"top":93.91,"wall":"#8c8270","roofColor":"#8c8270","windows":"none"},
+    {"outline":[[-23.5638407,-46.6546159],[-23.5637427,-46.6545197],[-23.5636901,-46.6545834],[-23.5637881,-46.6546797]],"base":87.6,"top":93.12,"wall":"#b3a893","roofColor":"#b3a893","windows":"none"},
+    {"outline":[[-23.5638012,-46.6546909],[-23.5639073,-46.654557],[-23.5637847,-46.6544414],[-23.5636786,-46.6545753]],"base":93.11,"top":93.85,"wall":"#93938b","roofColor":"#60786c","windows":"none"}
+  ]
+}

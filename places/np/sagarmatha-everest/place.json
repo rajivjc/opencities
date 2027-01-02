@@ -1,0 +1,170 @@
+{
+  "id": "np/sagarmatha-everest",
+  "name": "Sagarmatha (Everest)",
+  "region": "Koshi Province",
+  "country": "Nepal",
+  "names": {
+    "zh": {
+      "name": "萨加玛塔（珠穆朗玛峰）",
+      "region": "科西省"
+    },
+    "es": {
+      "name": "Sagarmatha (Everest)",
+      "region": "Provincia de Koshi"
+    },
+    "fr": {
+      "name": "Sagarmatha (Everest)",
+      "region": "Province de Koshi"
+    },
+    "ja": {
+      "name": "サガルマータ（エベレスト）",
+      "region": "コシ州"
+    },
+    "de": {
+      "name": "Sagarmatha (Everest)",
+      "region": "Provinz Koshi"
+    },
+    "pt": {
+      "name": "Sagarmatha (Everest)",
+      "region": "Província de Koshi"
+    },
+    "it": {
+      "name": "Sagarmatha (Everest)",
+      "region": "Provincia di Koshi"
+    },
+    "ko": {
+      "name": "사가르마타(에베레스트)",
+      "region": "코시주"
+    },
+    "hi": {
+      "name": "सगरमाथा (एवरेस्ट)",
+      "region": "कोशी प्रदेश"
+    },
+    "pl": {
+      "name": "Park Narodowy Sagarmatha",
+      "region": "Koshi"
+    },
+    "ru": {
+      "name": "Национальный парк Сагарматха",
+      "region": "1-я провинция"
+    },
+    "he": {
+      "name": "הפארק הלאומי סגרמאתה",
+      "region": "קושי"
+    },
+    "fi": {
+      "name": "Sagarmāthān kansallispuisto"
+    },
+    "ar": {
+      "name": "ساغارماثا (إفرست)",
+      "region": "مقاطعة كوشي"
+    },
+    "id": {
+      "name": "Sagarmatha (Everest)",
+      "region": "Provinsi Koshi"
+    },
+    "tr": {
+      "name": "Sagarmatha (Everest)",
+      "region": "Koşi Eyaleti"
+    },
+    "vi": {
+      "name": "Sagarmatha (Everest)",
+      "region": "Tỉnh Koshi"
+    },
+    "ne": {
+      "name": "सगरमाथा राष्ट्रिय निकुञ्ज",
+      "region": "कोशी प्रदेश"
+    },
+    "th": {
+      "name": "สครมาถา (เอเวอเรสต์)",
+      "region": "Koshi Province"
+    }
+  },
+  "kind": "park",
+  "center": [
+    27.985,
+    86.885
+  ],
+  "reach": 8000,
+  "population": null,
+  "populationSource": null,
+  "qualifies": "Sagarmatha National Park is a protected national park.",
+  "osm": "relation/3531450",
+  "wikidata": "Q2211959",
+  "style": "himalaya",
+  "maintainers": [
+    "william-wei-zhu"
+  ],
+  "photos": [
+    1600,
+    3680,
+    8400
+  ],
+  "counts": {
+    "mapped": 56,
+    "drawn": 56,
+    "recorded": 0,
+    "floors": 0,
+    "guessed": 56,
+    "sections": 0,
+    "bridges": 0,
+    "trees": 0,
+    "mappedTrees": 0
+  },
+  "relief": 3011,
+  "built": "2026-12-24",
+  "added": "2026-12-24",
+  "view": {
+    "at": [
+      27.985,
+      86.895
+    ],
+    "facing": 93,
+    "distance": 6800,
+    "rise": 0.14,
+    "lookUp": 900
+  },
+  "walk": {
+    "at": [
+      27.9958,
+      86.8284
+    ],
+    "facing": 95,
+    "rise": -0.12
+  },
+  "named": [
+    { "id": "n5225912921", "kind": "camp", "name": "Everest Base Camp" },
+    { "id": "n4880806687", "kind": "icefall", "name": "Khumbu Icefall" },
+    { "id": "n4880806686", "kind": "camp", "name": "Camp 1" },
+    { "id": "n4880806685", "kind": "camp", "name": "Camp 2" },
+    { "id": "n5058632244", "kind": "camp", "name": "Camp 3" },
+    { "id": "n576713400", "kind": "camp", "name": "Camp 4 (South Col)" }
+  ],
+  "landmarks": [
+    {"id":"n164979149","name":"Mount Everest","names":{"zh":"珠穆朗玛峰","es":"Everest","fr":"Everest","ja":"エベレスト","de":"Mount Everest","pt":"Everest","it":"Everest","ko":"에베레스트산","hi":"एवरेस्ट पर्वत","pl":"Mount Everest","ru":"Джомолунгма","he":"אוורסט","fi":"Mount Everest","ar":"جبل إفرست","id":"Everest","tr":"Everest Dağı","vi":"Everest","ne":"सगरमाथा","th":"เขาเอเวอเรสต์"}},
+    {"id":"n335376854","name":"Lhotse","names":{"zh":"洛子峰","es":"Lhotse","fr":"Lhotse","ja":"ローツェ","de":"Lhotse","pt":"Lhotse","it":"Lhotse","ko":"로체산","hi":"ल्होत्से","pl":"Lhotse","ru":"Лхоцзе","he":"להוטסה","fi":"Lhotse","ar":"جبل وستو","id":"Lhotse","tr":"Lhotse","vi":"Lhotse","ne":"ल्होत्से","th":"เขาโลตเซ"}},
+    {"id":"n5225912921","name":"Everest Base Camp","names":{"de":"Everest-Basislager Süd","it":"Campo base sud dell'Everest","ko":"에베레스트 베이스캠프","he":"מחנה הבסיס של האוורסט"}},
+    {"id":"n4880806687","name":"Khumbu Icefall","names":{"zh":"昆布冰瀑","fr":"Cascade de glace du Khumbu","ja":"クンブ氷瀑","de":"Khumbu-Eisbruch","pt":"Cascata de gelo do Khumbu","it":"Cascata di ghiaccio del Khumbu","ru":"Ледопад Кхумбу","he":"מפל הקרח קהומבו","ne":"खुम्बु हिम प्रपात"}},
+    {"id":"n564117511","name":"Kala Patthar","names":{"zh":"卡拉帕塔","es":"Kala Patthar","fr":"Kala Patthar","ja":"カラ・パタール","de":"Kala Patthar","pt":"Kala Patthar","it":"Kala Patthar","pl":"Kala Pattar","ru":"Кала-Патхар","fi":"Kala Patthar","ar":"كالا بتثار","id":"Kala Patthar","tr":"Kala Patthar","ne":"काला पत्थर"}}
+  ],
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights"
+    },
+    {
+      "name": "Contains modified Copernicus Sentinel data 2022",
+      "license": "Copernicus Sentinel data terms (free, full and open)",
+      "url": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "used": "Satellite photo of March 18, 2022"
+    }
+  ]
+}

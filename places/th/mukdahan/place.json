@@ -1,0 +1,122 @@
+{
+  "id": "th/mukdahan",
+  "name": "Mukdahan",
+  "region": "Mukdahan Province",
+  "country": "Thailand",
+  "names": {
+    "fr": {
+      "name": "Mukdahan",
+      "region": "Mukdahan"
+    },
+    "ja": {
+      "name": "ムックダーハーン",
+      "region": "ムックダーハーン県"
+    },
+    "th": {
+      "name": "มุกดาหาร",
+      "region": "จังหวัดมุกดาหาร"
+    },
+    "ru": {
+      "name": "Мукдахан",
+      "region": "Мукдахан"
+    },
+    "de": {
+      "name": "Mukdahan",
+      "region": "Mukdahan"
+    }
+  },
+  "kind": "city",
+  "center": [
+    16.54,
+    104.727
+  ],
+  "reach": 3000,
+  "population": 35654,
+  "populationSource": "https://www.openstreetmap.org/relation/21436054",
+  "qualifies": "Mukdahan has about 35,654 people.",
+  "osm": "relation/21436054",
+  "wikidata": "Q1017743",
+  "style": "isan",
+  "maintainers": [
+    "MrBigleg"
+  ],
+  "photos": null,
+  "counts": {
+    "mapped": 10209,
+    "drawn": 25285,
+    "recorded": 19069,
+    "floors": 28,
+    "guessed": 6188,
+    "sections": 24,
+    "bridges": 10,
+    "trees": 60277,
+    "mappedTrees": 277,
+    "canopy": 132357
+  },
+  "relief": 31,
+  "built": "2026-12-27",
+  "added": "2026-12-27",
+  "view": {
+    "at": [
+      16.52641,
+      104.73331
+    ],
+    "facing": 35,
+    "distance": 420,
+    "rise": 0.25
+  },
+  "walk": {
+    "at": [
+      16.52614,
+      104.73236
+    ],
+    "facing": 97,
+    "rise": -0.4
+  },
+  "private": ["n4692203789"],
+  "landmarks": [
+    {"id":"w1453436087","name":"Mukdahan Tower","names":{"th":"หอแก้วมุกดาหาร"}},
+    {"id":"w1454653906","name":"Wat Si Bun Rueang","names":{"th":"วัดศรีบุญเรือง"}},
+    {"id":"w1452159194","name":"Wat Si Mongkhon Tai","wikidata":"Q18643604","names":{"de":"Wat Si Mongkhon Tai","th":"วัดศรีมงคลใต้"}},
+    {"id":"w1442313264","name":"Mukdahan City Pillar Shrine","names":{"th":"ศาลหลักเมืองมุกดาหาร"}},
+    {"id":"w1454401242","name":"Saint Peter's Church","names":{"th":"วัดนักบุญเปโตร มุกดาหาร"}}
+  ],
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights along the water"
+    },
+    {
+      "name": "OpenGeoHub, GEDTM30 v1.2, edited by OpenCities",
+      "license": "CC BY 4.0",
+      "url": "https://zenodo.org/records/18887460",
+      "used": "Ground heights"
+    },
+    {
+      "name": "Overture Maps Foundation, from Microsoft Global ML Building Footprints and Google Open Buildings",
+      "license": "ODbL-1.0 (Microsoft); CC BY 4.0, also offered under ODbL-1.0 (Google)",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "used": "Houses that OpenStreetMap doesn't have"
+    },
+    {
+      "name": "ESA WorldCover project 2021, contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium",
+      "license": "CC BY 4.0",
+      "url": "https://esa-worldcover.org/en/data-access",
+      "used": "Where there is farmland, and where wild trees stand"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal (2023)",
+      "license": "CC BY 4.0, also offered under ODbL-1.0",
+      "url": "https://sites.research.google/gr/open-buildings/temporal/",
+      "used": "Heights that nobody recorded"
+    }
+  ]
+}

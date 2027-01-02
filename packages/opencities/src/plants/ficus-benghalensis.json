@@ -1,0 +1,8 @@
+{
+  "id": "ficus-benghalensis",
+  "name": "Banyan",
+  "scientific": "Ficus benghalensis",
+  "parent": "ficus",
+  "alsoCalled": ["Ficus bengalensis", "Banyan", "Indian banyan"],
+  "shape": "banyan"
+}

@@ -1,0 +1,117 @@
+{
+ "id": "w239888879",
+ "name": "Political Martyrs' Monument",
+ "by": "jasoncartwright",
+ "facts": {
+  "height": {
+   "value": 27,
+   "source": "https://remotesensingdata.gov.scot/data",
+   "checked": "2026-12-26"
+  }
+ },
+ "shapeSources": [
+  "https://remotesensingdata.gov.scot/data",
+  "https://www.openstreetmap.org/way/239888879"
+ ],
+ "notes": "Heights are measured in Scotland's laser scan (LiDAR for Scotland Phase 5, 2020 and 2021), at the highest point above the ground beside it. Windows, ornament and colors are estimated.",
+ "sections": [
+  {
+   "outline": [
+    [
+     55.9533477,
+     -3.1858666
+    ],
+    [
+     55.9533532,
+     -3.1857967
+    ],
+    [
+     55.9533923,
+     -3.1858065
+    ],
+    [
+     55.9533868,
+     -3.1858764
+    ]
+   ],
+   "top": 1.4,
+   "wall": "#8f836d",
+   "windows": "none"
+  },
+  {
+   "outline": [
+    [
+     55.9533517,
+     -3.1858611
+    ],
+    [
+     55.9533562,
+     -3.1858039
+    ],
+    [
+     55.9533883,
+     -3.185812
+    ],
+    [
+     55.9533838,
+     -3.1858692
+    ]
+   ],
+   "base": 1.4,
+   "top": 5.6,
+   "wall": "#8f836d",
+   "windows": "none"
+  },
+  {
+   "outline": [
+    [
+     55.9533497,
+     -3.1858638
+    ],
+    [
+     55.9533547,
+     -3.1858003
+    ],
+    [
+     55.9533903,
+     -3.1858092
+    ],
+    [
+     55.9533853,
+     -3.1858728
+    ]
+   ],
+   "base": 5.6,
+   "top": 6.1,
+   "wall": "#8f836d",
+   "windows": "none"
+  },
+  {
+   "outline": [
+    [
+     55.9533568,
+     -3.1858543
+    ],
+    [
+     55.9533601,
+     -3.185813
+    ],
+    [
+     55.9533832,
+     -3.1858188
+    ],
+    [
+     55.9533799,
+     -3.1858601
+    ]
+   ],
+   "base": 6.1,
+   "top": 27,
+   "wall": "#8f836d",
+   "windows": "none",
+   "roof": "pointed",
+   "roofHeight": 1.8,
+   "roofColor": "#8f836d"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "w693894333",
+  "name": "Varso Tower",
+  "by": "pablo-mano",
+  "facts": {
+    "height": {
+      "value": 310,
+      "source": "https://varso.com/en/about",
+      "checked": "2026-12-25"
+    },
+    "floors": {
+      "value": 53,
+      "source": "https://varso.com/en/about",
+      "checked": "2026-12-25"
+    },
+    "year": {
+      "value": "2022",
+      "source": "https://varso.com/en/location/amenities/stories-news/news-list/hb-reavis-completes-its-record-breaking-varso-tower",
+      "checked": "2026-12-25"
+    },
+    "architect": {
+      "value": "Foster + Partners",
+      "source": "https://varso.com/en/about",
+      "checked": "2026-12-25"
+    }
+  },
+  "shapeSources": [
+    "https://www.openstreetmap.org/way/693894333",
+    "https://commons.wikimedia.org/wiki/File:Varso%2C_July_2024.jpg",
+    "https://commons.wikimedia.org/wiki/File:Varso_05.2022.jpg"
+  ],
+  "notes": "310 m includes the spire. The roof is at 230 m."
+}

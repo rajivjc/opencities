@@ -1,0 +1,8 @@
+{
+  "id": "ficus-macrophylla",
+  "name": "Moreton Bay fig",
+  "scientific": "Ficus macrophylla",
+  "parent": "ficus",
+  "alsoCalled": ["Moreton Bay fig"],
+  "shape": "banyan"
+}

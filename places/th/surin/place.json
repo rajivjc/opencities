@@ -1,0 +1,126 @@
+{
+  "id": "th/surin",
+  "name": "Surin",
+  "region": "Surin Province",
+  "country": "Thailand",
+  "names": {
+    "zh": {
+      "name": "素辇",
+      "region": "素林府"
+    },
+    "fr": {
+      "name": "Surin",
+      "region": "Surin"
+    },
+    "ja": {
+      "name": "スリン",
+      "region": "スリン県"
+    },
+    "ru": {
+      "name": "Сурин",
+      "region": "Сурин"
+    },
+    "th": {
+      "name": "สุรินทร์",
+      "region": "จังหวัดสุรินทร์"
+    },
+    "de": {
+      "name": "Surin",
+      "region": "Surin"
+    }
+  },
+  "kind": "city",
+  "center": [
+    14.8835,
+    103.4925
+  ],
+  "reach": 2100,
+  "elevation": 146.6,
+  "population": 40104,
+  "populationSource": "https://www.openstreetmap.org/node/257904863",
+  "qualifies": "Surin has about 40,104 people.",
+  "osm": "node/257904863",
+  "wikidata": "Q1207067",
+  "style": "isan",
+  "maintainers": [
+    "MrBigleg"
+  ],
+  "photos": null,
+  "counts": {
+    "mapped": 84,
+    "drawn": 18378,
+    "recorded": 14894,
+    "floors": 0,
+    "guessed": 3484,
+    "sections": 2,
+    "bridges": 5,
+    "trees": 60000,
+    "mappedTrees": 0,
+    "canopy": 74668
+  },
+  "relief": 8,
+  "built": "2026-12-27",
+  "added": "2026-12-27",
+  "view": {
+    "at": [
+      14.88473,
+      103.48883
+    ],
+    "facing": 110,
+    "distance": 210,
+    "rise": 0.25
+  },
+  "walk": {
+    "at": [
+      14.88464,
+      103.48942
+    ],
+    "facing": 258,
+    "rise": -0.3
+  },
+  "landmarks": [
+    {"id":"w1415663836","name":"Surin City Pillar Shrine","names":{"th":"ศาลหลักเมืองสุรินทร์"}},
+    {"id":"n4759247929","name":"Wat Burapharam","wikidata":"Q29509785","names":{"de":"Wat Burapharam","th":"วัดบูรพาราม"}},
+    {"id":"w483171858","name":"Surin City Hall","names":{"th":"ศาลากลางจังหวัดสุรินทร์"}},
+    {"id":"n6410547185","name":"Phraya Surin Phakdi Monument","names":{"th":"อนุสาวรีย์พระยาสุรินทรภักดีศรีณรงค์จางวาง (ปุม)"}},
+    {"id":"w542167536","name":"Surin Railway Station","wikidata":"Q6633430","names":{"fr":"Surin","ja":"スリン駅","hi":"सुरिन रेलवे स्टेशन","th":"สถานีรถไฟสุรินทร์"}}
+  ],
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights along the water"
+    },
+    {
+      "name": "OpenGeoHub, GEDTM30 v1.2, edited by OpenCities",
+      "license": "CC BY 4.0",
+      "url": "https://zenodo.org/records/18887460",
+      "used": "Ground heights"
+    },
+    {
+      "name": "Overture Maps Foundation, from Microsoft Global ML Building Footprints and Google Open Buildings",
+      "license": "ODbL-1.0 (Microsoft); CC BY 4.0, also offered under ODbL-1.0 (Google)",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "used": "Houses that OpenStreetMap doesn't have"
+    },
+    {
+      "name": "ESA WorldCover project 2021, contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium",
+      "license": "CC BY 4.0",
+      "url": "https://esa-worldcover.org/en/data-access",
+      "used": "Where there is farmland, and where wild trees stand"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal (2023)",
+      "license": "CC BY 4.0, also offered under ODbL-1.0",
+      "url": "https://sites.research.google/gr/open-buildings/temporal/",
+      "used": "Heights that nobody recorded"
+    }
+  ]
+}

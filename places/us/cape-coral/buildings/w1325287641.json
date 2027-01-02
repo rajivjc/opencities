@@ -1,0 +1,37 @@
+{
+  "id": "w1325287641",
+  "name": "Utility Building w1325287641",
+  "by": "unbowedgod",
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/way/1325287641/full.json"
+  ],
+  "notes": "Small 5.5 m utility structure situated directly beneath LCEC 138 kV overhead transmission lines (OSM way 375938008); 2018 USGS scan read 23.5 m from the overhead power line/tower. Estimated 3.5 m single-story height; colors typical.",
+  "sections": [
+    {
+      "outline": [
+        [
+          26.6069852,
+          -81.9398003
+        ],
+        [
+          26.6069858,
+          -81.9397422
+        ],
+        [
+          26.606933,
+          -81.9397415
+        ],
+        [
+          26.6069324,
+          -81.9397996
+        ]
+      ],
+      "base": 0,
+      "top": 3.5,
+      "roof": "flat",
+      "wall": "#e4dfd4",
+      "roofColor": "#b4b0a7",
+      "windows": "separate"
+    }
+  ]
+}

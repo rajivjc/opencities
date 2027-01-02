@@ -1,0 +1,22 @@
+{
+  "id": "w425691464",
+  "name": "Edifício São João",
+  "by": "Iucarassi",
+  "facts": {
+    "height": {
+      "value": 143,
+      "source": "https://revistarestauro.com.br/fachadas-da-rua-sao-bento-no-triangulo-historico-de-sao-paulo-legislacao-materiais-e-tecnicas-construtivas-referencias-para-a-manutencao-e-conservacao/",
+      "checked": "2026-12-26"
+    }
+  },
+  "shapeSources": [
+    "https://www.openstreetmap.org/way/425691464",
+    "https://gestaourbana.prefeitura.sp.gov.br/wp-content/uploads/2022/11/Web_Ficha-dos-Edif%C3%ADcios-REV2022.pdf#page=548",
+    "https://commons.wikimedia.org/wiki/File:At_S%C3%A3o_Paulo_2018_202_cropped.jpg"
+  ],
+  "notes": "OpenStreetMap draws the former Banco do Brasil headquarters as five adjacent footprints. This is the tallest one. Revista Restauro gives 143 m overall. The last setback above the mapped 135.5 m and the colors are estimates.",
+  "sections": [
+    {"outline":[[-23.5449568,-46.6350425],[-23.5449726,-46.6350111],[-23.5449989,-46.6349589],[-23.5449778,-46.6349457],[-23.5450234,-46.6348485],[-23.5450546,-46.634867],[-23.545081,-46.634822],[-23.5450993,-46.6347908],[-23.5451852,-46.6348455],[-23.5450449,-46.6350968]],"top":135.5,"wall":"#ddcdae","roofColor":"#9c9383","windows":"separate"},
+    {"outline":[[-23.5450345,-46.6349792],[-23.545083,-46.634891],[-23.5450291,-46.6348557],[-23.5449806,-46.6349439]],"base":135.5,"top":143,"wall":"#ddcdae","roofColor":"#9c9383","windows":"separate"}
+  ]
+}

@@ -1,0 +1,10 @@
+{"source":"OpenStreetMap contributors and Wikidata","license":"ODbL","read":"2027-01-02",
+"sights":{
+"n2482530511":{"kind":"peak","name":"Dashanmushan","at":[21.968468,120.7789411],"elevation":325,"wikidata":"Q31596094","names":{"zh":"大山母山"}},
+"n4664843856":{"kind":"peak","name":"Dajianshishan","at":[21.9588428,120.7982076],"elevation":318,"wikidata":"Q31391452","names":{"zh":"大尖石山"}},
+"n4664863310":{"kind":"peak","name":"Menmaluoshan","at":[21.9796047,120.7907373],"elevation":305,"wikidata":"Q31600293","names":{"zh":"門馬羅山"}},
+"n2482609152":{"kind":"peak","name":"Chiniuling","at":[21.9891601,120.768838],"elevation":281,"wikidata":"Q31391753","names":{"zh":"赤牛嶺"}},
+"n4664863309":{"kind":"peak","name":"Xiaojianshishan","at":[21.9723724,120.7934123],"elevation":245,"wikidata":"Q31392051","names":{"zh":"小尖石山"}},
+"n2482609412":{"kind":"peak","name":"Dayuanshan","at":[21.9388421,120.8154881],"elevation":158,"wikidata":"Q31391426","names":{"zh":"大圓山"}},
+"n2482609415":{"kind":"peak","name":"Maanshan","at":[21.9618171,120.75773],"elevation":89,"wikidata":"Q31391556","names":{"zh":"馬鞍山"}}
+}}

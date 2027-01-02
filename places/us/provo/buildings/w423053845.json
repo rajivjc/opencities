@@ -1,0 +1,18 @@
+{
+  "id": "w423053845",
+  "name": "Provo City Center Temple",
+  "by": "tbrecheisen",
+  "facts": {
+    "height": {
+      "value": 45.7,
+      "source": "https://churchofjesuschristtemples.org/provo-city-center-temple/",
+      "checked": "2026-12-27"
+    }
+  },
+  "shapeSources": [
+    "https://commons.wikimedia.org/wiki/File:Provo_City_Center_Temple_(35057096061).jpg",
+    "https://commons.wikimedia.org/wiki/File:Provo_City_Center_Temple_(35022570122).jpg",
+    "https://commons.wikimedia.org/wiki/File:2021_Provo_City_Center_Temple_04.jpg"
+  ],
+  "notes": "The published height does not say whether it counts the statue. Measuring two photos shows that it does. The model leaves the statue out, because a sculpture has its own protection, so it ends at the top of the spire, about 3 m lower."
+}

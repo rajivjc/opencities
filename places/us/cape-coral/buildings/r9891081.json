@@ -1,0 +1,17 @@
+{
+  "id": "r9891081",
+  "name": "Midpoint Memorial Bridge",
+  "by": "unbowedgod",
+  "facts": {
+    "height": {
+      "value": 19.9,
+      "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_A_2018_LAS_2019/ept-data/9-263-277-255.laz",
+      "checked": "2026-12-26"
+    }
+  },
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/relation/9891081.json",
+    "https://www.fisheries.noaa.gov/inport/item/59066"
+  ],
+  "notes": "USGS bridge deck returns near the channel put the road surface at about 19.9 m above the map zero. This is not navigation clearance. Sparse road vertices leave the Cape Coral scene at 5.5 to 6.4 m while the Fort Myers scene includes a crest at 18.9 m. The click blocks account for both profiles. The OSM relation covers both roadways."
+}

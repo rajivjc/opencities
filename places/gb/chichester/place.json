@@ -1,0 +1,217 @@
+{
+  "id": "gb/chichester",
+  "name": "Chichester",
+  "region": "England",
+  "country": "United Kingdom",
+  "names": {
+    "zh": {
+      "name": "Chichester",
+      "region": "英格兰"
+    },
+    "es": {
+      "name": "Chichester",
+      "region": "Inglaterra"
+    },
+    "fr": {
+      "name": "Chichester",
+      "region": "Angleterre"
+    },
+    "ja": {
+      "name": "Chichester",
+      "region": "イングランド"
+    },
+    "de": {
+      "name": "Chichester",
+      "region": "England"
+    },
+    "pt": {
+      "name": "Chichester",
+      "region": "Inglaterra"
+    },
+    "it": {
+      "name": "Chichester",
+      "region": "Inghilterra"
+    },
+    "ko": {
+      "name": "치체스터",
+      "region": "잉글랜드"
+    },
+    "hi": {
+      "name": "Chichester",
+      "region": "England"
+    },
+    "pl": {
+      "name": "Chichester",
+      "region": "Anglia"
+    },
+    "ru": {
+      "name": "Чичестер",
+      "region": "Англия"
+    },
+    "he": {
+      "name": "Chichester",
+      "region": "אנגליה"
+    },
+    "fi": {
+      "name": "Chichester",
+      "region": "Englanti"
+    },
+    "ar": {
+      "name": "تشيتشستر",
+      "region": "إنجلترا"
+    },
+    "id": {
+      "name": "Chichester",
+      "region": "England"
+    },
+    "tr": {
+      "name": "Chichester",
+      "region": "İngiltere"
+    },
+    "vi": {
+      "name": "Chichester",
+      "region": "Anh"
+    },
+    "ne": {
+      "name": "Chichester",
+      "region": "England"
+    }
+  },
+  "kind": "city",
+  "center": [
+    50.83649,
+    -0.77917
+  ],
+  "reach": 3000,
+  "population": 23700,
+  "populationSource": "https://www.openstreetmap.org/relation/2991708",
+  "qualifies": "Chichester has about 23,700 people.",
+  "osm": "relation/2991708",
+  "wikidata": "Q207639",
+  "style": "london",
+  "maintainers": [
+    "maldoteth"
+  ],
+  "photos": [
+    600,
+    1380,
+    3150
+  ],
+  "counts": {
+    "mapped": 6917,
+    "drawn": 11517,
+    "sections": 34855,
+    "bridges": 18,
+    "trees": 84088,
+    "mappedTrees": 3476,
+    "measured": 10747,
+    "notMeasured": 877,
+    "scanned": 4602,
+    "chimneys": 13551,
+    "guessed": 877
+  },
+  "relief": 34,
+  "built": "2026-12-26",
+  "added": "2026-12-26",
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Environment Agency, National LIDAR Programme",
+      "license": "OGL-UK-3.0",
+      "url": "https://www.data.gov.uk/dataset/f0db0249-f17b-4036-9e65-309148c97ce4/national-lidar-programme",
+      "used": "Heights of the ground, roofs, chimneys and trees. Contains public sector information licensed under the Open Government Licence v3.0"
+    },
+    {
+      "name": "maldoteth",
+      "license": "MIT",
+      "url": "https://github.com/maldoteth/world-walk/blob/main/tools/england/chichester_cathedral.py",
+      "used": "Shape of Chichester Cathedral"
+    },
+    {
+      "name": "Copernicus Sentinel-2",
+      "license": "Copernicus Sentinel data terms",
+      "url": "https://dataspace.copernicus.eu",
+      "used": "Colors of the ground. Contains modified Copernicus Sentinel data 2022 and 2023"
+    },
+    {
+      "name": "maldoteth",
+      "license": "MIT",
+      "url": "https://github.com/maldoteth/world-walk/blob/main/tools/england/chichester_cross.py",
+      "used": "Shape of Market Cross"
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w59317197",
+      "name": "Chichester Cathedral",
+      "names": {
+        "zh": "奇切斯特大教堂",
+        "es": "Catedral de Chichester",
+        "fr": "Cathédrale de Chichester",
+        "ja": "チチェスター大聖堂",
+        "de": "Kathedrale von Chichester",
+        "pt": "Catedral de Chichester",
+        "it": "Cattedrale di Chichester",
+        "pl": "Katedra w Chichester",
+        "ru": "Чичестерский собор",
+        "he": "קתדרלת צ'יצ'סטר",
+        "fi": "Chichesterin tuomiokirkko",
+        "tr": "Chichester Katedrali",
+        "vi": "Nhà thờ Chichester",
+        "th": "มหาวิหารชิชิสเตอร์"
+      }
+    },
+    {
+      "id": "w107291749",
+      "name": "Market Cross",
+      "names": {
+        "it": "Chichester Cross"
+      }
+    },
+    {
+      "id": "w27364549",
+      "name": "Chichester Festival Theatre",
+      "names": {
+        "zh": "奇賈斯特節日劇院",
+        "ja": "チチェスター・フェスティバル劇場",
+        "de": "Chichester Festival Theatre",
+        "he": "פסטיבל צ'יצ'סטר לתיאטרון",
+        "ar": "مسرح مهرجان تشيتشستر"
+      }
+    },
+    {
+      "id": "w157055522",
+      "name": "Pallant House Gallery",
+      "names": {
+        "ja": "パラント・ハウス・ギャラリー",
+        "he": "גלריית בית פאלאנט"
+      }
+    },
+    {
+      "id": "w109194181",
+      "name": "The Novium",
+      "names": {}
+    }
+  ],
+  "view": {
+    "at": [
+      50.83625,
+      -0.78072
+    ],
+    "facing": 40,
+    "distance": 380,
+    "rise": 0.28
+  },
+  "walk": {
+    "at": [
+      50.83812,
+      -0.77874
+    ],
+    "facing": 185
+  }
+}

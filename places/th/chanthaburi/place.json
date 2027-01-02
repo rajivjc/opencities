@@ -1,0 +1,143 @@
+{
+  "id": "th/chanthaburi",
+  "name": "Chanthaburi",
+  "region": "Chanthaburi Province",
+  "country": "Thailand",
+  "names": {
+    "zh": {
+      "name": "尖竹汶",
+      "region": "莊他武里府"
+    },
+    "fr": {
+      "name": "Chanthaburi",
+      "region": "Chanthaburi"
+    },
+    "ja": {
+      "name": "チャンタブリー",
+      "region": "チャンタブリー県"
+    },
+    "ru": {
+      "name": "Чантхабури",
+      "region": "Чантхабури"
+    },
+    "th": {
+      "name": "จันทบุรี",
+      "region": "จังหวัดจันทบุรี"
+    }
+  },
+  "kind": "city",
+  "center": [
+    12.603,
+    102.08
+  ],
+  "reach": 5300,
+  "population": 27602,
+  "populationSource": "https://www.openstreetmap.org/node/369493469",
+  "qualifies": "Chanthaburi has about 27,602 people.",
+  "osm": "node/369493469",
+  "wikidata": "Q1015899",
+  "style": "southern-thailand",
+  "maintainers": [
+    "MrBigleg"
+  ],
+  "photos": null,
+  "most": 44200,
+  "counts": {
+    "mapped": 1402,
+    "drawn": 1402,
+    "recorded": 1232,
+    "floors": 15,
+    "guessed": 155,
+    "sections": 10,
+    "bridges": 33,
+    "trees": 18867,
+    "mappedTrees": 0,
+    "joined": 44469,
+    "blocks": 27212
+  },
+  "relief": 53,
+  "built": "2026-12-26",
+  "added": "2026-12-26",
+  "view": {
+    "at": [
+      12.6092,
+      102.11856
+    ],
+    "facing": 25,
+    "distance": 180,
+    "rise": 0.26,
+    "lookUp": 35
+  },
+  "walk": {
+    "at": [
+      12.60893,
+      102.11788
+    ],
+    "facing": 66,
+    "rise": -0.18
+  },
+  "landmarks": [
+    {
+      "id": "w303429077",
+      "name": "Cathedral of the Immaculate Conception",
+      "names": {
+        "es": "Catedral de la Inmaculada Concepción",
+        "id": "Katedral Chanthaburi",
+        "vi": "Nhà thờ chính tòa Đức Mẹ Vô nhiễm Nguyên tội, Chanthaburi",
+        "th": "อาสนวิหารพระนางมารีอาปฏิสนธินิรมล"
+      }
+    },
+    {
+      "id": "n1674619997",
+      "name": "King Taksin Monument"
+    },
+    {
+      "id": "w554612054",
+      "name": "King Taksin the Great Shrine"
+    },
+    {
+      "id": "w1565160730",
+      "name": "Wat Phlap"
+    },
+    {
+      "id": "n1674589528",
+      "name": "Wat Khao Phloi Waen"
+    }
+  ],
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights"
+    },
+    {
+      "name": "Overture Maps Foundation, from Microsoft Global ML Building Footprints and Google Open Buildings",
+      "license": "ODbL-1.0 (Microsoft); CC BY 4.0, also offered under ODbL-1.0 (Google)",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "used": "Houses that OpenStreetMap doesn't have"
+    },
+    {
+      "name": "Overture Maps Foundation, from OpenStreetMap",
+      "license": "ODbL-1.0",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "used": "Which main roads are one-way"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal (2023)",
+      "license": "CC BY 4.0, also offered under ODbL-1.0",
+      "url": "https://sites.research.google/gr/open-buildings/temporal/",
+      "used": "Heights that nobody recorded"
+    }
+  ],
+  "private": [
+    "w554787053",
+    "w554787071"
+  ]
+}

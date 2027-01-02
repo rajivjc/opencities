@@ -1,0 +1,111 @@
+{
+  "id": "th/mae-hong-son",
+  "name": "Mae Hong Son",
+  "region": "Mae Hong Son Province",
+  "country": "Thailand",
+  "names": {
+    "zh": {
+      "name": "夜丰颂",
+      "region": "夜丰颂府"
+    },
+    "fr": {
+      "name": "Mae Hong Son",
+      "region": "Mae Hong Son"
+    },
+    "ja": {
+      "name": "メーホンソーン",
+      "region": "メーホンソーン県"
+    },
+    "de": {
+      "name": "Mae Hong Son",
+      "region": "Provinz Mae Hong Son"
+    },
+    "ru": {
+      "name": "Мэхонгсон",
+      "region": "Мэхонгсон"
+    },
+    "th": {
+      "name": "แม่ฮ่องสอน",
+      "region": "จังหวัดแม่ฮ่องสอน"
+    }
+  },
+  "kind": "city",
+  "center": [
+    19.3,
+    97.9655
+  ],
+  "reach": 4000,
+  "population": 7325,
+  "populationSource": "https://www.openstreetmap.org/node/301515447",
+  "qualifies": "Mae Hong Son has about 7,325 people.",
+  "osm": "node/301515447",
+  "wikidata": "Q743005",
+  "style": "chiang-mai",
+  "maintainers": [
+    "MrBigleg"
+  ],
+  "photos": null,
+  "counts": {
+    "mapped": 279,
+    "drawn": 16356,
+    "recorded": 8801,
+    "floors": 9,
+    "guessed": 7546,
+    "sections": 4,
+    "bridges": 2,
+    "trees": 40899,
+    "mappedTrees": 12
+  },
+  "relief": 388,
+  "built": "2026-12-27",
+  "added": "2026-12-26",
+  "view": {
+    "at": [
+      19.29825,
+      97.96745
+    ],
+    "facing": 190,
+    "distance": 300,
+    "rise": 0.22
+  },
+  "walk": {
+    "at": [
+      19.29967,
+      97.96738
+    ],
+    "facing": 178
+  },
+  "landmarks": [
+    {"id":"w487576485","name":"Wat Phra That Doi Kong Mu","wikidata":"Q13020754","also":["w547006021"],"names":{"de":"Wat Phra That Doi Kong Mu","th":"วัดพระธาตุดอยกองมู"}},
+    {"id":"w761317483","name":"Wat Chong Klang","wikidata":"Q66477520","also":["w761317486","w546978956"],"names":{"fr":"Wat Chong Klang","th":"วัดจองกลาง"}},
+    {"id":"w761317482","name":"Wat Chong Kham","wikidata":"Q56447615","also":["w546978955"],"names":{"de":"Wat Chong Kham","th":"วัดจองคำ"}},
+    {"id":"w1104620404","name":"Wat Hua Wiang","wikidata":"Q66477704","also":["w1104620408","w641195581"],"names":{"th":"วัดหัวเวียง"}},
+    {"id":"w490728520","name":"Wat Kam Ko","wikidata":"Q101439305","also":["w1104620420"],"names":{"de":"Wat Kam Ko","th":"วัดก้ำก่อ"}}
+  ],
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights"
+    },
+    {
+      "name": "Overture Maps Foundation, from Microsoft Global ML Building Footprints and Google Open Buildings",
+      "license": "ODbL-1.0 (Microsoft); CC BY 4.0, also offered under ODbL-1.0 (Google)",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "used": "Houses that OpenStreetMap doesn't have"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal (2023)",
+      "license": "CC BY 4.0, also offered under ODbL-1.0",
+      "url": "https://sites.research.google/gr/open-buildings/temporal/",
+      "used": "Heights that nobody recorded"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "w1583300166",
+  "name": "Basílica de Nossa Senhora da Assunção",
+  "by": "Iucarassi",
+  "facts": {
+    "height": {
+      "value": 50,
+      "source": "https://www.scielo.br/j/ea/a/4GHvHBtRdpSnSfKVmFCs9Sq/?format=html",
+      "checked": "2026-12-26"
+    }
+  },
+  "shapeSources": [
+    "https://www.openstreetmap.org/way/1583300166",
+    "https://www.openstreetmap.org/relation/4611189",
+    "https://www.openstreetmap.org/way/340291912",
+    "https://sites.usp.br/patrimoniohistorico/largo-de-sao-bento/",
+    "https://commons.wikimedia.org/wiki/File:D%C3%A9cada_de_2000_Mosteiro_Sao_Bento.png",
+    "https://commons.wikimedia.org/wiki/File:2018-11-15_-_Mosteiro_de_S%C3%A3o_Bento_(S%C3%A3o_Paulo)_-_027.jpg",
+    "https://commons.wikimedia.org/wiki/File:Mosteiro_de_Sao_Bento,_Sao_Paulo.jpg",
+    "https://commons.wikimedia.org/wiki/File:Mosteiro_S%C3%A3o_Bento_-_panoramio.jpg"
+  ],
+  "notes": "Yang reports a 50 m tower height and 24 m nave width in Estudos Avançados. The church and adjoining school have separate outlines. The two pointed roofs stand in for the belfry silhouettes. Heights of the transept, nave and aisles, the roof pitches and colors are estimates.",
+  "sections": [
+    {"outline":[[-23.5438529,-46.6340345],[-23.5438852,-46.6339679],[-23.5438241,-46.6339327],[-23.5437919,-46.6339993]],"top":27.8,"wall":"#b9b1a0","roofColor":"#b9b1a0","windows":"separate"},
+    {"outline":[[-23.5438541,-46.6340386],[-23.5438889,-46.6339666],[-23.543823,-46.6339286],[-23.5437881,-46.6340006]],"top":28.2,"wall":"#d6ccba","roofColor":"#d6ccba","windows":"none","base":27.8},
+    {"outline":[[-23.5438529,-46.6340343],[-23.543885,-46.6339679],[-23.5438242,-46.6339329],[-23.543792,-46.6339993]],"top":38.1,"wall":"#b9b1a0","roofColor":"#b9b1a0","windows":"separate","base":28.2},
+    {"outline":[[-23.5438541,-46.6340388],[-23.5438891,-46.6339666],[-23.5438229,-46.6339284],[-23.5437879,-46.6340006]],"top":50,"wall":"#d6ccba","roofColor":"#756c5e","windows":"none","base":38.1,"roof":"pointed","roofHeight":11.45},
+    {"outline":[[-23.5439211,-46.6338938],[-23.5439534,-46.6338272],[-23.5438923,-46.633792],[-23.54386,-46.6338586]],"top":27.8,"wall":"#b9b1a0","roofColor":"#b9b1a0","windows":"separate"},
+    {"outline":[[-23.5439222,-46.6338978],[-23.5439571,-46.6338259],[-23.5438911,-46.6337879],[-23.5438563,-46.6338598]],"top":28.2,"wall":"#d6ccba","roofColor":"#d6ccba","windows":"none","base":27.8},
+    {"outline":[[-23.543921,-46.6338936],[-23.5439532,-46.6338272],[-23.5438923,-46.6337922],[-23.5438602,-46.6338585]],"top":38.1,"wall":"#b9b1a0","roofColor":"#b9b1a0","windows":"separate","base":28.2},
+    {"outline":[[-23.5439223,-46.6338981],[-23.5439573,-46.6338258],[-23.5438911,-46.6337877],[-23.5438561,-46.6338599]],"top":50,"wall":"#d6ccba","roofColor":"#756c5e","windows":"none","base":38.1,"roof":"pointed","roofHeight":11.45},
+    {"outline":[[-23.543879,-46.6339649],[-23.5439153,-46.6338899],[-23.543855,-46.6338552],[-23.5438187,-46.6339301]],"top":34.15,"wall":"#b9b1a0","roofColor":"#756c5e","windows":"separate"},
+    {"outline":[[-23.5438862,-46.6339695],[-23.5439228,-46.6338938],[-23.5439038,-46.6338828],[-23.5438672,-46.6339585]],"top":8.12,"wall":"#978e83","roofColor":"#d6ccba","windows":"none"},
+    {"outline":[[-23.5438032,-46.6339732],[-23.5438779,-46.633819],[-23.5435213,-46.6336134],[-23.5434466,-46.6337677]],"top":22.03,"wall":"#b9b1a0","roofColor":"#995e45","windows":"separate","roof":"gable","roofHeight":2.38},
+    {"outline":[[-23.5438108,-46.6339503],[-23.5438673,-46.6338335],[-23.5435124,-46.633629],[-23.5434559,-46.6337457]],"top":29.72,"wall":"#b9b1a0","roofColor":"#995e45","windows":"separate","roof":"gable","roofHeight":5.29,"base":18.62},
+    {"outline":[[-23.5436631,-46.6339177],[-23.543762,-46.6337136],[-23.5436548,-46.6336518],[-23.543556,-46.633856]],"top":25.7,"wall":"#b9b1a0","roofColor":"#995e45","windows":"separate","roof":"gable","roofHeight":5.49},
+    {"outline":[[-23.543493,-46.6337683],[-23.5435494,-46.6336518],[-23.5435121,-46.6336303],[-23.5434557,-46.6337468]],"top":25.93,"wall":"#b9b1a0","roofColor":"#995e45","windows":"separate","roof":"gable","roofHeight":3.8}
+  ]
+}

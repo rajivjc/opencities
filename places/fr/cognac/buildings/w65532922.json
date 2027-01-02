@@ -1,0 +1,173 @@
+{
+ "id": "w65532922",
+ "name": "La Scala",
+ "by": "cybrtheque",
+ "shapeSources": [
+  "https://www.data.gouv.fr/datasets/mns-lidar-hd",
+  "https://geoservices.ign.fr/bdortho",
+  "https://commons.wikimedia.org/wiki/File:Cognac_16_Quai_M.-Hennessy_depuis_Pont-Neuf-2014.jpg"
+ ],
+ "notes": "Heights and roofs were measured in IGN's laser scan. Wall colors and windows are estimated from photos.",
+ "sections": [
+  {
+   "outline": [
+    [45.697934, -0.3306354],
+    [45.6979106, -0.3306417],
+    [45.6978982, -0.3305606],
+    [45.6978852, -0.3304751],
+    [45.6979115, -0.3304662]
+   ],
+   "top": 13.5,
+   "wall": "#d9cfb9",
+   "roofColor": "#8a6a5a",
+   "windows": "separate",
+   "roof": "slope",
+   "roofHeight": 1.1,
+   "slopeToward": 191
+  },
+  {
+   "outline": [
+    [45.6979738, -0.3306246],
+    [45.697934, -0.3306354],
+    [45.6979115, -0.3304662],
+    [45.6979509, -0.3304529]
+   ],
+   "top": 13.5,
+   "wall": "#d9cfb9",
+   "roofColor": "#8a6a5a",
+   "windows": "separate",
+   "roof": "slope",
+   "roofHeight": 1.6,
+   "slopeToward": 16
+  },
+  {
+   "outline": [
+    [45.6979624, -0.3305392],
+    [45.6979509, -0.3304529],
+    [45.6979562, -0.3304511],
+    [45.6979813, -0.3304398],
+    [45.6979934, -0.3305308]
+   ],
+   "top": 8.5,
+   "wall": "#d9cfb9",
+   "roofColor": "#8a6a5a",
+   "windows": "separate",
+   "roof": "slope",
+   "roofHeight": 2.9,
+   "slopeToward": 33
+  },
+  {
+   "outline": [
+    [45.6979725, -0.330615],
+    [45.6979624, -0.3305392],
+    [45.6979934, -0.3305308],
+    [45.6980035, -0.3306066]
+   ],
+   "top": 7.6,
+   "wall": "#d9cfb9",
+   "roofColor": "#8a6a5a",
+   "windows": "separate",
+   "roof": "slope",
+   "roofHeight": 3.4,
+   "slopeToward": 26
+  },
+  {
+   "outline": [
+    [45.6979954, -0.3304335],
+    [45.6980183, -0.3304083],
+    [45.6980315, -0.3305074],
+    [45.6979917, -0.3305182],
+    [45.6979813, -0.3304398]
+   ],
+   "top": 7.9,
+   "wall": "#d9cfb9",
+   "roofColor": "#8a6a5a",
+   "windows": "separate",
+   "roof": "slope",
+   "roofHeight": 2,
+   "slopeToward": 123
+  },
+  {
+   "outline": [
+    [45.6980315, -0.3305074],
+    [45.6980433, -0.3305958],
+    [45.6980332, -0.3305985],
+    [45.6980119, -0.3305762],
+    [45.698012, -0.3306043],
+    [45.6980035, -0.3306066],
+    [45.6979917, -0.3305182]
+   ],
+   "top": 8.1,
+   "wall": "#d9cfb9",
+   "roofColor": "#8a6a5a",
+   "windows": "separate",
+   "roof": "slope",
+   "roofHeight": 3.1,
+   "slopeToward": 224
+  },
+  {
+   "outline": [
+    [45.6980183, -0.3304083],
+    [45.6980287, -0.330397],
+    [45.6981403, -0.3305107],
+    [45.6980357, -0.330539]
+   ],
+   "top": 8.3,
+   "wall": "#d9cfb9",
+   "roofColor": "#8a6a5a",
+   "windows": "separate",
+   "roof": "slope",
+   "roofHeight": 2.6,
+   "slopeToward": 56
+  },
+  {
+   "outline": [
+    [45.6981403, -0.3305107],
+    [45.6981496, -0.3305201],
+    [45.698122, -0.3305745],
+    [45.6980433, -0.3305958],
+    [45.6980357, -0.330539]
+   ],
+   "top": 8.1,
+   "wall": "#d9cfb9",
+   "roofColor": "#8a6a5a",
+   "windows": "separate",
+   "roof": "slope",
+   "roofHeight": 2.5,
+   "slopeToward": 317
+  },
+  {
+   "outline": [
+    [45.6980048, -0.3306162],
+    [45.6979738, -0.3306246],
+    [45.6979725, -0.330615],
+    [45.6980035, -0.3306066]
+   ],
+   "top": 12.1,
+   "wall": "#d9cfb9",
+   "roofColor": "#8a6a5a",
+   "windows": "separate",
+   "roof": "slope",
+   "roofHeight": 2.6,
+   "slopeToward": 56
+  },
+  {
+   "outline": [
+    [45.698122, -0.3305745],
+    [45.6980833, -0.330651],
+    [45.6980332, -0.3305985],
+    [45.698012, -0.3306043],
+    [45.6980121, -0.3306142],
+    [45.6980048, -0.3306162],
+    [45.6980035, -0.3306066]
+   ],
+   "top": 7.2,
+   "wall": "#d9cfb9",
+   "roofColor": "#8a6a5a",
+   "windows": "separate",
+   "roof": "slope",
+   "roofHeight": 1.3,
+   "slopeToward": 316
+  }
+ ]
+}

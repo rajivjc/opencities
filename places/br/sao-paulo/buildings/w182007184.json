@@ -1,0 +1,49 @@
+{
+  "id": "w182007184",
+  "name": "Mirante do Vale",
+  "by": "Iucarassi",
+  "facts": {
+    "height": {
+      "value": 170,
+      "source": "https://www.saopaulo.sp.leg.br/iah/fulltext/justificativa/JPL0501-2014.pdf#page=1",
+      "checked": "2026-12-26"
+    }
+  },
+  "shapeSources": [
+    "https://www.openstreetmap.org/way/182007184",
+    "https://www.mobilize.org.br/midias/pesquisas/vale-do-anhangabau-um-estudo-sobre-esse-espaco.pdf#page=125",
+    "https://www.sampasky.com.br/sobre-nos",
+    "https://www.holyglass.com.br/sampasky",
+    "https://sampacomfamilia.com.br/sampa-sky-dobra-area-de-visitacao-com-inauguracao-de-dois-novos-decks-e-homenagem-a-historia-de-sao-paulo/",
+    "https://commons.wikimedia.org/wiki/File:Mirante_do_Vale_Building_(cropped).jpg",
+    "https://commons.wikimedia.org/wiki/File:Mirante_do_Vale_Building_Facade.jpg",
+    "https://commons.wikimedia.org/wiki/File:MIRANTEDOVALEATRAS-1-.jpg",
+    "https://commons.wikimedia.org/wiki/File:Mirante_do_Vale_-_by_Lucas.JPG",
+    "https://commons.wikimedia.org/wiki/File:Mirante_do_vale_Building(by_felipe_mostarda).JPG"
+  ],
+  "notes": "A simple slab tower on a two-level podium. The city gives the 170 m height and Sampa Sky gives 150 m for the lookout. I estimated the floor bands, the end walls, the core, rooftop plant, shop fronts and positions of the four glass bays from the outline and open photos.",
+  "sections": [
+    {"outline":[[-23.5420247,-46.6357194],[-23.5422781,-46.6351044],[-23.5422248,-46.6350783],[-23.5419715,-46.6356932]],"top":7.9,"wall":"#706258","roofColor":"#706258","windows":"glass"},
+    {"outline":[[-23.5421186,-46.6357646],[-23.542144,-46.635703],[-23.54209,-46.6356765],[-23.5420646,-46.6357381]],"top":7.9,"wall":"#5e5749","roofColor":"#5e5749","windows":"glass"},
+    {"outline":[[-23.5421635,-46.635658],[-23.5423613,-46.6351699],[-23.542314,-46.635132],[-23.5421084,-46.635631]],"top":7.9,"wall":"#746653","roofColor":"#746653","windows":"glass"},
+    {"outline":[[-23.5421211,-46.6357671],[-23.5423635,-46.6351676],[-23.5423,-46.6351181],[-23.5422274,-46.6350685],[-23.5419695,-46.6356935]],"base":7.9,"top":8.51,"wall":"#62574d","roofColor":"#62574d","windows":"none"},
+    {"outline":[[-23.5421211,-46.6357671],[-23.5423635,-46.6351676],[-23.5423,-46.6351181],[-23.5422274,-46.6350685],[-23.5419695,-46.6356935]],"base":8.51,"top":15.48,"wall":"#8c8377","roofColor":"#8c8377","windows":"bands"},
+    {"outline":[[-23.5421547,-46.635726],[-23.5421858,-46.6356505],[-23.542169,-46.6356422],[-23.5421379,-46.6357177]],"base":6.92,"top":7.32,"wall":"#bc944e","roofColor":"#62574d","windows":"none"},
+    {"outline":[[-23.5421279,-46.635772],[-23.5423828,-46.6351535],[-23.5423698,-46.6351471],[-23.542115,-46.6357657]],"base":14.9,"top":15.54,"wall":"#e4e0d5","roofColor":"#62574d","windows":"none"},
+    {"outline":[[-23.5421188,-46.6357627],[-23.5423641,-46.6351675],[-23.5422187,-46.6350962],[-23.5419735,-46.6356914]],"base":15.54,"top":156.72,"wall":"#8a9399","roofColor":"#5a5652","windows":"bands"},
+    {"outline":[[-23.5423648,-46.6351708],[-23.5423668,-46.6351658],[-23.5423053,-46.6351356],[-23.5423032,-46.6351406]],"base":15.54,"top":156.98,"wall":"#d4c7a6","roofColor":"#d4c7a6","windows":"none"},
+    {"outline":[[-23.5423057,-46.635137],[-23.5423063,-46.6351356],[-23.5423046,-46.6351348],[-23.542304,-46.6351362]],"base":15.54,"top":156.72,"wall":"#e4e0d5","roofColor":"#e4e0d5","windows":"none"},
+    {"outline":[[-23.5422776,-46.635128],[-23.5422796,-46.635123],[-23.542218,-46.6350929],[-23.542216,-46.6350979]],"base":15.54,"top":156.98,"wall":"#d4c7a6","roofColor":"#d4c7a6","windows":"none"},
+    {"outline":[[-23.54228,-46.6351244],[-23.5422806,-46.635123],[-23.542279,-46.6351222],[-23.5422784,-46.6351236]],"base":15.54,"top":156.72,"wall":"#e4e0d5","roofColor":"#e4e0d5","windows":"none"},
+    {"outline":[[-23.5423045,-46.6351375],[-23.5423049,-46.6351364],[-23.5422793,-46.6351238],[-23.5422788,-46.6351249]],"base":15.54,"top":156.72,"wall":"#746f6a","roofColor":"#746f6a","windows":"glass"},
+    {"outline":[[-23.5421195,-46.635766],[-23.5421216,-46.635761],[-23.5419728,-46.6356881],[-23.5419707,-46.6356931]],"base":15.54,"top":156.98,"wall":"#d4c7a6","roofColor":"#d4c7a6","windows":"none"},
+    {"outline":[[-23.5420866,-46.6354307],[-23.5421151,-46.6353615],[-23.5421057,-46.6353569],[-23.5420772,-46.6354261]],"base":15.54,"top":168.9,"wall":"#c0a878","roofColor":"#c0a878","windows":"none"},
+    {"outline":[[-23.5420871,-46.6354035],[-23.5420967,-46.63538],[-23.5420952,-46.6353792],[-23.5420855,-46.6354027]],"base":15.54,"top":163.58,"wall":"#686765","roofColor":"#686765","windows":"bands"},
+    {"outline":[[-23.5423276,-46.6351507],[-23.5423353,-46.635132],[-23.5423126,-46.6351209],[-23.5423049,-46.6351396]],"base":150,"top":152.87,"wall":"#8fb2bf","roofColor":"#8fb2bf","windows":"glass"},
+    {"outline":[[-23.5423435,-46.635264],[-23.5423537,-46.6352392],[-23.5423366,-46.6352308],[-23.5423264,-46.6352556]],"base":150,"top":152.87,"wall":"#8fb2bf","roofColor":"#8fb2bf","windows":"glass"},
+    {"outline":[[-23.5420973,-46.6357735],[-23.542105,-46.6357548],[-23.5420823,-46.6357437],[-23.5420746,-46.6357623]],"base":150,"top":152.87,"wall":"#8fb2bf","roofColor":"#8fb2bf","windows":"glass"},
+    {"outline":[[-23.5420031,-46.6357273],[-23.5420108,-46.6357086],[-23.5419881,-46.6356975],[-23.5419804,-46.6357162]],"base":150,"top":152.87,"wall":"#8fb2bf","roofColor":"#8fb2bf","windows":"glass"},
+    {"outline":[[-23.5421654,-46.6355927],[-23.5422784,-46.6353183],[-23.5421722,-46.6352662],[-23.5420592,-46.6355406]],"base":156.72,"top":168.75,"wall":"#574f47","roofColor":"#827970","windows":"bands"},
+    {"outline":[[-23.5421587,-46.6355475],[-23.5422431,-46.6353429],[-23.5421788,-46.6353114],[-23.5420945,-46.635516]],"base":168.75,"top":170,"wall":"#8d8271","roofColor":"#8d8271","windows":"none"}
+  ]
+}

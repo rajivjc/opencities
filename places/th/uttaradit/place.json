@@ -1,0 +1,148 @@
+{
+  "id": "th/uttaradit",
+  "name": "Uttaradit",
+  "region": "Uttaradit Province",
+  "country": "Thailand",
+  "names": {
+    "zh": {
+      "name": "程逸",
+      "region": "程逸府"
+    },
+    "fr": {
+      "name": "Uttaradit",
+      "region": "Uttaradit"
+    },
+    "ja": {
+      "name": "ウッタラディット",
+      "region": "ウッタラディット県"
+    },
+    "ru": {
+      "name": "Уттарадит",
+      "region": "Уттарадит"
+    },
+    "th": {
+      "name": "อุตรดิตถ์",
+      "region": "จังหวัดอุตรดิตถ์"
+    }
+  },
+  "kind": "city",
+  "center": [
+    17.624,
+    100.0705
+  ],
+  "reach": 4400,
+  "population": 36313,
+  "populationSource": "https://www.openstreetmap.org/node/114123970",
+  "qualifies": "Uttaradit has about 36,313 people.",
+  "osm": "node/114123970",
+  "wikidata": "Q1359241",
+  "style": "chiang-mai",
+  "maintainers": [
+    "MrBigleg"
+  ],
+  "photos": null,
+  "counts": {
+    "mapped": 1531,
+    "drawn": 1531,
+    "recorded": 1395,
+    "floors": 5,
+    "guessed": 131,
+    "sections": 63,
+    "bridges": 5,
+    "trees": 5696,
+    "mappedTrees": 9,
+    "joined": 40506,
+    "blocks": 24711
+  },
+  "relief": 30,
+  "built": "2026-12-26",
+  "added": "2026-12-26",
+  "view": {
+    "at": [
+      17.60012,
+      100.05552
+    ],
+    "facing": 310,
+    "distance": 105,
+    "rise": 0.34,
+    "lookUp": 8
+  },
+  "walk": {
+    "at": [
+      17.59997,
+      100.05489
+    ],
+    "facing": 80,
+    "rise": -0.12
+  },
+  "landmarks": [
+    {
+      "id": "n8500444881",
+      "name": "Phraya Phichai Dap Hak Monument"
+    },
+    {
+      "id": "w1521912982",
+      "name": "Wat Phra Borommathat Thung Yang",
+      "wikidata": "Q13020757",
+      "names": {
+        "th": "วัดพระบรมธาตุทุ่งยั้ง"
+      }
+    },
+    {
+      "id": "w1521913010",
+      "name": "Wat Phra Thaen Sila At",
+      "wikidata": "Q13020786",
+      "names": {
+        "de": "Wat Phra Thaen Sila At",
+        "th": "วัดพระแท่นศิลาอาสน์"
+      }
+    },
+    {
+      "id": "w532181974",
+      "name": "Wat Tha Thanon",
+      "wikidata": "Q13020695",
+      "names": {
+        "th": "วัดท่าถนน"
+      }
+    },
+    {
+      "id": "n9450495778",
+      "name": "Laplae City Gate"
+    }
+  ],
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights"
+    },
+    {
+      "name": "Overture Maps Foundation, from Microsoft Global ML Building Footprints and Google Open Buildings",
+      "license": "ODbL-1.0 (Microsoft); CC BY 4.0, also offered under ODbL-1.0 (Google)",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "used": "Houses that OpenStreetMap doesn't have"
+    },
+    {
+      "name": "Overture Maps Foundation, from OpenStreetMap",
+      "license": "ODbL-1.0",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "used": "Which main roads are one-way"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal (2023)",
+      "license": "CC BY 4.0, also offered under ODbL-1.0",
+      "url": "https://sites.research.google/gr/open-buildings/temporal/",
+      "used": "Heights that nobody recorded"
+    }
+  ],
+  "private": [
+    "w422153665"
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "id": "w551173567",
+  "name": "Sanibel Public Library",
+  "by": "unbowedgod",
+  "facts": {
+    "height": {
+      "value": 12.4,
+      "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_A_2018_LAS_2019/ept.json",
+      "checked": "2026-12-27"
+    }
+  },
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/way/551173567/full.json",
+    "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_A_2018_LAS_2019/ept.json",
+    "https://sanlib.org/wp-content/plugins/spld-explore/assets/img/spl-explore-entrance.jpg"
+  ],
+  "notes": "USGS 2018 returns show a U around the courtyard, long ridges near 10.7 m and an east hip peaking 12.4 m above local ground. Higher scattered points in the courtyard are foliage. The entrance photo informs the pale metal roof, glazed lobby and columns. Hip intersections, glazing and the two southern bays are simplified.",
+  "sections": [
+    {
+      "outline": [
+        [
+          26.4407612,
+          -82.0731153
+        ],
+        [
+          26.4407883,
+          -82.0728825
+        ],
+        [
+          26.441176,
+          -82.0729387
+        ],
+        [
+          26.441149,
+          -82.0731715
+        ]
+      ],
+      "top": 10.78,
+      "roof": "pointed",
+      "roofHeight": 4.65,
+      "wall": "#e3e1d7",
+      "roofColor": "#c5ced1",
+      "windows": "separate"
+    },
+    {
+      "outline": [
+        [
+          26.4409452,
+          -82.0731401
+        ],
+        [
+          26.4410342,
+          -82.0723742
+        ],
+        [
+          26.4412407,
+          -82.0724042
+        ],
+        [
+          26.4411516,
+          -82.0731701
+        ]
+      ],
+      "top": 10.76,
+      "roof": "pointed",
+      "roofHeight": 4.68,
+      "wall": "#e3e1d7",
+      "roofColor": "#cbd2d3",
+      "windows": "separate"
+    },
+    {
+      "outline": [
+        [
+          26.4408184,
+          -82.0725845
+        ],
+        [
+          26.4408464,
+          -82.0723435
+        ],
+        [
+          26.4412369,
+          -82.0724002
+        ],
+        [
+          26.4412089,
+          -82.0726412
+        ]
+      ],
+      "top": 10.82,
+      "roof": "pointed",
+      "roofHeight": 4.76,
+      "wall": "#e3e1d7",
+      "roofColor": "#c5ced1",
+      "windows": "separate"
+    },
+    {
+      "outline": [
+        [
+          26.4409208,
+          -82.0726803
+        ],
+        [
+          26.4409578,
+          -82.072362
+        ],
+        [
+          26.4412381,
+          -82.0724027
+        ],
+        [
+          26.4412011,
+          -82.072721
+        ]
+      ],
+      "top": 12.4,
+      "roof": "pointed",
+      "roofHeight": 6.39,
+      "wall": "#e3e1d7",
+      "roofColor": "#c5ced1",
+      "windows": "separate"
+    },
+    {
+      "outline": [
+        [
+          26.4407403,
+          -82.073045
+        ],
+        [
+          26.4407518,
+          -82.0729462
+        ],
+        [
+          26.4408436,
+          -82.0729595
+        ],
+        [
+          26.4408321,
+          -82.0730583
+        ]
+      ],
+      "top": 8.03,
+      "roof": "gable",
+      "roofHeight": 2.01,
+      "wall": "#e3e1d7",
+      "roofColor": "#c5ced1",
+      "windows": "none",
+      "ridge": "long"
+    },
+    {
+      "outline": [
+        [
+          26.4407973,
+          -82.0725114
+        ],
+        [
+          26.44081,
+          -82.0724022
+        ],
+        [
+          26.4409037,
+          -82.0724158
+        ],
+        [
+          26.440891,
+          -82.072525
+        ]
+      ],
+      "top": 8.03,
+      "roof": "gable",
+      "roofHeight": 2.01,
+      "wall": "#e3e1d7",
+      "roofColor": "#c5ced1",
+      "windows": "none",
+      "ridge": "short"
+    },
+    {
+      "outline": [
+        [
+          26.4409261,
+          -82.0726837
+        ],
+        [
+          26.4409265,
+          -82.0726796
+        ],
+        [
+          26.4409951,
+          -82.0726896
+        ],
+        [
+          26.4409947,
+          -82.0726937
+        ]
+      ],
+      "top": 5.87,
+      "wall": "#4b6967",
+      "roofColor": "#c5ced1",
+      "windows": "glass"
+    },
+    {
+      "outline": [
+        [
+          26.4409269,
+          -82.0726821
+        ],
+        [
+          26.440929,
+          -82.0726835
+        ],
+        [
+          26.4409297,
+          -82.0726862
+        ],
+        [
+          26.4409284,
+          -82.0726886
+        ],
+        [
+          26.440926,
+          -82.0726893
+        ],
+        [
+          26.4409239,
+          -82.0726879
+        ],
+        [
+          26.4409233,
+          -82.0726852
+        ],
+        [
+          26.4409245,
+          -82.0726828
+        ]
+      ],
+      "top": 5.94,
+      "wall": "#eeeae1",
+      "roofColor": "#c5ced1",
+      "windows": "none"
+    },
+    {
+      "outline": [
+        [
+          26.4409878,
+          -82.0726909
+        ],
+        [
+          26.44099,
+          -82.0726923
+        ],
+        [
+          26.4409906,
+          -82.072695
+        ],
+        [
+          26.4409894,
+          -82.0726974
+        ],
+        [
+          26.440987,
+          -82.0726981
+        ],
+        [
+          26.4409848,
+          -82.0726967
+        ],
+        [
+          26.4409842,
+          -82.0726941
+        ],
+        [
+          26.4409854,
+          -82.0726917
+        ]
+      ],
+      "top": 5.94,
+      "wall": "#eeeae1",
+      "roofColor": "#c5ced1",
+      "windows": "none"
+    }
+  ]
+}

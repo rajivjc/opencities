@@ -1,0 +1,1487 @@
+{
+  "w32451494": {
+    "name": "John and Mable Ringling Museum of Art",
+    "use": "museum",
+    "website": "https://www.ringling.org/museum-art",
+    "wikidata": "Q612530"
+  },
+  "w32451731": {
+    "name": "Ca’ d’Zan (Ringling House)",
+    "use": "museum",
+    "website": "https://www.ringling.org/ca-dzan",
+    "wikidata": "Q5202299"
+  },
+  "w39591069": {
+    "name": "Jane Bancroft Cook Library",
+    "use": "library",
+    "website": "https://www.ncf.edu/library/"
+  },
+  "w39683866": {
+    "name": "Asolo Repertory Theatre",
+    "use": "theatre",
+    "website": "https://www.asolorep.org/",
+    "wikidata": "Q4807581"
+  },
+  "w40022514": {
+    "name": "R. V. Heiser Natural Sciences Complex",
+    "use": "college"
+  },
+  "w40022517": {
+    "name": "Palmer Building A",
+    "use": "college"
+  },
+  "w40022518": {
+    "name": "Palmer Building B",
+    "use": "college"
+  },
+  "w40022519": {
+    "name": "Palmer Building E",
+    "use": "college"
+  },
+  "w40022520": {
+    "name": "Palmer Building D",
+    "use": "college"
+  },
+  "w40022523": {
+    "name": "Palmer Building C",
+    "use": "college"
+  },
+  "w40144882": {
+    "name": "Harry Sudakoff Center",
+    "use": "college"
+  },
+  "w40144883": {
+    "name": "Hamilton Classrooms",
+    "use": "college"
+  },
+  "w40144884": {
+    "name": "Hamilton Center",
+    "use": "cafe"
+  },
+  "w40144890": {
+    "name": "Counseling and Wellness Center"
+  },
+  "w40632476": {
+    "name": "The Keating Center"
+  },
+  "w40632477": {
+    "name": "New College of Florida Police Department",
+    "use": "police"
+  },
+  "w49011983": {
+    "name": "Dallas and Elizabeth Dort Residence Hall",
+    "use": "dormitory"
+  },
+  "w49454358": {
+    "name": "Ann and Alfred Goldstein Residence Hall",
+    "use": "dormitory"
+  },
+  "w50090699": {
+    "name": "Rhoda and Jack Pritzker Marine Biology Research Center"
+  },
+  "w52393114": {
+    "name": "Division of Social Sciences"
+  },
+  "w52393116": {
+    "name": "Rhoda Pritzker Residence Hall",
+    "use": "dormitory"
+  },
+  "w52393119": {
+    "name": "Lee and Bob Peterson Residence Hall"
+  },
+  "w52393120": {
+    "name": "V"
+  },
+  "w52393121": {
+    "name": "Ulla R. Searing Residence Hall"
+  },
+  "w52393122": {
+    "name": "Y",
+    "use": "college"
+  },
+  "w52582480": {
+    "name": "Public Archeology Laboratory"
+  },
+  "w52582481": {
+    "name": "Four Winds Cafe",
+    "use": "cafe",
+    "website": "https://www.ncf.edu/fourwinds"
+  },
+  "w52582485": {
+    "name": "Ball Anthropology Laboratory"
+  },
+  "w67210046": {
+    "name": "New Academic Building",
+    "use": "college"
+  },
+  "w67219037": {
+    "name": "Johnson-Blalock Education Center"
+  },
+  "w67256679": {
+    "name": "Shell"
+  },
+  "w67256680": {
+    "name": "Circus Museum - Tibbals Learning Center",
+    "use": "museum",
+    "website": "https://www.ringling.org/visit/venues/circus-museum/"
+  },
+  "w83376863": {
+    "name": "Cook Hall"
+  },
+  "w83376871": {
+    "name": "College Hall"
+  },
+  "w140459999": {
+    "name": "Sarasota County Justice Center",
+    "use": "government"
+  },
+  "w140464902": {
+    "name": "Rivo at Ringling",
+    "height": 52.8,
+    "use": "apartments"
+  },
+  "w140464903": {
+    "name": "Truist Bank",
+    "use": "office"
+  },
+  "w140464915": {
+    "name": "Orange Blossom Tower",
+    "height": 37.2,
+    "use": "apartments",
+    "wikidata": "Q4744562"
+  },
+  "w140464916": {
+    "name": "Dolphin Towers",
+    "height": 54.8,
+    "architect": "Sage Corporation",
+    "use": "apartments"
+  },
+  "w140464921": {
+    "name": "Wells Fargo",
+    "use": "office"
+  },
+  "w140464925": {
+    "name": "Whole Foods Market",
+    "use": "retail",
+    "website": "https://www.wholefoodsmarket.com/stores/sarasota"
+  },
+  "w140464927": {
+    "name": "Plaza at Five Points",
+    "height": 54.8,
+    "use": "apartments"
+  },
+  "w140464930": {
+    "name": "Spector Building",
+    "height": 32.9,
+    "architect": "Donald M. Lawson",
+    "use": "office"
+  },
+  "w140464933": {
+    "name": "One Hundred Central",
+    "height": 40.2,
+    "architect": "Beame Architectural Partnership",
+    "use": "apartments"
+  },
+  "w140464939": {
+    "name": "Gulfstream Towers",
+    "height": 36.5,
+    "architect": "Seibert Architects",
+    "use": "apartments"
+  },
+  "w140465681": {
+    "name": "Ellis Building",
+    "height": 47.5,
+    "use": "office"
+  },
+  "w140465687": {
+    "name": "Corona Cigar Company",
+    "height": 7.4
+  },
+  "w140465690": {
+    "name": "First Baptist Church",
+    "use": "place_of_worship"
+  },
+  "w140465694": {
+    "name": "Sarasota City Hall",
+    "use": "townhall"
+  },
+  "w140576802": {
+    "name": "Sarabande",
+    "height": 62.2,
+    "architect": "James E. Toth Architecture",
+    "use": "apartments"
+  },
+  "w140576804": {
+    "name": "Regency House",
+    "height": 40.2,
+    "architect": "Curts Gaines Hall Jones Architects",
+    "use": "apartments"
+  },
+  "w140576810": {
+    "name": "The Essex House",
+    "height": 40.2,
+    "use": "apartments"
+  },
+  "w140579299": {
+    "name": "Burns Court Cinema",
+    "use": "cinema"
+  },
+  "w140579984": {
+    "name": "Hotel Indigo Sarasota",
+    "height": 14.6,
+    "use": "hotel"
+  },
+  "w140579987": {
+    "name": "The Alinari",
+    "height": 61.8,
+    "use": "condominium"
+  },
+  "w140579991": {
+    "name": "The Renaissance",
+    "height": 58.5,
+    "use": "apartments"
+  },
+  "w141309233": {
+    "name": "Palm Avenue Parking Garage",
+    "height": 17.6,
+    "use": "parking"
+  },
+  "w142122718": {
+    "name": "ofKors Bakery",
+    "use": "retail",
+    "website": "https://ofkorsbakery.com/"
+  },
+  "w142122719": {
+    "name": "One Sarasota Tower",
+    "height": 43,
+    "architect": "Design Arts Group",
+    "use": "office"
+  },
+  "w142122723": {
+    "name": "Marina Tower",
+    "height": 54.8,
+    "use": "apartments"
+  },
+  "w142122724": {
+    "name": "Sarasota Opera House",
+    "use": "retail",
+    "wikidata": "Q5820035"
+  },
+  "w142122952": {
+    "name": "Frances Carlton Apartments",
+    "height": 10.7,
+    "architect": "Francis James and Alex Browning",
+    "use": "apartments",
+    "wikidata": "Q5478483"
+  },
+  "w142124549": {
+    "name": "The Schimberg Group",
+    "use": "office"
+  },
+  "w142673312": {
+    "name": "Northern Trust Plaza",
+    "height": 40.2,
+    "use": "office"
+  },
+  "w142673321": {
+    "name": "Ringling Square",
+    "height": 18.3,
+    "use": "office"
+  },
+  "w142673326": {
+    "name": "The Mark",
+    "height": 43.8,
+    "architect": "Hoyt Architects",
+    "use": "apartments"
+  },
+  "w142673330": {
+    "name": "Federal Building",
+    "height": 7.3,
+    "use": "office"
+  },
+  "w142673335": {
+    "name": "Aviance Capital",
+    "use": "office"
+  },
+  "w142673347": {
+    "name": "Hotel Ranola",
+    "use": "hotel"
+  },
+  "w142673357": {
+    "name": "Sarasota Post Office",
+    "use": "post_office",
+    "website": "https://tools.usps.com/locations/details/1582778"
+  },
+  "w156813144": {
+    "name": "Publix",
+    "use": "retail",
+    "website": "https://www.publix.com/locations/1372"
+  },
+  "w156813145": {
+    "name": "Selby Public Library",
+    "use": "library",
+    "website": "https://www.sarasotacountylibraries.org/"
+  },
+  "w163595935": {
+    "name": "The Desota",
+    "height": 36.5,
+    "architect": "Hoyt Architects",
+    "use": "apartments"
+  },
+  "w172229067": {
+    "name": "Hyatt Regency",
+    "height": 39,
+    "use": "hotel",
+    "website": "https://www.hyatt.com/en-us/hotel/florida/hyatt-regency-sarasota/srqss"
+  },
+  "w172229068": {
+    "name": "Van Wezel Performing Arts Hall",
+    "use": "theatre",
+    "website": "https://www.vanwezel.org/",
+    "wikidata": "Q7913767"
+  },
+  "w172230232": {
+    "name": "Art Center Sarasota",
+    "use": "gallery"
+  },
+  "w172230233": {
+    "name": "Historical Exhibits & Education Center",
+    "use": "museum",
+    "wikidata": "Q54322510"
+  },
+  "w172230234": {
+    "name": "Sarasota Municipal Auditorium",
+    "year": "1938",
+    "use": "community_centre",
+    "website": "http://srqauditorium.com/",
+    "wikidata": "Q14686251"
+  },
+  "w172594175": {
+    "name": "Taco Bell",
+    "use": "commercial",
+    "website": "https://locations.tacobell.com/fl/sarasota/855-south-tamiami-trail.html"
+  },
+  "w172594176": {
+    "name": "Americas Best Value Inn",
+    "use": "hotel"
+  },
+  "w172712440": {
+    "name": "Boathouse Restaurant",
+    "use": "restaurant"
+  },
+  "w172783953": {
+    "name": "Aerus",
+    "use": "retail"
+  },
+  "w172783967": {
+    "name": "The Little Salon",
+    "use": "retail"
+  },
+  "w172783973": {
+    "name": "Toasted Mango Cafe",
+    "use": "retail"
+  },
+  "w184696426": {
+    "name": "Circus Museum & Store",
+    "use": "museum"
+  },
+  "w184696427": {
+    "name": "Banyan Garden Bistro",
+    "use": "restaurant"
+  },
+  "w189875971": {
+    "name": "Historic Asolo Theater",
+    "use": "theatre"
+  },
+  "w189875974": {
+    "name": "Museum Store and Cafe"
+  },
+  "w189875976": {
+    "name": "Ulla R. & Arthur F. Searing Wing",
+    "use": "museum"
+  },
+  "w189891058": {
+    "name": "Days Inn",
+    "use": "motel",
+    "website": "https://www.wyndhamhotels.com/days-inn/sarasota-florida/days-inn-sarasota-bay/overview"
+  },
+  "w189891059": {
+    "name": "Payne Mansion",
+    "height": 7.4,
+    "use": "public"
+  },
+  "w189891060": {
+    "name": "Tropical Conservatory",
+    "use": "public"
+  },
+  "w244456049": {
+    "name": "Walgreens",
+    "website": "https://www.walgreens.com/locator/walgreens-3535+n+tamiami+trl-sarasota-fl-34234/id=6156"
+  },
+  "w244456050": {
+    "name": "CVS Pharmacy",
+    "website": "https://www.cvs.com/store-locator/sarasota-fl-pharmacies/3709-n-tamiami-trl-sarasota-fl-34234/storeid=368"
+  },
+  "w244456052": {
+    "name": "Knights Inn",
+    "use": "motel"
+  },
+  "w264965373": {
+    "use": "stadium",
+    "wikidata": "Q3047203"
+  },
+  "w265067788": {
+    "name": "Baltimore Orioles Offices",
+    "use": "yes"
+  },
+  "w296765711": {
+    "name": "Hampton Inn & Suites",
+    "use": "hotel",
+    "website": "https://www.hilton.com/en/hotels/srqathx-hampton-suites-sarasota-bradenton-airport/"
+  },
+  "w308005832": {
+    "name": "Bank of America",
+    "use": "bank",
+    "website": "https://locators.bankofamerica.com/fl/sarasota/financial-centers-sarasota-11501.html"
+  },
+  "w308005833": {
+    "name": "Starbucks",
+    "use": "retail",
+    "website": "https://www.starbucks.com/store-locator/store/15825/midtown-plaza-1375-south-tamiami-trail-sarasota-fl-342392210-us"
+  },
+  "w308005834": {
+    "name": "McDonald's",
+    "use": "retail",
+    "website": "https://www.mcdonalds.com/us/en-us/location/5983.html"
+  },
+  "w308005836": {
+    "name": "Mobil Mart"
+  },
+  "w308005837": {
+    "name": "Walgreens",
+    "use": "pharmacy"
+  },
+  "w308005840": {
+    "name": "CVS Pharmacy",
+    "website": "https://www.cvs.com/store-locator/sarasota-fl-pharmacies/2773-fruitville-rd-sarasota-fl-34237/storeid=312"
+  },
+  "w308005841": {
+    "name": "Texaco",
+    "use": "fuel"
+  },
+  "w308005848": {
+    "name": "AutoZone",
+    "website": "https://www.autozone.com/locations/fl/sarasota/3313-17th-st.html"
+  },
+  "w308005849": {
+    "name": "Walgreens",
+    "use": "pharmacy"
+  },
+  "w308005852": {
+    "name": "IberiaBank - 17th Street",
+    "use": "bank"
+  },
+  "w308005853": {
+    "name": "BP",
+    "use": "fuel"
+  },
+  "w308005854": {
+    "name": "Advance Auto Parts",
+    "website": "https://stores.advanceautoparts.com/fl/sarasota/2035-n-washington-blvd"
+  },
+  "w308005855": {
+    "name": "Family Dollar"
+  },
+  "w308005856": {
+    "name": "AutoZone",
+    "website": "https://www.autozone.com/locations/fl/sarasota/2134-n-washington-blvd.html"
+  },
+  "w308005859": {
+    "name": "McDonald's",
+    "use": "fast_food",
+    "website": "https://www.mcdonalds.com/us/en-us/location/13787.html"
+  },
+  "w323149041": {
+    "name": "Fruitville Walk-In Urgent Care",
+    "website": "https://www.fruitvillewalkinurgentcare.com/"
+  },
+  "w323149044": {
+    "name": "Robarts Arena",
+    "use": "community_centre"
+  },
+  "w324898133": {
+    "name": "Truist",
+    "use": "commercial"
+  },
+  "w324898135": {
+    "name": "Sarasota Ford",
+    "use": "commercial"
+  },
+  "w324898136": {
+    "name": "Walgreens",
+    "use": "commercial"
+  },
+  "w324898137": {
+    "name": "Sailor Circus Arena",
+    "use": "theatre"
+  },
+  "w324898143": {
+    "name": "P.F. Chang's",
+    "use": "commercial"
+  },
+  "w388337451": {
+    "name": "JDub's Brewing Company"
+  },
+  "w388338130": {
+    "name": "Sarasota Electronics"
+  },
+  "w397015316": {
+    "name": "Sarasota Bay Club North Bldg",
+    "use": "residential"
+  },
+  "w397015371": {
+    "name": "Sarasota Bay Club South Bldg",
+    "use": "residential"
+  },
+  "w402891639": {
+    "name": "Hyatt Place",
+    "use": "hotel",
+    "website": "https://www.hyatt.com/en-us/hotel/florida/hyatt-place-sarasota-bradenton-airport/srqza"
+  },
+  "w402891640": {
+    "name": "Courtyard Sarasota Bradenton Airport",
+    "use": "hotel",
+    "website": "https://www.marriott.com/srqcy"
+  },
+  "w444838203": {
+    "name": "North Sarasota Public Library",
+    "use": "library",
+    "website": "https://www.sarasotacountylibraries.org/about-us/hours-and-locations"
+  },
+  "w449763552": {
+    "name": "Cirque St Armands Beachside",
+    "height": 25.6,
+    "use": "hotel",
+    "website": "https://www.opalcollection.com/cirque-st-armands"
+  },
+  "w449794394": {
+    "name": "The Resort at Longboat Key Club",
+    "use": "hotel",
+    "website": "https://www.longboatkeyclub.com/"
+  },
+  "w458338911": {
+    "name": "The Savoy on Palm",
+    "height": 40.2,
+    "architect": "Curts Gaines Hall Jones Architects",
+    "use": "apartments"
+  },
+  "w458338924": {
+    "name": "Architecture Sarasota",
+    "architect": "Joe Farrell and William Rupp",
+    "use": "commercial",
+    "website": "https://architecturesarasota.org"
+  },
+  "w458338995": {
+    "name": "530 Burns Gallery",
+    "use": "gallery"
+  },
+  "w458339068": {
+    "name": "The Bullet Hole",
+    "height": 4,
+    "use": "commercial"
+  },
+  "w458344979": {
+    "use": "carport"
+  },
+  "w458345051": {
+    "name": "Sandcastle",
+    "use": "hotel"
+  },
+  "w458345364": {
+    "name": "Mote Marine Laboratory & Aquarium",
+    "use": "aquarium",
+    "website": "https://mote.org/",
+    "wikidata": "Q6917159"
+  },
+  "w458345392": {
+    "height": 7.4,
+    "architect": "Paul Rudolph",
+    "use": "house"
+  },
+  "w458345473": {
+    "name": "Lido Beach Resort",
+    "use": "commercial"
+  },
+  "w458345570": {
+    "name": "Lido Regency",
+    "height": 47.5,
+    "use": "apartments"
+  },
+  "w458529222": {
+    "name": "Gateway Bank",
+    "use": "commercial"
+  },
+  "w458529258": {
+    "name": "Selby House",
+    "height": 7.4,
+    "use": "public"
+  },
+  "w458529312": {
+    "name": "Carriage House",
+    "height": 4,
+    "use": "public"
+  },
+  "w458529343": {
+    "name": "Shelby Gardens Welcome Center",
+    "use": "public"
+  },
+  "w458529352": {
+    "name": "Michael's on the Bay at Selby Gardens",
+    "use": "public"
+  },
+  "w479372420": {
+    "name": "Chickee Hut"
+  },
+  "w479372425": {
+    "name": "Bonseigneur House"
+  },
+  "w490231362": {
+    "name": "South Parking Garage",
+    "use": "parking"
+  },
+  "w548228945": {
+    "name": "Sarasota Lanes"
+  },
+  "w548228946": {
+    "name": "State Street Parking Garage",
+    "height": 14.2,
+    "use": "parking"
+  },
+  "w568390710": {
+    "name": "Doctors Garden",
+    "height": 7.4
+  },
+  "w573276233": {
+    "name": "New College Fitness Center"
+  },
+  "w573276619": {
+    "name": "New College Bike Shop"
+  },
+  "w681145593": {
+    "name": "Bank of America",
+    "use": "bank"
+  },
+  "w681145594": {
+    "name": "Chase",
+    "use": "bank",
+    "website": "https://locator.chase.com/fl/sarasota/1836-fruitville-rd"
+  },
+  "w755037757": {
+    "name": "Regal Hollywood 11",
+    "use": "cinema",
+    "website": "https://www.regmovies.com/theatres/regal-hollywood-sarasota/0467",
+    "wikidata": "Q42422853"
+  },
+  "w764414123": {
+    "name": "Embassy Suites by Hilton Sarasota",
+    "height": 65.8,
+    "architect": "Parker Walter Group",
+    "use": "hotel",
+    "website": "https://www.hilton.com/en/hotels/srqeses-embassy-suites-sarasota/"
+  },
+  "w764414124": {
+    "name": "The Sarasota Modern, a tribute Portfolio Hotel",
+    "height": 18.3,
+    "use": "hotel",
+    "website": "https://www.marriott.com/hotels/travel/srqtx-the-sarasota-modern-a-tribute-portfolio-hotel/"
+  },
+  "w764414125": {
+    "name": "CitySide",
+    "height": 14.6,
+    "use": "apartments"
+  },
+  "w764414126": {
+    "name": "McCown Towers I",
+    "height": 40.2,
+    "use": "apartments"
+  },
+  "w766456242": {
+    "name": "The Jewel",
+    "height": 68.7,
+    "architect": "Hoyt Architects"
+  },
+  "w766456243": {
+    "name": "Art Ovation Hotel, Autograph Collection",
+    "height": 21.9,
+    "use": "hotel",
+    "website": "https://www.artovationhotel.com/"
+  },
+  "w767356009": {
+    "name": "Saint Martha’s Catholic Church",
+    "use": "church",
+    "website": "https://www.stmartha.org/"
+  },
+  "w810906234": {
+    "name": "Bold Lofts",
+    "height": 18.3
+  },
+  "w831865835": {
+    "name": "Lawrence Point B",
+    "height": 21.9
+  },
+  "w831865836": {
+    "name": "Lawrence Point A",
+    "height": 21.9
+  },
+  "w831865837": {
+    "name": "Lawrence Point C",
+    "height": 21.9
+  },
+  "w831865838": {
+    "name": "Le Chateau",
+    "height": 25.6
+  },
+  "w832655293": {
+    "name": "Marina Way",
+    "height": 21.9,
+    "use": "residential"
+  },
+  "w832655295": {
+    "name": "Bay Point",
+    "height": 25.1,
+    "use": "apartments"
+  },
+  "w832655299": {
+    "name": "Aqua",
+    "height": 36.5
+  },
+  "w832758323": {
+    "name": "Mothers Helping Mothers",
+    "use": "social_facility"
+  },
+  "w835105920": {
+    "name": "Appleby Building",
+    "wikidata": "Q4781303"
+  },
+  "w835105921": {
+    "name": "Hood Building",
+    "height": 7.4
+  },
+  "w849062048": {
+    "name": "7-Eleven"
+  },
+  "w857926461": {
+    "name": "Palm Towers",
+    "height": 25.6
+  },
+  "w865199874": {
+    "name": "Heron House",
+    "use": "social_facility"
+  },
+  "w871547109": {
+    "name": "Chipotle",
+    "use": "fast_food",
+    "website": "https://locations.chipotle.com/fl/sarasota/1707-s-tamiami-trl"
+  },
+  "w871547110": {
+    "name": "Medical Arts Building",
+    "use": "hospital"
+  },
+  "w871547127": {
+    "name": "Community Specialty Clinic"
+  },
+  "w871547128": {
+    "name": "Bayside Center for Behavioral Health",
+    "use": "hospital",
+    "website": "https://www.smh.com/Home/Services/Bayside-Center-for-Behavioral-Health"
+  },
+  "w871547131": {
+    "name": "North Parking Garage",
+    "use": "parking"
+  },
+  "w871547132": {
+    "name": "Wendy's",
+    "use": "fast_food",
+    "website": "https://locations.wendys.com/united-states/fl/sarasota/1601-s-tamiami-trail"
+  },
+  "w887037662": {
+    "name": "Sarasota Art Museum",
+    "use": "museum",
+    "website": "https://www.sarasotaartmuseum.org/"
+  },
+  "w887037672": {
+    "name": "Sarasota Art Museum",
+    "use": "museum",
+    "website": "https://www.sarasotaartmuseum.org/"
+  },
+  "w887351967": {
+    "name": "ing Tsung and Wei Fong Chao Center for Asian Art",
+    "height": 10.8,
+    "architect": "Machado Silvetti"
+  },
+  "w888188818": {
+    "name": "McCown Towers II",
+    "height": 18.3,
+    "use": "apartments"
+  },
+  "w888243013": {
+    "name": "Echelon on Palm",
+    "height": 71.8,
+    "architect": "MHK Architecture & Planning",
+    "use": "apartments"
+  },
+  "w888512631": {
+    "name": "One Watergate",
+    "height": 54.4
+  },
+  "w888514083": {
+    "name": "Sansara",
+    "height": 36.5,
+    "architect": "Hoyt Architects",
+    "use": "apartments"
+  },
+  "w891686104": {
+    "name": "Paramo Café & Restaurant",
+    "use": "restaurant"
+  },
+  "w891686105": {
+    "name": "DutchCrafters Amish Furniture",
+    "website": "https://www.dutchcrafters.com/"
+  },
+  "w891686108": {
+    "name": "VCA Lockwood Ridge Animal Hospital",
+    "use": "veterinary",
+    "website": "https://vcahospitals.com/lockwood-ridge"
+  },
+  "w891686109": {
+    "name": "Koala Early Education Center",
+    "use": "childcare",
+    "website": "https://www.koalaeec.com"
+  },
+  "w891949915": {
+    "name": "The Vue Condominiums",
+    "height": 64.5,
+    "architect": "Nichols Brosch Wurst Wolfe & Associates",
+    "use": "residential"
+  },
+  "w891949917": {
+    "name": "Sunset Towers",
+    "height": 35.8,
+    "use": "residential"
+  },
+  "w891949919": {
+    "name": "La Bellasara Condo Associates",
+    "height": 32.2
+  },
+  "w891949936": {
+    "name": "Golden Bay",
+    "height": 25.3,
+    "use": "residential"
+  },
+  "w891949937": {
+    "name": "Harbor View",
+    "height": 21.5,
+    "use": "residential"
+  },
+  "w894015539": {
+    "name": "Phoenix Lodge No. 346",
+    "use": "social_centre"
+  },
+  "w894015541": {
+    "name": "VFW Post",
+    "use": "social_centre"
+  },
+  "w894015548": {
+    "name": "Miller & Company CPAs: Tax Accountants",
+    "use": "accountant",
+    "website": "https://www.cpafirmnyc.com/accounting-firm-sarasota-fl"
+  },
+  "w894015552": {
+    "name": "Florida National Guard"
+  },
+  "w894015553": {
+    "name": "Lee Wetherington Boys & Girls Club",
+    "use": "social_facility",
+    "website": "https://bgcsdc.org/our-clubs/lee-wetherington-club"
+  },
+  "w894015557": {
+    "name": "Bank of America",
+    "use": "bank",
+    "website": "https://locators.bankofamerica.com/fl/sarasota/financial-centers-sarasota-8170.html"
+  },
+  "w894015564": {
+    "name": "Girl's Inc of Sarasota County",
+    "use": "association",
+    "website": "https://girlsincsrq.org"
+  },
+  "w894022175": {
+    "name": "Misch Implant & Aesthetic Dentistry",
+    "use": "dentist",
+    "website": "https://drmisch.com"
+  },
+  "w894022176": {
+    "name": "Chateau Dental",
+    "use": "dentist",
+    "website": "https://dentist-sarasota.com/"
+  },
+  "w906188253": {
+    "name": "Sarasota County Jail",
+    "use": "prison"
+  },
+  "w912628651": {
+    "name": "The Gator Club",
+    "website": "https://www.gatorcreekgc.org/"
+  },
+  "w914861789": {
+    "name": "Boys & Girls Club",
+    "use": "social_facility"
+  },
+  "w914861827": {
+    "name": "Ross Neighborhood Center",
+    "height": 4
+  },
+  "w915598501": {
+    "name": "Express Grocery"
+  },
+  "w915598502": {
+    "name": "Dream Girl Beauty Supply"
+  },
+  "w915598503": {
+    "name": "Chandlers Funeral Home"
+  },
+  "w915609121": {
+    "name": "Mt Calvary Baptist Church",
+    "use": "place_of_worship"
+  },
+  "w915616778": {
+    "name": "Booker Visual & Performing Arts Center",
+    "use": "school"
+  },
+  "w915616788": {
+    "name": "Robert L. Taylor Community Complex",
+    "use": "community_centre"
+  },
+  "w915915553": {
+    "name": "Payne Chapel AME Church",
+    "use": "place_of_worship"
+  },
+  "w915915554": {
+    "name": "Bethlehem Baptist Church",
+    "use": "place_of_worship"
+  },
+  "w915915555": {
+    "name": "Sarasota House of Prayer",
+    "use": "place_of_worship"
+  },
+  "w915915556": {
+    "name": "Newtown Gospel Church",
+    "use": "place_of_worship"
+  },
+  "w915915557": {
+    "name": "Bethel CME Church",
+    "use": "place_of_worship"
+  },
+  "w915938426": {
+    "name": "New Bethel Baptist Church",
+    "use": "place_of_worship"
+  },
+  "w915938427": {
+    "name": "Community Bible Church",
+    "use": "place_of_worship"
+  },
+  "w915938428": {
+    "name": "Greater Hurst Chapel AME Church",
+    "use": "place_of_worship"
+  },
+  "w915938429": {
+    "name": "Osprey Avenue Church of Christ",
+    "use": "place_of_worship"
+  },
+  "w915938430": {
+    "name": "Ecclessia Family Worship Center International",
+    "use": "place_of_worship"
+  },
+  "w915941947": {
+    "name": "First Born Church",
+    "use": "place_of_worship"
+  },
+  "w915941948": {
+    "name": "Shiloh Primitive Baptist Church",
+    "use": "place_of_worship"
+  },
+  "w915941949": {
+    "name": "Truevine Missionary Baptist Church",
+    "use": "place_of_worship"
+  },
+  "w918065154": {
+    "name": "Sarasota County Probation Office",
+    "use": "government"
+  },
+  "w918065155": {
+    "name": "Florida Department of Children and Families",
+    "use": "government"
+  },
+  "w918065156": {
+    "name": "Moose Lodge",
+    "use": "social_centre"
+  },
+  "w918065157": {
+    "name": "The Glasser/Schoenbaum Human Services Center",
+    "use": "social_facility"
+  },
+  "w918065159": {
+    "name": "Children First",
+    "use": "childcare"
+  },
+  "w918549974": {
+    "name": "Aloft by Marriott Sarasota",
+    "use": "hotel",
+    "website": "https://www.marriott.com/en-us/hotels/srqal-aloft-sarasota/overview/"
+  },
+  "w918964070": {
+    "name": "AARP Foundation Work Search",
+    "use": "social_facility"
+  },
+  "w918964071": {
+    "name": "Early Learning Coalition",
+    "use": "social_facility"
+  },
+  "w918964072": {
+    "name": "Suncoast Partnership to End Hopelessness",
+    "use": "social_facility"
+  },
+  "w918964073": {
+    "name": "Coast Behavioral Healthcare & Fact Team",
+    "use": "social_facility"
+  },
+  "w918964074": {
+    "name": "More To Life",
+    "use": "social_facility"
+  },
+  "w918968801": {
+    "name": "Unidosnow",
+    "use": "social_facility"
+  },
+  "w918968802": {
+    "name": "Healthy Start Coalition",
+    "use": "social_facility"
+  },
+  "w918968803": {
+    "name": "The Salvation Army",
+    "use": "social_facility"
+  },
+  "w918968804": {
+    "name": "2-1-1 of Manasota",
+    "use": "social_facility"
+  },
+  "w918968805": {
+    "name": "Coastal  Behavioral Healthcare Children's Services",
+    "use": "social_facility"
+  },
+  "w918968806": {
+    "name": "Gulfcoast Legal Services/Epilepsy Services of Southwest Florida",
+    "use": "social_facility"
+  },
+  "w918968807": {
+    "name": "Bays Florida/Insight Counseling Services",
+    "use": "social_facility"
+  },
+  "w919152148": {
+    "name": "SpringHill Suites Sarasota Bradenton",
+    "use": "hotel",
+    "website": "https://www.marriott.com/srqsh"
+  },
+  "w920856074": {
+    "name": "Residence Inn Sarasota Bradenton",
+    "use": "hotel",
+    "website": "https://www.marriott.com/srqri"
+  },
+  "w941930319": {
+    "name": "American Wreless Alarm & Security Cameras",
+    "website": "http://www.awafl.com"
+  },
+  "w954883967": {
+    "name": "Quality Inn Sarasota Near Lido Key Beach",
+    "use": "hotel"
+  },
+  "w956226348": {
+    "name": "Super 8 by Wyndham Sarasota Near Siesta Key",
+    "use": "motel",
+    "website": "https://www.wyndhamhotels.com/super-8/sarasota-florida/super-8-sarasota-near-siesta-key/overview"
+  },
+  "w959877065": {
+    "name": "Speedway",
+    "use": "retail",
+    "website": "https://www.speedway.com/locations/FL/Sarasota/2014-7th-St"
+  },
+  "w961214213": {
+    "name": "WSLR",
+    "use": "studio"
+  },
+  "w961214657": {
+    "name": "Wicked Cantina",
+    "use": "restaurant"
+  },
+  "w990797913": {
+    "name": "Goldstein Hall",
+    "use": "dormitory"
+  },
+  "w996312049": {
+    "name": "Richard and Barbara Bash Visual Arts Center",
+    "use": "college"
+  },
+  "w996312050": {
+    "name": "Glen Fine Arts Building",
+    "use": "college"
+  },
+  "w996312052": {
+    "name": "Ringling Art Supply Store",
+    "use": "college"
+  },
+  "w996312054": {
+    "name": "Greensboro Hall",
+    "use": "dormitory"
+  },
+  "w996312060": {
+    "name": "Ulla Searing Student Center",
+    "use": "college"
+  },
+  "w996312061": {
+    "name": "Hammond Commons",
+    "use": "college"
+  },
+  "w996312062": {
+    "name": "Ann and Alfred Goldstein Center",
+    "use": "college"
+  },
+  "w996312063": {
+    "name": "Verman Kimbrough Building",
+    "use": "college"
+  },
+  "w996312066": {
+    "name": "Idelson Studio",
+    "use": "college"
+  },
+  "w996312067": {
+    "name": "Ferguson Studio",
+    "use": "college"
+  },
+  "w996312068": {
+    "name": "Keating Center",
+    "use": "college"
+  },
+  "w996312069": {
+    "name": "Deborah M. Cooley Photography Center",
+    "use": "college"
+  },
+  "w996354491": {
+    "name": "Ringling - Soundstage A",
+    "use": "college"
+  },
+  "w996354492": {
+    "name": "Ringling - Soundstage B",
+    "use": "college"
+  },
+  "w996354493": {
+    "name": "Ringling - Post-Production Facility",
+    "use": "college"
+  },
+  "w996505321": {
+    "name": "Savage Studios North",
+    "use": "college"
+  },
+  "w996505341": {
+    "name": "Goldstein Studio Village",
+    "use": "college"
+  },
+  "w996505342": {
+    "name": "Goldstein Studio Village",
+    "use": "college"
+  },
+  "w996505343": {
+    "name": "Goldstein Studio Village",
+    "use": "college"
+  },
+  "w996505344": {
+    "name": "Goldstein Studio Village",
+    "use": "college"
+  },
+  "w996505352": {
+    "name": "Larry R. Thompson Academic Center",
+    "use": "college"
+  },
+  "w996505353": {
+    "name": "Roskamp Center III",
+    "use": "college"
+  },
+  "w996505354": {
+    "name": "Roskamp Center II and IV",
+    "use": "college"
+  },
+  "w996505355": {
+    "name": "Roskamp Center I",
+    "use": "college"
+  },
+  "w996505358": {
+    "name": "Ringling - Family Housing",
+    "use": "dormitory"
+  },
+  "w996505359": {
+    "name": "Savidge-Bowers Studio",
+    "use": "college"
+  },
+  "w996505362": {
+    "name": "The Cove",
+    "use": "dormitory"
+  },
+  "w996505367": {
+    "name": "Alfred R. Goldstein Library",
+    "use": "college",
+    "website": "https://www.ringling.edu/academics/campus-resources/library/"
+  },
+  "w996705350": {
+    "name": "Raynore E. Pope and Thomas J. Savage Studio",
+    "use": "college"
+  },
+  "w996705351": {
+    "name": "Trustees Studio",
+    "use": "college"
+  },
+  "w996705352": {
+    "name": "Judy Hughes Studio",
+    "use": "college"
+  },
+  "w996705359": {
+    "name": "Student Health Center",
+    "use": "college"
+  },
+  "w996705398": {
+    "name": "Sculpture Studio",
+    "use": "college"
+  },
+  "w996705399": {
+    "name": "Liberal Arts Faculty Offices",
+    "use": "college"
+  },
+  "w1005123300": {
+    "name": "Barnacle Bill's",
+    "use": "restaurant"
+  },
+  "w1016242568": {
+    "name": "The Westin Sarasota",
+    "height": 64.5,
+    "architect": "Nichols Brosch Wurst Wolfe & Associates",
+    "use": "hotel"
+  },
+  "w1017034158": {
+    "name": "7-Eleven"
+  },
+  "w1017466405": {
+    "name": "Marquee En Ville Building A",
+    "height": 14.3,
+    "use": "residential"
+  },
+  "w1017466406": {
+    "name": "Marquee En Ville Building C",
+    "height": 14.3,
+    "use": "residential"
+  },
+  "w1017466407": {
+    "name": "Marquee En Ville Building B",
+    "height": 14.3,
+    "use": "residential"
+  },
+  "w1017466408": {
+    "name": "Marquee En Ville Building D",
+    "height": 14.3,
+    "use": "residential"
+  },
+  "w1017466409": {
+    "name": "Marquee En Ville Building E",
+    "height": 14.3,
+    "use": "residential"
+  },
+  "w1017466424": {
+    "name": "Risdon on 5th",
+    "height": 17.9,
+    "architect": "Halflants & Pichette",
+    "use": "residential"
+  },
+  "w1017466426": {
+    "name": "Sarasota County Fire Department Station 1",
+    "use": "fire_station"
+  },
+  "w1017466436": {
+    "name": "The district of Rosemary",
+    "height": 14.2
+  },
+  "w1017466677": {
+    "name": "The Pearl Sarasota"
+  },
+  "w1021996953": {
+    "name": "Arcos Apartments",
+    "height": 17.6,
+    "architect": "Charlan Brock & Associates",
+    "use": "apartments"
+  },
+  "w1040248292": {
+    "name": "Sarasota County Fire Department Station 2",
+    "use": "fire_station"
+  },
+  "w1044375080": {
+    "name": "Sarasota Police Department Substation",
+    "use": "police"
+  },
+  "w1062471037": {
+    "name": "BLVD Sarasota",
+    "height": 64.5,
+    "architect": "Stantec",
+    "use": "residential"
+  },
+  "w1062471952": {
+    "name": "The Ritz-Carlton Residences Sarasota",
+    "architect": "SB Architects",
+    "use": "residential",
+    "height": 64.5
+  },
+  "w1070121702": {
+    "name": "Owen's Fish Camp",
+    "use": "restaurant"
+  },
+  "w1070121717": {
+    "name": "Burns Court Cinema",
+    "use": "cinema"
+  },
+  "w1072420492": {
+    "name": "Public Safety Department",
+    "use": "hospital"
+  },
+  "w1072431557": {
+    "name": "Rehabilitation Pavilion",
+    "use": "hospital"
+  },
+  "w1072431561": {
+    "name": "Waldemere Parking Garage",
+    "use": "parking"
+  },
+  "w1072431562": {
+    "name": "Brian D, Jellison Cancer Institute",
+    "use": "hospital"
+  },
+  "w1072431565": {
+    "name": "West Garage",
+    "use": "parking"
+  },
+  "w1072443840": {
+    "name": "Heart Pavillion",
+    "use": "hospital"
+  },
+  "w1072443843": {
+    "name": "Cape Surgery Center",
+    "use": "hospital"
+  },
+  "w1072443844": {
+    "name": "Waldemere Medical Center",
+    "use": "hospital"
+  },
+  "w1077197112": {
+    "name": "Pineapple Yoga + Cycle Studio"
+  },
+  "w1077197118": {
+    "name": "Optical Options"
+  },
+  "w1101814817": {
+    "name": "Sands Point Conominiums",
+    "use": "residential"
+  },
+  "w1123703347": {
+    "name": "AnswerAmericca",
+    "website": "https://answeramerica.com/"
+  },
+  "w1138177037": {
+    "name": "Guillermo's Salon",
+    "website": "https://www.guillermossalon.com"
+  },
+  "w1138177038": {
+    "name": "Shoreline Ebikes",
+    "website": "https://shorelineebikes.com"
+  },
+  "w1181238727": {
+    "name": "Condo on the Bay 988",
+    "height": 65.2,
+    "use": "residential"
+  },
+  "w1181238728": {
+    "name": "Condo on the Bay 888",
+    "height": 65.2,
+    "use": "residential"
+  },
+  "w1222449661": {
+    "name": "Baymont Sarasota",
+    "use": "hotel",
+    "website": "https://www.wyndhamhotels.com/baymont/sarasota-florida/baymont-inn-and-suites-sarasota/overview"
+  },
+  "w1239780067": {
+    "name": "B﻿a﻿v﻿a﻿r﻿o﻿'﻿s﻿ ﻿P﻿i﻿z﻿z﻿a﻿ ﻿N﻿a﻿p﻿o﻿l﻿e﻿t﻿a﻿n﻿a﻿ ﻿&﻿ ﻿P﻿a﻿s﻿t﻿a﻿r﻿i﻿a",
+    "use": "restaurant"
+  },
+  "w1239785910": {
+    "name": "All Natural Healing Medical Center"
+  },
+  "w1239788481": {
+    "height": 7.4,
+    "wikidata": "Q127583503"
+  },
+  "w1240915186": {
+    "name": "West Coast Plastic Surgery",
+    "use": "doctors",
+    "website": "https://www.westcoastplasticsurgery.com"
+  },
+  "w1306675084": {
+    "name": "Cunniffe Commons"
+  },
+  "w1313910436": {
+    "name": "Condo on the Bay 990",
+    "height": 51.6,
+    "use": "residential"
+  },
+  "w1496732835": {
+    "name": "Zahrada 2",
+    "height": 17.6,
+    "architect": "Halflants & Pichette",
+    "use": "apartments"
+  },
+  "w1537317575": {
+    "name": "Pines of Sarasota Health Care",
+    "use": "healthcare"
+  },
+  "r405178": {
+    "name": "Bob Johnson Residence Hall",
+    "use": "dormitory"
+  },
+  "r405179": {
+    "name": "Peggy Bates Residence Hall",
+    "use": "dormitory"
+  },
+  "r405180": {
+    "name": "Elaine and Harvey Rothenberg Residence Hall",
+    "use": "dormitory"
+  },
+  "r13370672": {
+    "name": "Arland and Sally Christ-Janer Center",
+    "use": "college"
+  },
+  "r13503823": {
+    "name": "Sarasota High School",
+    "use": "school"
+  },
+  "r13533954": {
+    "name": "Goodwill",
+    "height": 4,
+    "use": "retail"
+  },
+  "r14008688": {
+    "name": "The Ritz-Carlton, Sarasota",
+    "use": "hotel"
+  }
+}

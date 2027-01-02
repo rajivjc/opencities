@@ -1,0 +1,8 @@
+{
+  "id": "flowering-cherry",
+  "name": "Flowering cherry",
+  "scientific": "Prunus flowering cherry",
+  "parent": "prunus",
+  "alsoCalled": ["Flowering cherry", "Prunus serrulata", "Prunus speciosa"],
+  "shape": "cherry"
+}

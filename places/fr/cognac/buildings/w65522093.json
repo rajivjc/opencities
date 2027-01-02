@@ -1,0 +1,297 @@
+{
+ "id": "w65522093",
+ "name": "Building on the quay",
+ "by": "cybrtheque",
+ "shapeSources": [
+  "https://www.data.gouv.fr/datasets/mns-lidar-hd",
+  "https://geoservices.ign.fr/bdortho",
+  "https://commons.wikimedia.org/wiki/File:Cognac_16_Quai_M.-Hennessy_depuis_Pont-Neuf-2014.jpg"
+ ],
+ "notes": "Heights and roofs were measured in IGN's laser scan. Wall colors and windows are estimated from photos.",
+ "sections": [
+  {
+   "outline": [
+    [45.6960932, -0.3326463],
+    [45.6960649, -0.3325423],
+    [45.6960861, -0.3325315],
+    [45.6961069, -0.332641]
+   ],
+   "top": 5.7,
+   "wall": "#cfc4ab",
+   "roofColor": "#8a6a5a",
+   "windows": "separate"
+  },
+  {
+   "outline": [
+    [45.6961063, -0.3326945],
+    [45.6960932, -0.3326463],
+    [45.6961069, -0.332641],
+    [45.6961163, -0.3326906]
+   ],
+   "top": 11.8,
+   "wall": "#cfc4ab",
+   "roofColor": "#8a6a5a",
+   "windows": "separate",
+   "roof": "slope",
+   "roofHeight": 3,
+   "slopeToward": 161
+  },
+  {
+   "outline": [
+    [45.6961163, -0.3326906],
+    [45.6960861, -0.3325315],
+    [45.6961244, -0.3325119],
+    [45.6961554, -0.3326755]
+   ],
+   "top": 12.2,
+   "wall": "#cfc4ab",
+   "roofColor": "#8a6a5a",
+   "windows": "separate"
+  },
+  {
+   "outline": [
+    [45.6961389, -0.3325887],
+    [45.6961272, -0.3325267],
+    [45.696141, -0.3325213],
+    [45.6961471, -0.3325429],
+    [45.6961614, -0.3325348],
+    [45.6961694, -0.3325769]
+   ],
+   "top": 12.4,
+   "wall": "#cfc4ab",
+   "roofColor": "#8a6a5a",
+   "windows": "separate",
+   "roof": "slope",
+   "roofHeight": 3.2,
+   "slopeToward": 109
+  },
+  {
+   "outline": [
+    [45.6961694, -0.3325769],
+    [45.6961614, -0.3325348],
+    [45.6962414, -0.3324895],
+    [45.6962519, -0.3325451]
+   ],
+   "top": 15.8,
+   "wall": "#cfc4ab",
+   "roofColor": "#8a6a5a",
+   "windows": "separate",
+   "roof": "slope",
+   "roofHeight": 3,
+   "slopeToward": 121
+  },
+  {
+   "outline": [
+    [45.6961554, -0.3326755],
+    [45.6961389, -0.3325887],
+    [45.6962215, -0.3325568],
+    [45.696238, -0.3326436]
+   ],
+   "top": 16.4,
+   "wall": "#cfc4ab",
+   "roofColor": "#8a6a5a",
+   "windows": "separate",
+   "roof": "slope",
+   "roofHeight": 5.9,
+   "slopeToward": 206
+  },
+  {
+   "outline": [
+    [45.696238, -0.3326436],
+    [45.6962215, -0.3325568],
+    [45.6962519, -0.3325451],
+    [45.6962684, -0.3326319]
+   ],
+   "top": 16.9,
+   "wall": "#cfc4ab",
+   "roofColor": "#8a6a5a",
+   "windows": "separate",
+   "roof": "slope",
+   "roofHeight": 1.9,
+   "slopeToward": 285
+  },
+  {
+   "outline": [
+    [45.6962021, -0.3327006],
+    [45.6961207, -0.3327473],
+    [45.6961063, -0.3326945],
+    [45.6961945, -0.3326604]
+   ],
+   "top": 7.2,
+   "wall": "#cfc4ab",
+   "roofColor": "#8a6a5a",
+   "windows": "separate",
+   "roof": "slope",
+   "roofHeight": 4.5,
+   "slopeToward": 295
+  },
+  {
+   "outline": [
+    [45.6962737, -0.3326596],
+    [45.6962021, -0.3327006],
+    [45.6961945, -0.3326604],
+    [45.6962684, -0.3326319]
+   ],
+   "top": 14.6,
+   "wall": "#cfc4ab",
+   "roofColor": "#8a6a5a",
+   "windows": "separate",
+   "roof": "slope",
+   "roofHeight": 2.9,
+   "slopeToward": 267
+  },
+  {
+   "outline": [
+    [45.6963508, -0.3322474],
+    [45.6963688, -0.3323003],
+    [45.6963192, -0.3323194],
+    [45.6963072, -0.3322711]
+   ],
+   "top": 11.9,
+   "wall": "#cfc4ab",
+   "roofColor": "#8a6a5a",
+   "windows": "separate",
+   "roof": "slope",
+   "roofHeight": 6.3,
+   "slopeToward": 147
+  },
+  {
+   "outline": [
+    [45.6963326, -0.3324341],
+    [45.6963368, -0.3324272],
+    [45.6963339, -0.3324119],
+    [45.6963213, -0.3324082],
+    [45.6963195, -0.3324009],
+    [45.6963375, -0.3323927],
+    [45.6963192, -0.3323194],
+    [45.6963514, -0.332307],
+    [45.6963726, -0.3324186]
+   ],
+   "top": 10.7,
+   "wall": "#cfc4ab",
+   "roofColor": "#8a6a5a",
+   "windows": "separate",
+   "roof": "slope",
+   "roofHeight": 5.9,
+   "slopeToward": 203
+  },
+  {
+   "outline": [
+    [45.6963688, -0.3323003],
+    [45.6964048, -0.3324062],
+    [45.6963726, -0.3324186],
+    [45.6963514, -0.332307]
+   ],
+   "top": 11.6,
+   "wall": "#cfc4ab",
+   "roofColor": "#8a6a5a",
+   "windows": "separate",
+   "roof": "slope",
+   "roofHeight": 2.5,
+   "slopeToward": 55
+  },
+  {
+   "outline": [
+    [45.6962602, -0.3325885],
+    [45.6962414, -0.3324895],
+    [45.6963172, -0.3324466],
+    [45.6963384, -0.3325583]
+   ],
+   "top": 17.4,
+   "wall": "#cfc4ab",
+   "roofColor": "#8a6a5a",
+   "windows": "separate",
+   "roof": "slope",
+   "roofHeight": 4.4,
+   "slopeToward": 100
+  },
+  {
+   "outline": [
+    [45.6963384, -0.3325583],
+    [45.6963172, -0.3324466],
+    [45.6963291, -0.3324398],
+    [45.6963326, -0.3324341],
+    [45.6963682, -0.3324203],
+    [45.6963906, -0.3325382]
+   ],
+   "top": 14.4,
+   "wall": "#cfc4ab",
+   "roofColor": "#8a6a5a",
+   "windows": "separate",
+   "roof": "slope",
+   "roofHeight": 4,
+   "slopeToward": 24
+  },
+  {
+   "outline": [
+    [45.6964048, -0.3324062],
+    [45.6964428, -0.332518],
+    [45.6963906, -0.3325382],
+    [45.6963682, -0.3324203]
+   ],
+   "top": 12.8,
+   "wall": "#cfc4ab",
+   "roofColor": "#8a6a5a",
+   "windows": "separate",
+   "roof": "slope",
+   "roofHeight": 4.1,
+   "slopeToward": 21
+  },
+  {
+   "outline": [
+    [45.6963492, -0.3326152],
+    [45.6962807, -0.3326555],
+    [45.6962737, -0.3326596],
+    [45.6962602, -0.3325885],
+    [45.6963384, -0.3325583]
+   ],
+   "top": 16.2,
+   "wall": "#cfc4ab",
+   "roofColor": "#8a6a5a",
+   "windows": "separate",
+   "roof": "slope",
+   "roofHeight": 3.4,
+   "slopeToward": 291
+  },
+  {
+   "outline": [
+    [45.6963786, -0.3325979],
+    [45.6963492, -0.3326152],
+    [45.6963384, -0.3325583],
+    [45.6963688, -0.3325465]
+   ],
+   "top": 15.2,
+   "wall": "#cfc4ab",
+   "roofColor": "#8a6a5a",
+   "windows": "separate",
+   "roof": "slope",
+   "roofHeight": 5.2,
+   "slopeToward": 1
+  },
+  {
+   "outline": [
+    [45.6963996, -0.3325856],
+    [45.6963786, -0.3325979],
+    [45.6963688, -0.3325465],
+    [45.6963906, -0.3325382]
+   ],
+   "top": 3.9,
+   "wall": "#cfc4ab",
+   "roofColor": "#8a6a5a",
+   "windows": "separate"
+  },
+  {
+   "outline": [
+    [45.6964428, -0.332518],
+    [45.6964548, -0.3325531],
+    [45.6964117, -0.3325784],
+    [45.6963996, -0.3325856],
+    [45.6963906, -0.3325382]
+   ],
+   "top": 3.6,
+   "wall": "#cfc4ab",
+   "roofColor": "#8a6a5a",
+   "windows": "separate"
+  }
+ ]
+}

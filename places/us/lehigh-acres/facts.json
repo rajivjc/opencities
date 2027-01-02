@@ -1,0 +1,97 @@
+{
+  "w188895747": {
+    "name": "Woodward Manor"
+  },
+  "w205707621": {
+    "name": "Lee County Sheriff's Office",
+    "use": "police"
+  },
+  "w322421593": {
+    "name": "7-Eleven",
+    "use": "fuel"
+  },
+  "w322421609": {
+    "name": "Advance Auto Parts",
+    "website": "https://stores.advanceautoparts.com/fl/lehigh-acres/403-sunshine-blvd"
+  },
+  "w322421610": {
+    "name": "Citgo",
+    "use": "fuel"
+  },
+  "w322421614": {
+    "name": "AutoZone",
+    "website": "https://www.autozone.com/locations/fl/lehigh-acres/2903-lee-blvd.html"
+  },
+  "w322421616": {
+    "name": "Taco Bell",
+    "use": "fast_food",
+    "website": "https://locations.tacobell.com/fl/lehigh-acres/2714-lee-blvd.html"
+  },
+  "w322421617": {
+    "name": "Popeyes",
+    "use": "fast_food",
+    "website": "https://www.popeyes.com/store-locator/store/restaurant_82514"
+  },
+  "w322421618": {
+    "name": "Dunkin'",
+    "use": "fast_food",
+    "website": "https://locations.dunkindonuts.com/en/fl/lehigh-acres/2706-lee-blvd/342150"
+  },
+  "w322421619": {
+    "name": "Perkins",
+    "use": "restaurant"
+  },
+  "w322421632": {
+    "name": "Wendy's",
+    "use": "fast_food",
+    "website": "https://locations.wendys.com/united-states/fl/lehigh-acres/2501-lee-boulevard"
+  },
+  "w322421651": {
+    "name": "Walmart Supercenter",
+    "website": "https://www.walmart.com/store/2237-lehigh-acres-fl"
+  },
+  "w322421655": {
+    "name": "CVS Pharmacy",
+    "use": "pharmacy",
+    "website": "https://www.cvs.com/store-locator/lehigh-acres-fl-pharmacies/1350-lee-blvd-lehigh-acres-fl-33936/storeid=1807"
+  },
+  "w322421656": {
+    "name": "Sunoco",
+    "use": "fuel",
+    "website": "https://www.sunoco.com/locations/store/1360-lee-blvd-lehigh-acres-fl-0209716000"
+  },
+  "w374777571": {
+    "name": "East County Regional Library",
+    "height": 4,
+    "use": "library"
+  },
+  "w622174189": {
+    "name": "Lehigh Acres Fire Control and Rescue District Station 102",
+    "use": "fire_station",
+    "website": "https://www.lehighfd.com/"
+  },
+  "w629541768": {
+    "name": "Culver's",
+    "use": "fast_food",
+    "website": "https://www.culvers.com/restaurants/lehigh-acres-fl-lee-blvd"
+  },
+  "w904335007": {
+    "name": "Trinity Baptist Chapel",
+    "use": "place_of_worship"
+  },
+  "w1155354028": {
+    "name": "McDonald's",
+    "use": "commercial",
+    "website": "https://www.mcdonalds.com/us/en-us/location/6303.html"
+  },
+  "w1396045842": {
+    "name": "Clubhouse"
+  },
+  "w1167713984": {
+    "name": "Harns Marsh Middle School",
+    "wikidata": "Q108532883"
+  },
+  "w1155274908": {
+    "name": "HCA Florida Lehigh Hospital"
+  }
+}

@@ -1,0 +1,53 @@
+{
+ "id": "w593068474",
+ "name": "A'DAM Toren, the tower",
+ "by": "trxphxle",
+ "shapeSources": [
+  "https://www.openstreetmap.org/way/44824385",
+  "https://www.openstreetmap.org/way/593068474",
+  "https://docs.3dbag.nl/en/copyright/"
+ ],
+ "sections": [
+  {
+   "outline": [
+    [
+     52.383757,
+     4.901889
+    ],
+    [
+     52.383736,
+     4.902123
+    ],
+    [
+     52.383723,
+     4.902261
+    ],
+    [
+     52.383849,
+     4.902292
+    ],
+    [
+     52.383953,
+     4.902317
+    ],
+    [
+     52.383969,
+     4.902142
+    ],
+    [
+     52.383983,
+     4.901945
+    ],
+    [
+     52.383778,
+     4.901894
+    ]
+   ],
+   "base": 7,
+   "top": 65,
+   "wall": "#3f454a",
+   "windows": "separate"
+  }
+ ],
+ "notes": "The floors of A'DAM Tower, drawn simply because its architects' rights still run. The map gives 64 m. The color is estimated from photos."
+}

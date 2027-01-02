@@ -1,0 +1,31 @@
+{
+  "id": "r4602996",
+  "name": "Mercado Municipal de São Paulo",
+  "by": "Iucarassi",
+  "shapeSources": [
+    "https://www.openstreetmap.org/relation/4602996",
+    "https://vitruvius.com.br/revistas/read/projetos/03.036/2259",
+    "https://www.acervos.fau.usp.br/item/10169",
+    "https://commons.wikimedia.org/wiki/File:Mercado_Municipal,_fachada_rua_da_Cantareira_2.JPG",
+    "https://commons.wikimedia.org/wiki/File:Mercado_Municipal_de_S%C3%A3o_Paulo_(14).jpg"
+  ],
+  "notes": "The hall follows the mapped outline, including the loading court. The top of the two domes on Rua da Cantareira uses the 30 m height on OpenStreetMap. Roof spans, tower and eave heights are estimates from the PPMS plans and sections. Colors are approximate. The four towers and nine roof pitches are plain volumes.",
+  "sections": [
+    {"outline":[[-23.5425472,-46.6292416],[-23.5420874,-46.629039],[-23.5420201,-46.6292207],[-23.541677,-46.6290694],[-23.5417443,-46.6288877],[-23.5412728,-46.62868],[-23.5409316,-46.6296012],[-23.542206,-46.6301628]],"top":14.2,"wall":"#e4c99d","roofColor":"#888a85","windows":"none"},
+    {"outline":[[-23.5419718,-46.629899],[-23.5418452,-46.6298432],[-23.541794,-46.6299813],[-23.5419206,-46.6300371]],"base":14.2,"top":20.6,"wall":"#eddbb9","roofColor":"#888a85","windows":"none"},
+    {"outline":[[-23.542259,-46.6291146],[-23.5421191,-46.6290529],[-23.54206,-46.6292125],[-23.5421999,-46.6292741]],"base":14.2,"top":20.4,"wall":"#eddbb9","roofColor":"#888a85","windows":"none"},
+    {"outline":[[-23.5418229,-46.6299137],[-23.5418188,-46.6299499],[-23.5418319,-46.6299836],[-23.5418587,-46.6300055],[-23.5418919,-46.63001],[-23.5419227,-46.6299957],[-23.5419428,-46.6299666],[-23.5419469,-46.6299303],[-23.5419338,-46.6298967],[-23.5419071,-46.6298747],[-23.5418739,-46.6298703],[-23.5418431,-46.6298845]],"base":20.6,"top":30,"wall":"#eddbb9","roofColor":"#575552","windows":"none","roof":"dome","roofHeight":7.5},
+    {"outline":[[-23.5413947,-46.6296447],[-23.5412681,-46.6295889],[-23.541217,-46.629727],[-23.5413436,-46.6297828]],"base":14.2,"top":20.6,"wall":"#eddbb9","roofColor":"#888a85","windows":"none"},
+    {"outline":[[-23.541701,-46.6288686],[-23.541561,-46.628807],[-23.5415019,-46.6289665],[-23.5416419,-46.6290282]],"base":14.2,"top":20.4,"wall":"#eddbb9","roofColor":"#888a85","windows":"none"},
+    {"outline":[[-23.5412459,-46.6296594],[-23.5412418,-46.6296956],[-23.5412549,-46.6297293],[-23.5412816,-46.6297512],[-23.5413148,-46.6297557],[-23.5413457,-46.6297414],[-23.5413658,-46.6297122],[-23.5413699,-46.629676],[-23.5413568,-46.6296424],[-23.5413301,-46.6296204],[-23.5412968,-46.629616],[-23.541266,-46.6296302]],"base":20.6,"top":30,"wall":"#eddbb9","roofColor":"#575552","windows":"none","roof":"dome","roofHeight":7.5},
+    {"outline":[[-23.5425214,-46.6292313],[-23.5423854,-46.6291714],[-23.5420449,-46.6300908],[-23.5421808,-46.6301507]],"base":14.2,"top":17,"wall":"#e4c99d","roofColor":"#888a85","windows":"none","roof":"gable","roofHeight":2.6},
+    {"outline":[[-23.5423854,-46.6291714],[-23.5422495,-46.6291115],[-23.5419089,-46.6300309],[-23.5420449,-46.6300908]],"base":14.2,"top":17,"wall":"#e4c99d","roofColor":"#888a85","windows":"none","roof":"gable","roofHeight":2.6},
+    {"outline":[[-23.5421906,-46.6292704],[-23.5420547,-46.6292105],[-23.5418238,-46.6298338],[-23.5419598,-46.6298937]],"base":14.2,"top":17,"wall":"#e4c99d","roofColor":"#888a85","windows":"none","roof":"gable","roofHeight":2.6},
+    {"outline":[[-23.5420466,-46.6292323],[-23.5419107,-46.6291724],[-23.5416371,-46.6299111],[-23.541773,-46.629971]],"base":14.2,"top":17,"wall":"#e4c99d","roofColor":"#888a85","windows":"none","roof":"gable","roofHeight":2.6},
+    {"outline":[[-23.5419107,-46.6291724],[-23.5417747,-46.6291125],[-23.5415012,-46.6298512],[-23.5416371,-46.6299111]],"base":14.2,"top":17,"wall":"#e4c99d","roofColor":"#888a85","windows":"none","roof":"gable","roofHeight":2.6},
+    {"outline":[[-23.5417747,-46.6291125],[-23.5416388,-46.6290526],[-23.5413652,-46.6297913],[-23.5415012,-46.6298512]],"base":14.2,"top":17,"wall":"#e4c99d","roofColor":"#888a85","windows":"none","roof":"gable","roofHeight":2.6},
+    {"outline":[[-23.5416469,-46.6290308],[-23.541511,-46.6289709],[-23.5412801,-46.6295942],[-23.541416,-46.6296541]],"base":14.2,"top":17,"wall":"#e4c99d","roofColor":"#888a85","windows":"none","roof":"gable","roofHeight":2.6},
+    {"outline":[[-23.5415699,-46.6288119],[-23.5414339,-46.628752],[-23.5410934,-46.6296714],[-23.5412293,-46.6297313]],"base":14.2,"top":17,"wall":"#e4c99d","roofColor":"#888a85","windows":"none","roof":"gable","roofHeight":2.6},
+    {"outline":[[-23.5414339,-46.628752],[-23.541298,-46.6286921],[-23.5409574,-46.6296115],[-23.5410934,-46.6296714]],"base":14.2,"top":17,"wall":"#e4c99d","roofColor":"#888a85","windows":"none","roof":"gable","roofHeight":2.6}
+  ]
+}

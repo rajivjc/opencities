@@ -1,0 +1,19 @@
+{
+  "id": "w1420847156",
+  "name": "Hangar do Campo de Marte",
+  "by": "Iucarassi",
+  "shapeSources": [
+    "https://www.openstreetmap.org/way/1420847156",
+    "https://data.inpe.br/bdc/stac/v1/collections/CB4A-WPM-PCA-FUSED-1/items/CBERS4A_WPM_PCA_RGB321_20250227_203_143"
+  ],
+  "notes": "OpenStreetMap gives the footprint and identifies this as a hangar. The height and sliding door layout are estimated from the span. Roof pitch and colors are estimates using the February 2025 INPE image.",
+  "sections": [
+    {"outline":[[-23.5122434,-46.6371653],[-23.5125371,-46.6371085],[-23.5125232,-46.6370421],[-23.51256,-46.6370343],[-23.5125106,-46.6367433],[-23.5120947,-46.6368188],[-23.5121441,-46.6371166],[-23.5122321,-46.6370989]],"top":9,"wall":"#c7c7bc","windows":"none","roof":"gable","roofHeight":1.7,"roofColor":"#dddfda"},
+    {"outline":[[-23.5125557,-46.6370252],[-23.5125096,-46.6367535],[-23.5125167,-46.6367521],[-23.5125628,-46.6370238]],"top":6,"wall":"#49565e","windows":"none"},
+    {"outline":[[-23.5125549,-46.6370204],[-23.5125442,-46.6369573],[-23.5125548,-46.6369551],[-23.5125655,-46.6370182]],"top":5.75,"wall":"#9caab1","windows":"none"},
+    {"outline":[[-23.5125438,-46.6369549],[-23.5125331,-46.6368918],[-23.5125437,-46.6368896],[-23.5125544,-46.6369527]],"top":5.75,"wall":"#8d9ca4","windows":"none"},
+    {"outline":[[-23.5125327,-46.6368893],[-23.5125219,-46.6368262],[-23.5125325,-46.6368241],[-23.5125433,-46.6368872]],"top":5.75,"wall":"#9caab1","windows":"none"},
+    {"outline":[[-23.5125215,-46.6368238],[-23.5125108,-46.6367607],[-23.5125214,-46.6367586],[-23.5125321,-46.6368217]],"top":5.75,"wall":"#8d9ca4","windows":"none"},
+    {"outline":[[-23.512557,-46.6370322],[-23.5125084,-46.6367465],[-23.5125229,-46.6367435],[-23.5125715,-46.6370293]],"base":5.75,"top":6.5,"wall":"#acb7b8","windows":"none"}
+  ]
+}

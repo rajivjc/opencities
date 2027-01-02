@@ -1,0 +1,124 @@
+{
+  "id": "th/roi-et",
+  "name": "Roi Et",
+  "region": "Roi Et Province",
+  "country": "Thailand",
+  "names": {
+    "fr": {
+      "name": "Roi Et",
+      "region": "Roi Et"
+    },
+    "ja": {
+      "name": "ローイエット",
+      "region": "ローイエット県"
+    },
+    "de": {
+      "name": "Roi Et",
+      "region": "Roi Et"
+    },
+    "ru": {
+      "name": "Ройет",
+      "region": "Ройет"
+    },
+    "th": {
+      "name": "ร้อยเอ็ด",
+      "region": "จังหวัดร้อยเอ็ด"
+    }
+  },
+  "kind": "city",
+  "center": [
+    16.057,
+    103.652
+  ],
+  "reach": 3700,
+  "elevation": 145.8,
+  "population": 34229,
+  "populationSource": "https://www.openstreetmap.org/relation/18210518",
+  "qualifies": "Roi Et has about 34,229 people.",
+  "osm": "relation/18210518",
+  "wikidata": "Q1017738",
+  "style": "isan",
+  "maintainers": [
+    "MrBigleg"
+  ],
+  "photos": null,
+  "counts": {
+    "mapped": 73,
+    "drawn": 73,
+    "recorded": 66,
+    "floors": 3,
+    "guessed": 4,
+    "sections": 0,
+    "bridges": 5,
+    "trees": 60000,
+    "mappedTrees": 0,
+    "joined": 36381,
+    "blocks": 21283,
+    "canopy": 182829
+  },
+  "relief": 15,
+  "built": "2026-12-27",
+  "added": "2026-12-27",
+  "view": {
+    "at": [
+      16.0557,
+      103.6524
+    ],
+    "facing": 175,
+    "distance": 620,
+    "rise": 0.28
+  },
+  "walk": {
+    "at": [
+      16.0564,
+      103.6523
+    ],
+    "facing": 180,
+    "rise": -0.25
+  },
+  "landmarks": [
+    {"id":"w1457584646","name":"Roi Et Tower","wikidata":"Q109570042","names":{"th":"หอชมเมืองร้อยเอ็ด"}},
+    {"id":"n3633967718","name":"Luangpho Yai","wikidata":"Q59527378","names":{"fr":"Luangpho Yai","de":"Phra Phuttha Ratana Mongkon Maha Muni","th":"พระพุทธรัตนมงคลมหามุนี"}},
+    {"id":"n6709449586","name":"Bueng Phalan Chai","wikidata":"Q16307424","names":{"th":"บึงพลาญชัย"}},
+    {"id":"w1444505376","name":"Ming Mueang Tripitaka Hall","names":{"th":"หอพระไตรมิ่งเมือง"}},
+    {"id":"w358469909","name":"Wat Klang Ming Mueang","wikidata":"Q110288977","names":{"th":"วัดกลางมิ่งเมือง"}}
+  ],
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights along the water"
+    },
+    {
+      "name": "OpenGeoHub, GEDTM30 v1.2, edited by OpenCities",
+      "license": "CC BY 4.0",
+      "url": "https://zenodo.org/records/18887460",
+      "used": "Ground heights"
+    },
+    {
+      "name": "Overture Maps Foundation, from Microsoft Global ML Building Footprints and Google Open Buildings",
+      "license": "ODbL-1.0 (Microsoft); CC BY 4.0, also offered under ODbL-1.0 (Google)",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "used": "Houses that OpenStreetMap doesn't have"
+    },
+    {
+      "name": "ESA WorldCover project 2021, contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium",
+      "license": "CC BY 4.0",
+      "url": "https://esa-worldcover.org/en/data-access",
+      "used": "Where there is farmland, and where wild trees stand"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal (2023)",
+      "license": "CC BY 4.0, also offered under ODbL-1.0",
+      "url": "https://sites.research.google/gr/open-buildings/temporal/",
+      "used": "Heights that nobody recorded"
+    }
+  ]
+}

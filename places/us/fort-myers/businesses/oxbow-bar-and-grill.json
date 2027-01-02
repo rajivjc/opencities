@@ -1,0 +1,16 @@
+{
+  "id": "oxbow-bar-and-grill",
+  "name": "Oxbow Bar & Grill",
+  "category": "restaurant",
+  "at": [
+    26.6467304,
+    -81.8712616
+  ],
+  "building": "w378403603",
+  "address": "1300 Hendry Street",
+  "website": "https://www.oxbowfortmyers.com/",
+  "hours": "Sun to Thu 11:00 to 21:00, Fri and Sat 11:00 to 22:00",
+  "source": "https://www.oxbowfortmyers.com/",
+  "checked": "2026-12-27",
+  "by": "unbowedgod"
+}

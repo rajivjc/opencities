@@ -1,0 +1,16 @@
+{
+  "id": "downtown-social-house",
+  "name": "Downtown Social House",
+  "category": "bar",
+  "at": [
+    26.6446982,
+    -81.8700811
+  ],
+  "building": "w362699257",
+  "address": "1406 Hendry Street",
+  "website": "https://www.downtownsoho.com/",
+  "hours": "Tue and Sun 16:00 to 22:00, Wed to Sat 16:00 to 02:00, Mon private parties only",
+  "source": "https://www.downtownsoho.com/",
+  "checked": "2026-12-27",
+  "by": "unbowedgod"
+}

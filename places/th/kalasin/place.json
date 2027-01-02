@@ -1,0 +1,118 @@
+{
+  "id": "th/kalasin",
+  "name": "Kalasin",
+  "region": "Kalasin Province",
+  "country": "Thailand",
+  "names": {
+    "fr": {
+      "name": "Kalasin",
+      "region": "Kalasin"
+    },
+    "ja": {
+      "name": "カーラシン",
+      "region": "カーラシン県"
+    },
+    "th": {
+      "name": "กาฬสินธุ์",
+      "region": "จังหวัดกาฬสินธุ์"
+    },
+    "de": {
+      "name": "Kalasin",
+      "region": "Kalasin"
+    }
+  },
+  "kind": "city",
+  "center": [
+    16.4365,
+    103.5105
+  ],
+  "reach": 1700,
+  "elevation": 144.5,
+  "population": 37653,
+  "populationSource": "https://www.openstreetmap.org/node/257906398",
+  "qualifies": "Kalasin has about 37,653 people.",
+  "osm": "node/257906398",
+  "wikidata": "Q1012635",
+  "style": "isan",
+  "maintainers": [
+    "MrBigleg"
+  ],
+  "photos": null,
+  "counts": {
+    "mapped": 170,
+    "drawn": 14128,
+    "recorded": 11427,
+    "floors": 2,
+    "guessed": 2699,
+    "sections": 1,
+    "bridges": 0,
+    "trees": 41266,
+    "mappedTrees": 0,
+    "canopy": 41266
+  },
+  "relief": 10,
+  "built": "2026-12-27",
+  "added": "2026-12-27",
+  "view": {
+    "at": [
+      16.43498,
+      103.50265
+    ],
+    "facing": 300,
+    "distance": 170,
+    "rise": 0.3
+  },
+  "walk": {
+    "at": [
+      16.43485,
+      103.50226
+    ],
+    "facing": 18,
+    "rise": -0.12
+  },
+  "landmarks": [
+    {"id":"n12466188801","name":"Wat Klang","wikidata":"Q13020629","names":{"de":"Wat Klang","th":"วัดกลาง"}},
+    {"id":"w1444649565","name":"Chao Pho Somphamit Shrine","names":{"th":"ศาลเจ้าพ่อโสมพะมิตร"}},
+    {"id":"w546444754","name":"Wat Tai Pho Kham","names":{"th":"วัดใต้โพธิ์ค้ำ"}},
+    {"id":"w1532728389","name":"Kalasin Museum","names":{"th":"พิพิธภัณฑ์ของดีเมืองกาฬสินธุ์"}},
+    {"id":"w822802208","name":"Wat Prachaniyom","wikidata":"Q16004327","names":{"th":"วัดประชานิยม"}}
+  ],
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights along the water"
+    },
+    {
+      "name": "OpenGeoHub, GEDTM30 v1.2, edited by OpenCities",
+      "license": "CC BY 4.0",
+      "url": "https://zenodo.org/records/18887460",
+      "used": "Ground heights"
+    },
+    {
+      "name": "Overture Maps Foundation, from Microsoft Global ML Building Footprints and Google Open Buildings",
+      "license": "ODbL-1.0 (Microsoft); CC BY 4.0, also offered under ODbL-1.0 (Google)",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "used": "Houses that OpenStreetMap doesn't have"
+    },
+    {
+      "name": "ESA WorldCover project 2021, contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium",
+      "license": "CC BY 4.0",
+      "url": "https://esa-worldcover.org/en/data-access",
+      "used": "Where there is farmland, and where wild trees stand"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal (2023)",
+      "license": "CC BY 4.0, also offered under ODbL-1.0",
+      "url": "https://sites.research.google/gr/open-buildings/temporal/",
+      "used": "Heights that nobody recorded"
+    }
+  ]
+}

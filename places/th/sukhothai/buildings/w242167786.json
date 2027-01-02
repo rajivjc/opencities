@@ -1,0 +1,110 @@
+{
+ "id": "w242167786",
+ "name": "King Ramkhamhaeng Monument",
+ "by": "MrBigleg",
+ "shapeSources": [
+  "https://www.openstreetmap.org/way/242167786",
+  "https://commons.wikimedia.org/wiki/File:201312131041a_HL_ps_Sukothai%2C_King_Ramkhamhaeng_Monument.jpg"
+ ],
+ "notes": "The outline is from OpenStreetMap. The steps, about 2.5 m high, and the color are estimated from a photo. The bronze king on his throne is a modern statue, so it is left out.",
+ "sections": [
+  {
+   "outline": [
+    [
+     17.0199774,
+     99.7046068
+    ],
+    [
+     17.0199943,
+     99.704739
+    ],
+    [
+     17.0200442,
+     99.7047321
+    ],
+    [
+     17.0200273,
+     99.7045998
+    ]
+   ],
+   "top": 0.7,
+   "windows": "none",
+   "wall": "#a79f92",
+   "roofColor": "#a79f92"
+  },
+  {
+   "outline": [
+    [
+     17.0199512,
+     99.7046427
+    ],
+    [
+     17.0199609,
+     99.704719
+    ],
+    [
+     17.0199912,
+     99.7047148
+    ],
+    [
+     17.0199815,
+     99.7046385
+    ]
+   ],
+   "top": 0.7,
+   "windows": "none",
+   "wall": "#a79f92",
+   "roofColor": "#a79f92"
+  },
+  {
+   "outline": [
+    [
+     17.0199829,
+     99.7046463
+    ],
+    [
+     17.0199895,
+     99.7046975
+    ],
+    [
+     17.0200384,
+     99.7046907
+    ],
+    [
+     17.0200319,
+     99.7046395
+    ]
+   ],
+   "base": 0.7,
+   "top": 1.5,
+   "windows": "none",
+   "wall": "#a79f92",
+   "roofColor": "#a79f92"
+  },
+  {
+   "outline": [
+    [
+     17.0199885,
+     99.7046508
+    ],
+    [
+     17.0199937,
+     99.7046917
+    ],
+    [
+     17.0200329,
+     99.7046863
+    ],
+    [
+     17.0200277,
+     99.7046453
+    ]
+   ],
+   "base": 1.5,
+   "top": 2.5,
+   "windows": "none",
+   "wall": "#a79f92",
+   "roofColor": "#a79f92"
+  }
+ ]
+}

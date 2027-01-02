@@ -1,0 +1,38 @@
+{
+  "id": "w1551913543",
+  "name": "House",
+  "by": "unbowedgod",
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/way/1551913543/full.json",
+    "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_B_2018_LAS_2019/ept.json"
+  ],
+  "notes": "Survey B captured 15 to 18 m trees over a pre-build wooded lot surrounded by single-story Bonita Shores houses. Single-story height and neutral colors estimated. Checked 2026-12-27.",
+  "sections": [
+    {
+      "outline": [
+        [
+          26.3249845,
+          -81.8210757
+        ],
+        [
+          26.3249852,
+          -81.8209203
+        ],
+        [
+          26.3247725,
+          -81.8209191
+        ],
+        [
+          26.3247717,
+          -81.8210745
+        ]
+      ],
+      "top": 4.5,
+      "wall": "#d5cfc2",
+      "roofColor": "#9b9d99",
+      "windows": "none",
+      "roof": "gable",
+      "roofHeight": 0.8
+    }
+  ]
+}

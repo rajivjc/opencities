@@ -1,0 +1,178 @@
+{
+  "id": "gb/lewes",
+  "name": "Lewes",
+  "region": "England",
+  "country": "United Kingdom",
+  "names": {
+    "zh": {
+      "name": "Lewes",
+      "region": "英格兰"
+    },
+    "es": {
+      "name": "Lewes",
+      "region": "Inglaterra"
+    },
+    "fr": {
+      "name": "Lewes",
+      "region": "Angleterre"
+    },
+    "ja": {
+      "name": "Lewes",
+      "region": "イングランド"
+    },
+    "de": {
+      "name": "Lewes",
+      "region": "England"
+    },
+    "pt": {
+      "name": "Lewes",
+      "region": "Inglaterra"
+    },
+    "it": {
+      "name": "Lewes",
+      "region": "Inghilterra"
+    },
+    "ko": {
+      "name": "Lewes",
+      "region": "잉글랜드"
+    },
+    "hi": {
+      "name": "Lewes",
+      "region": "England"
+    },
+    "pl": {
+      "name": "Lewes",
+      "region": "Anglia"
+    },
+    "ru": {
+      "name": "Lewes",
+      "region": "Англия"
+    },
+    "he": {
+      "name": "Lewes",
+      "region": "אנגליה"
+    },
+    "fi": {
+      "name": "Lewes",
+      "region": "Englanti"
+    },
+    "ar": {
+      "name": "Lewes",
+      "region": "إنجلترا"
+    },
+    "id": {
+      "name": "Lewes",
+      "region": "England"
+    },
+    "tr": {
+      "name": "Lewes",
+      "region": "İngiltere"
+    },
+    "vi": {
+      "name": "Lewes",
+      "region": "Anh"
+    },
+    "ne": {
+      "name": "Lewes",
+      "region": "England"
+    }
+  },
+  "kind": "city",
+  "center": [
+    50.87412,
+    0.0121
+  ],
+  "reach": 3000,
+  "population": 16714,
+  "populationSource": "https://www.wikidata.org/wiki/Q246884",
+  "qualifies": "Lewes has about 16,714 people.",
+  "osm": "relation/2811540",
+  "wikidata": "Q246884",
+  "style": "london",
+  "maintainers": [
+    "maldoteth"
+  ],
+  "photos": [
+    600,
+    1380,
+    3150
+  ],
+  "counts": {
+    "mapped": 6418,
+    "drawn": 7095,
+    "sections": 22488,
+    "bridges": 16,
+    "trees": 60293,
+    "mappedTrees": 5499,
+    "measured": 6929,
+    "notMeasured": 180,
+    "scanned": 679,
+    "chimneys": 7591,
+    "guessed": 180
+  },
+  "relief": 141,
+  "built": "2026-12-26",
+  "added": "2026-12-26",
+  "private": ["w1362979583"],
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Environment Agency, National LIDAR Programme",
+      "license": "OGL-UK-3.0",
+      "url": "https://www.data.gov.uk/dataset/f0db0249-f17b-4036-9e65-309148c97ce4/national-lidar-programme",
+      "used": "Heights of the ground, roofs, chimneys and trees. Contains public sector information licensed under the Open Government Licence v3.0"
+    },
+    {
+      "name": "Copernicus Sentinel-2",
+      "license": "Copernicus Sentinel data terms",
+      "url": "https://dataspace.copernicus.eu",
+      "used": "Colors of the ground. Contains modified Copernicus Sentinel data 2022 and 2023"
+    },
+    {
+      "name": "maldoteth",
+      "license": "MIT",
+      "url": "https://github.com/maldoteth/world-walk/blob/main/tools/england/lewes_castle.py",
+      "used": "Shape of Lewes Castle"
+    },
+    {
+      "name": "maldoteth",
+      "license": "MIT",
+      "url": "https://github.com/maldoteth/world-walk/blob/main/tools/england/lewes_barbican.py",
+      "used": "Shape of Barbican Gate"
+    }
+  ],
+  "landmarks": [
+    {"id":"w256167880","name":"Lewes Castle"},
+    {"id":"w341608491","name":"Anne of Cleves House","names":{},"wikidata":"Q4768922"},
+    {"id":"w445454500","name":"Harvey's Brewery","names":{"es":"Harveys Brewery","fr":"Harveys Brewery","de":"Harveys Brewery","it":"Harveys Brewery"},"wikidata":"Q5677759"},
+    {"id":"w224754523","name":"Southover Grange","names":{},"wikidata":"Q17555676"},
+    {"id":"w445500399","name":"Barbican House Museum","wikidata":"Q17555587","names":{"es":"Barbican House"}}
+  ],
+  "view": {
+    "at": [
+      50.873,
+      0.0076
+    ],
+    "facing": 20,
+    "distance": 420,
+    "rise": 0.42
+  },
+  "walk": {
+    "at": [
+      50.87418,
+      0.01697
+    ],
+    "facing": 84
+  },
+  "photoSpots": {
+    "near": [
+      50.87418,
+      0.01697
+    ]
+  }
+}

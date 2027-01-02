@@ -1,0 +1,43 @@
+{
+  "id": "w1408876511",
+  "name": "Estação Hebraica-Rebouças",
+  "by": "Iucarassi",
+  "shapeSources": [
+    "https://www.openstreetmap.org/way/1408876511",
+    "https://www.openstreetmap.org/way/228077667",
+    "https://www.openstreetmap.org/way/163514670",
+    "https://www.openstreetmap.org/way/734284595",
+    "https://www.openstreetmap.org/way/163117998",
+    "https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_Hebraica_-_Rebou%C3%A7as_-_CPTM_-_panoramio.jpg",
+    "https://commons.wikimedia.org/wiki/File:Passarela_Esta%C3%A7%C3%A3o_Hebraica-Rebou%C3%A7as.jpg",
+    "https://commons.wikimedia.org/wiki/File:Plataforma_Esta%C3%A7%C3%A3o_Hebraica-Rebou%C3%A7as_(2).jpg",
+    "https://commons.wikimedia.org/wiki/File:Plataforma_Esta%C3%A7%C3%A3o_Hebraica-Rebou%C3%A7as_(3).jpg",
+    "https://commons.wikimedia.org/wiki/File:Plataforma_Esta%C3%A7%C3%A3o_Hebraica-Rebou%C3%A7as.jpg",
+    "https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_Vila_Ol%C3%ADmpia_(Linha_9,_CPTM).jpg",
+    "https://commons.wikimedia.org/wiki/File:Cidade_Jardim,_S%C3%A3o_Paulo,_Brasil_-_panoramio_(1).jpg"
+  ],
+  "notes": "The island follows the bend beside the river. A plain pitched roof suggests the vault above the elevated concourse. Dimensions, heights and colors are estimates from the mapped outline and photographs.",
+  "sections": [
+    {"outline":[[-23.5736664,-46.6985724],[-23.5736457,-46.698552],[-23.5736187,-46.6985849],[-23.5736394,-46.6986051]],"top":11.8,"wall":"#b7a78d","roofColor":"#b7a78d","windows":"none"},
+    {"outline":[[-23.5737193,-46.6986364],[-23.573582,-46.698501],[-23.5735273,-46.698568],[-23.5736664,-46.6987011]],"base":7.93,"top":8.5,"wall":"#b7a78d","roofColor":"#b7a78d","windows":"none"},
+    {"outline":[[-23.5736807,-46.6986129],[-23.5736074,-46.6985407],[-23.5735783,-46.698576],[-23.5736522,-46.6986476]],"base":8.5,"top":11.74,"wall":"#4c636a","roofColor":"#4c636a","windows":"glass"},
+    {"outline":[[-23.5737852,-46.6985647],[-23.5736438,-46.6984212],[-23.5734613,-46.6986449],[-23.5736093,-46.6987803]],"base":11.73,"top":14.1,"wall":"#c7c4b8","roofColor":"#c7c4b8","windows":"none","roof":"gable","roofHeight":2.12,"ridge":"short"},
+    {"outline":[[-23.5737159,-46.6986401],[-23.5737123,-46.6986365],[-23.5737091,-46.6986404],[-23.5737127,-46.6986439]],"top":11.79,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.5736724,-46.6986932],[-23.5736688,-46.6986897],[-23.5736656,-46.6986936],[-23.5736693,-46.6986971]],"top":11.79,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.5735826,-46.6985087],[-23.573579,-46.6985051],[-23.5735757,-46.6985091],[-23.5735793,-46.6985127]],"top":11.79,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.5735376,-46.6985637],[-23.5735339,-46.6985602],[-23.5735307,-46.6985642],[-23.5735343,-46.6985677]],"top":11.79,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.5741943,-46.6979081],[-23.5741106,-46.6980008],[-23.5740271,-46.6980937],[-23.5739439,-46.6981869],[-23.5738608,-46.6982802],[-23.5737779,-46.6983739],[-23.5736959,-46.6984687],[-23.5737379,-46.6985115],[-23.5738195,-46.6984172],[-23.5739021,-46.6983238],[-23.5739851,-46.6982306],[-23.5740683,-46.6981375],[-23.5741516,-46.6980447],[-23.5742352,-46.6979522]],"base":5.03,"top":5.34,"wall":"#b2b4af","roofColor":"#b2b4af","windows":"none"},
+    {"outline":[[-23.5741758,-46.6979762],[-23.5741729,-46.6979732],[-23.5741699,-46.6979765],[-23.5741727,-46.6979796]],"top":5.04,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.5740923,-46.698069],[-23.5740895,-46.698066],[-23.5740864,-46.6980693],[-23.5740893,-46.6980723]],"top":5.04,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.574009,-46.698162],[-23.5740062,-46.698159],[-23.5740032,-46.6981624],[-23.574006,-46.6981654]],"top":5.04,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.5739258,-46.6982551],[-23.573923,-46.6982521],[-23.57392,-46.6982555],[-23.5739228,-46.6982585]],"top":5.04,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.5738429,-46.6983485],[-23.5738401,-46.6983455],[-23.5738371,-46.6983489],[-23.5738399,-46.6983519]],"top":5.04,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.5737606,-46.6984424],[-23.5737577,-46.6984395],[-23.5737547,-46.6984429],[-23.5737576,-46.6984458]],"top":5.04,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.573511,-46.6986955],[-23.5734338,-46.6987989],[-23.5733594,-46.6989046],[-23.5732872,-46.6990119],[-23.5732169,-46.6991205],[-23.5731477,-46.6992296],[-23.5731951,-46.6992652],[-23.573264,-46.6991564],[-23.5733339,-46.6990486],[-23.5734054,-46.6989422],[-23.5734789,-46.6988378],[-23.5735551,-46.6987357]],"base":5.03,"top":5.34,"wall":"#b2b4af","roofColor":"#b2b4af","windows":"none"},
+    {"outline":[[-23.5734973,-46.6987663],[-23.5734943,-46.6987635],[-23.5734915,-46.6987672],[-23.5734946,-46.6987699]],"top":5.04,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.573422,-46.6988701],[-23.5734189,-46.6988675],[-23.5734162,-46.6988712],[-23.5734194,-46.6988738]],"top":5.04,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.5733492,-46.698976],[-23.573346,-46.6989735],[-23.5733434,-46.6989773],[-23.5733466,-46.6989798]],"top":5.04,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.5732783,-46.6990836],[-23.5732751,-46.6990811],[-23.5732726,-46.699085],[-23.5732758,-46.6990875]],"top":5.04,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.5732087,-46.6991922],[-23.5732055,-46.6991897],[-23.573203,-46.6991936],[-23.5732063,-46.699196]],"top":5.04,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"}
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "w904335007",
+  "name": "Trinity Baptist Chapel",
+  "by": "unbowedgod",
+  "facts": {
+    "height": {
+      "value": 4.5,
+      "source": "https://www.fisheries.noaa.gov/inport/item/59066",
+      "checked": "2026-12-27"
+    }
+  },
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/way/904335007/full.json",
+    "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_A_2018_LAS_2019/ept.json",
+    "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPPlus/ImageServer/exportImage?bbox=-81.7075921,26.6172541,-81.7070495,26.6177392&bboxSR=4326&imageSR=4326&size=480,480&adjustAspectRatio=false&format=jpg&compressionQuality=95&interpolation=RSP_BilinearInterpolation&f=image"
+  ],
+  "notes": "Two intersecting pitched roofs on the 2018 Survey A profiles and USGS aerial. The north-south ridge reaches 4.5 m above local ground. The high returns at the northeast corner continue into a tree crown and are excluded. Wall colors, window pattern and exact eave lines are approximate.",
+  "sections": [
+    {"outline": [[26.6174123, -81.7073991], [26.6174123, -81.7072956], [26.617574, -81.7072956], [26.617574, -81.7073991]], "base": 0, "top": 4.5, "roof": "gable", "wall": "#ded9ca", "roofColor": "#c0c6c6", "windows": "separate", "roofHeight": 1.57},
+    {"outline": [[26.6174626, -81.7073474], [26.6174626, -81.7072152], [26.6175516, -81.7072152], [26.6175516, -81.7073474]], "base": 0, "top": 4.47, "roof": "gable", "wall": "#ded9ca", "roofColor": "#c0c6c6", "windows": "separate", "roofHeight": 1.54}
+  ]
+}

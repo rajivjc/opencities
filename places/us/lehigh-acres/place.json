@@ -1,0 +1,185 @@
+{
+  "id": "us/lehigh-acres",
+  "name": "Lehigh Acres",
+  "region": "Florida",
+  "country": "United States",
+  "names": {
+    "zh": {
+      "name": "Lehigh Acres",
+      "region": "佛罗里达州"
+    },
+    "es": {
+      "name": "Lehigh Acres",
+      "region": "Florida"
+    },
+    "fr": {
+      "name": "Lehigh Acres",
+      "region": "Floride"
+    },
+    "ja": {
+      "name": "Lehigh Acres",
+      "region": "フロリダ州"
+    },
+    "de": {
+      "name": "Lehigh Acres",
+      "region": "Florida"
+    },
+    "pt": {
+      "name": "Lehigh Acres",
+      "region": "Flórida"
+    },
+    "it": {
+      "name": "Lehigh Acres",
+      "region": "Florida"
+    },
+    "ko": {
+      "name": "Lehigh Acres",
+      "region": "플로리다"
+    },
+    "hi": {
+      "name": "Lehigh Acres",
+      "region": "फ़्लोरिडा"
+    },
+    "pl": {
+      "name": "Lehigh Acres",
+      "region": "Floryda"
+    },
+    "ru": {
+      "name": "Lehigh Acres",
+      "region": "Флорида"
+    },
+    "he": {
+      "name": "Lehigh Acres",
+      "region": "פלורידה"
+    },
+    "fi": {
+      "name": "Lehigh Acres",
+      "region": "Florida"
+    },
+    "ar": {
+      "name": "Lehigh Acres",
+      "region": "فلوريدا"
+    },
+    "id": {
+      "name": "Lehigh Acres",
+      "region": "Florida"
+    },
+    "tr": {
+      "name": "Lehigh Acres",
+      "region": "Florida"
+    },
+    "vi": {
+      "name": "Lehigh Acres",
+      "region": "Florida"
+    },
+    "ne": {
+      "name": "Lehigh Acres",
+      "region": "फ्लोरिडा"
+    },
+    "th": {
+      "name": "Lehigh Acres",
+      "region": "รัฐฟลอริดา"
+    }
+  },
+  "kind": "city",
+  "center": [
+    26.612,
+    -81.678
+  ],
+  "reach": 4250,
+  "population": 86784,
+  "populationSource": "https://www.openstreetmap.org/way/33614816",
+  "qualifies": "Lehigh Acres has about 86,784 people.",
+  "osm": "way/33614816",
+  "wikidata": "Q960225",
+  "style": "florida",
+  "maintainers": [
+    "unbowedgod"
+  ],
+  "photos": [
+    850,
+    1955,
+    4463
+  ],
+  "counts": {
+    "mapped": 16413,
+    "drawn": 16413,
+    "recorded": 0,
+    "floors": 3,
+    "guessed": 16410,
+    "sections": 13,
+    "bridges": 5,
+    "trees": 19710,
+    "mappedTrees": 25,
+    "canopy": 19685,
+    "measured": 16403,
+    "notMeasured": 10
+  },
+  "relief": 4,
+  "built": "2026-12-27",
+  "added": "2026-12-27",
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights"
+    },
+    {
+      "name": "USDA NAIP through USGS",
+      "license": "Public domain",
+      "url": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip",
+      "used": "Aerial photos"
+    },
+    {
+      "name": "US Geological Survey 3DEP",
+      "license": "Public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "used": "Building heights and ground heights from the 2019 laser scan"
+    }
+  ],
+  "landmarks": [
+    {"id":"w374777571","name":"East County Regional Library","wikidata":"Q69954344","names":{}},
+    {"id":"w1167713984","name":"Harns Marsh Middle School","wikidata":"Q108532883","names":{}},
+    {"id":"w904335007","name":"Trinity Baptist Chapel"},
+    {"id":"w1155274908","name":"HCA Florida Lehigh Hospital"},
+    {"id":"w622174189","name":"Lehigh Acres Fire District Administration"}
+  ],
+  "measured": "2026-12-27",
+  "heights": "Measured by the 2019 laser scan where possible, otherwise from OpenStreetMap or estimated",
+  "view": {
+    "at": [
+      26.6229091,
+      -81.7163917
+    ],
+    "facing": 201,
+    "distance": 195,
+    "rise": 0.49
+  },
+  "walk": {
+    "at": [
+      26.6229576,
+      -81.7163696
+    ],
+    "facing": 242,
+    "rise": -0.08
+  },
+  "private": [
+    "w188895646",
+    "w188895650",
+    "w188895665",
+    "w188895683",
+    "w188895695",
+    "w188895700",
+    "w188895725",
+    "w188908760",
+    "w904333330",
+    "w939139232"
+  ]
+}

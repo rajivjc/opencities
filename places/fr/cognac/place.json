@@ -1,0 +1,183 @@
+{
+  "id": "fr/cognac",
+  "name": "Cognac",
+  "region": "Nouvelle-Aquitaine",
+  "country": "France",
+  "names": {
+    "zh": {
+      "name": "科尼亚克",
+      "region": "新阿基坦大区"
+    },
+    "es": {
+      "name": "Cognac",
+      "region": "Nueva Aquitania"
+    },
+    "fr": {
+      "name": "Cognac",
+      "region": "Nouvelle-Aquitaine"
+    },
+    "ja": {
+      "name": "コニャック",
+      "region": "ヌーヴェル＝アキテーヌ地域圏"
+    },
+    "de": {
+      "name": "Cognac",
+      "region": "Neu-Aquitanien"
+    },
+    "pt": {
+      "name": "Cognac",
+      "region": "Nouvelle-Aquitaine"
+    },
+    "it": {
+      "name": "Cognac",
+      "region": "Nuova Aquitania"
+    },
+    "ko": {
+      "name": "코냐크",
+      "region": "누벨아키텐"
+    },
+    "hi": {
+      "name": "Cognac",
+      "region": "Nouvelle-Aquitaine"
+    },
+    "pl": {
+      "name": "Cognac",
+      "region": "Nowa Akwitania"
+    },
+    "ru": {
+      "name": "Коньяк",
+      "region": "Новая Аквитания"
+    },
+    "he": {
+      "name": "Cognac",
+      "region": "Nouvelle-Aquitaine"
+    },
+    "fi": {
+      "name": "Cognac",
+      "region": "Uusi-Akvitania"
+    },
+    "ar": {
+      "name": "Cognac",
+      "region": "آكيتين الجديدة"
+    },
+    "id": {
+      "name": "Cognac",
+      "region": "Nouvelle-Aquitaine"
+    },
+    "tr": {
+      "name": "Cognac",
+      "region": "Nouvelle-Aquitaine"
+    },
+    "vi": {
+      "name": "Cognac",
+      "region": "Nouvelle-Aquitaine"
+    },
+    "ne": {
+      "name": "Cognac",
+      "region": "Nouvelle-Aquitaine"
+    },
+    "th": {
+      "name": "Cognac",
+      "region": "Nouvelle-Aquitaine"
+    }
+  },
+  "kind": "city",
+  "center": [
+    45.69316,
+    -0.32502
+  ],
+  "reach": 2500,
+  "population": 18448,
+  "populationSource": "https://www.openstreetmap.org/relation/111381",
+  "qualifies": "Cognac has about 18,448 people.",
+  "osm": "relation/111381",
+  "wikidata": "Q285",
+  "style": "bordeaux",
+  "maintainers": [
+    "cybrtheque"
+  ],
+  "photos": [
+    500,
+    1150,
+    2625
+  ],
+  "counts": {
+    "mapped": 19466,
+    "drawn": 19466,
+    "recorded": 18735,
+    "floors": 8,
+    "guessed": 723,
+    "sections": 4914,
+    "bridges": 60,
+    "trees": 31003,
+    "mappedTrees": 3293,
+    "canopy": 27710
+  },
+  "relief": 44,
+  "built": "2026-12-26",
+  "added": "2026-12-26",
+  "view": {
+    "at": [
+      45.6978,
+      -0.3307
+    ],
+    "facing": 70,
+    "distance": 400,
+    "rise": 0.32
+  },
+  "landmarks": [
+    {"id":"r1021866","name":"Château de Cognac","names":{"zh":"干邑城堡","es":"Castillo de Cognac","fr":"Château de Cognac","ja":"コニャック城","de":"Schloss Cognac","ru":"Коньяк","tr":"Cognac Kalesi"}},
+    {"id":"w65524349","name":"Porte Saint-Jacques","names":{"zh":"干邑老港塔门","fr":"Porte Saint-Jacques"}},
+    {"id":"w65519318","name":"Église Saint-Léger","names":{"zh":"干邑圣莱热教堂","fr":"Église Saint-Léger de Cognac","de":"St-Léger","hi":"सेंट-लेज़े दे कोन्याक चर्च"}},
+    {"id":"r1021846","name":"Hennessy","also":["w65526546"]},
+    {"id":"w705010386","name":"Fondation Martell"}
+  ],
+  "unfinished": [
+    {
+      "id": "w65516423",
+      "why": "Taken down. IGN's laser scan shows open ground here, and its aerial photo a building site.",
+      "source": "https://www.data.gouv.fr/datasets/mns-lidar-hd",
+      "checked": "2026-12-26"
+    }
+  ],
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "The mountains beyond the map"
+    },
+    {
+      "name": "IGN, LiDAR HD",
+      "license": "Licence Ouverte 2.0",
+      "url": "https://www.data.gouv.fr/datasets/mnt-lidar-hd",
+      "used": "Ground heights"
+    },
+    {
+      "name": "IGN, BD TOPO",
+      "license": "Licence Ouverte 2.0",
+      "url": "https://geoservices.ign.fr/bdtopo",
+      "used": "Heights of buildings up to the gutter, and what their roofs and walls are made of"
+    },
+    {
+      "name": "IGN, BD ORTHO",
+      "license": "Licence Ouverte 2.0",
+      "url": "https://geoservices.ign.fr/bdortho",
+      "used": "Aerial photos, and where trees stand in parks"
+    }
+  ],
+  "walk": {
+    "at": [
+      45.698045,
+      -0.330999
+    ],
+    "facing": 137,
+    "rise": -0.12
+  }
+}

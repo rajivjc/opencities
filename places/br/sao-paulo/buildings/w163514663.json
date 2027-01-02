@@ -1,0 +1,39 @@
+{
+  "id": "w163514663",
+  "name": "Plataforma da Estação Pinheiros",
+  "by": "Iucarassi",
+  "shapeSources": [
+    "https://www.openstreetmap.org/way/163514663",
+    "https://www.openstreetmap.org/way/228077973",
+    "https://www.openstreetmap.org/way/228077974",
+    "https://www.openstreetmap.org/way/734284595",
+    "https://www.openstreetmap.org/way/163117998",
+    "https://commons.wikimedia.org/wiki/File:Pinheiros,_Linha_9-Esmeralda_da_CPTM_,_S%C3%A3o_Paulo,_Brazil.jpg",
+    "https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_Pinheiros_da_CPTM_-_panoramio.jpg",
+    "https://commons.wikimedia.org/wiki/File:Plataforma_Esta%C3%A7%C3%A3o_Pinheiros_Linha_9_(2).jpg",
+    "https://commons.wikimedia.org/wiki/File:Plataforma_Esta%C3%A7%C3%A3o_Pinheiros_Linha_9_(4).jpg",
+    "https://commons.wikimedia.org/wiki/File:Plataforma_Esta%C3%A7%C3%A3o_Pinheiros_Linha_9_(5).jpg",
+    "https://commons.wikimedia.org/wiki/File:Plataforma_Esta%C3%A7%C3%A3o_Pinheiros_Linha_9.jpg"
+  ],
+  "notes": "The Pinheiros shelter extends past both ends of the train. The upper hall and transfer passage have separate outlines. The island surface belongs to the railway. Dimensions, heights and colors are estimates from the mapped outline and photographs.",
+  "sections": [
+    {"outline":[[-23.5675,-46.7026055],[-23.5673728,-46.7026529],[-23.5674062,-46.7027606],[-23.567534,-46.702713]],"base":5.03,"top":5.34,"wall":"#525856","roofColor":"#525856","windows":"none"},
+    {"outline":[[-23.5674559,-46.7026844],[-23.5674547,-46.7026803],[-23.5674506,-46.7026818],[-23.5674519,-46.7026859]],"top":5.04,"wall":"#a64c38","roofColor":"#a64c38","windows":"none"},
+    {"outline":[[-23.5672112,-46.7027123],[-23.5670919,-46.7027557],[-23.5669726,-46.7027991],[-23.5668533,-46.7028425],[-23.566734,-46.7028859],[-23.5666147,-46.7029293],[-23.5666477,-46.7030372],[-23.566767,-46.7029938],[-23.5668863,-46.7029504],[-23.5670056,-46.7029069],[-23.5671249,-46.7028635],[-23.5672443,-46.7028201]],"base":5.03,"top":5.34,"wall":"#525856","roofColor":"#525856","windows":"none"},
+    {"outline":[[-23.5671707,-46.7027892],[-23.5671695,-46.7027851],[-23.5671654,-46.7027866],[-23.5671667,-46.7027907]],"top":5.04,"wall":"#a64c38","roofColor":"#a64c38","windows":"none"},
+    {"outline":[[-23.5670514,-46.7028326],[-23.5670502,-46.7028285],[-23.5670461,-46.70283],[-23.5670474,-46.7028341]],"top":5.04,"wall":"#a64c38","roofColor":"#a64c38","windows":"none"},
+    {"outline":[[-23.5669321,-46.702876],[-23.5669309,-46.7028719],[-23.5669268,-46.7028734],[-23.5669281,-46.7028775]],"top":5.04,"wall":"#a64c38","roofColor":"#a64c38","windows":"none"},
+    {"outline":[[-23.5668128,-46.7029194],[-23.5668116,-46.7029154],[-23.5668075,-46.7029168],[-23.5668087,-46.7029209]],"top":5.04,"wall":"#a64c38","roofColor":"#a64c38","windows":"none"},
+    {"outline":[[-23.5666935,-46.7029629],[-23.5666923,-46.7029588],[-23.5666882,-46.7029603],[-23.5666894,-46.7029643]],"top":5.04,"wall":"#a64c38","roofColor":"#a64c38","windows":"none"},
+    {"outline":[[-23.5662057,-46.7030782],[-23.5660878,-46.7031212],[-23.56597,-46.7031642],[-23.5658521,-46.7032072],[-23.5657343,-46.7032501],[-23.5656165,-46.7032929],[-23.5654986,-46.7033352],[-23.565531,-46.7034432],[-23.5656492,-46.7034008],[-23.5657672,-46.703358],[-23.5658852,-46.703315],[-23.566003,-46.703272],[-23.5661208,-46.703229],[-23.5662387,-46.7031861]],"base":5.03,"top":5.34,"wall":"#525856","roofColor":"#525856","windows":"none"},
+    {"outline":[[-23.5661659,-46.7031549],[-23.5661647,-46.7031508],[-23.5661606,-46.7031523],[-23.5661618,-46.7031564]],"top":5.04,"wall":"#a64c38","roofColor":"#a64c38","windows":"none"},
+    {"outline":[[-23.5660481,-46.7031979],[-23.5660468,-46.7031938],[-23.5660427,-46.7031953],[-23.566044,-46.7031994]],"top":5.04,"wall":"#a64c38","roofColor":"#a64c38","windows":"none"},
+    {"outline":[[-23.5659302,-46.7032409],[-23.565929,-46.7032368],[-23.5659249,-46.7032383],[-23.5659261,-46.7032424]],"top":5.04,"wall":"#a64c38","roofColor":"#a64c38","windows":"none"},
+    {"outline":[[-23.5658124,-46.7032839],[-23.5658111,-46.7032799],[-23.5658071,-46.7032814],[-23.5658083,-46.7032854]],"top":5.04,"wall":"#a64c38","roofColor":"#a64c38","windows":"none"},
+    {"outline":[[-23.5656945,-46.7033268],[-23.5656932,-46.7033227],[-23.5656891,-46.7033242],[-23.5656904,-46.7033283]],"top":5.04,"wall":"#a64c38","roofColor":"#a64c38","windows":"none"},
+    {"outline":[[-23.5655765,-46.7033694],[-23.5655753,-46.7033653],[-23.5655712,-46.7033667],[-23.5655724,-46.7033708]],"top":5.04,"wall":"#a64c38","roofColor":"#a64c38","windows":"none"},
+    {"outline":[[-23.5673882,-46.7027486],[-23.567361,-46.7026609],[-23.5672598,-46.7026981],[-23.5672869,-46.7027859]],"base":7.9,"top":8.55,"wall":"#a64c38","roofColor":"#a64c38","windows":"none"},
+    {"outline":[[-23.5673436,-46.7027609],[-23.5673413,-46.7027534],[-23.5673345,-46.7027559],[-23.5673368,-46.7027634]],"top":8,"wall":"#a64c38","roofColor":"#a64c38","windows":"none"},
+    {"outline":[[-23.5673253,-46.7027014],[-23.567323,-46.702694],[-23.5673162,-46.7026965],[-23.5673185,-46.7027039]],"top":8,"wall":"#a64c38","roofColor":"#a64c38","windows":"none"}
+  ]
+}

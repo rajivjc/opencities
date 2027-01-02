@@ -1,0 +1,576 @@
+{
+  "source": "OpenStreetMap contributors and Wikidata",
+  "license": "ODbL",
+  "read": "2026-12-27",
+  "buildings": {
+    "r13533954": {
+      "address": "5150 Tamiami Trail",
+      "hours": "Mo-Su 09:00-20:00"
+    },
+    "w1016242568": {
+      "address": "100 Marina View Drive"
+    },
+    "w1017034158": {
+      "address": "1150 North Tuttle Avenue"
+    },
+    "w1017466405": {
+      "address": "235 Cocoanut Avenue"
+    },
+    "w1017466406": {
+      "address": "235 Cocoanut Avenue"
+    },
+    "w1017466407": {
+      "address": "235 Cocoanut Avenue"
+    },
+    "w1017466408": {
+      "address": "235 Cocoanut Avenue"
+    },
+    "w1017466409": {
+      "address": "235 Cocoanut Avenue"
+    },
+    "w1017466424": {
+      "address": "1350 5th Street"
+    },
+    "w1017466436": {
+      "address": "710 North Lemon Avenue"
+    },
+    "w1021996953": {
+      "address": "320 Central Avenue"
+    },
+    "w1062471037": {
+      "address": "1224 Boulevard of the Arts"
+    },
+    "w1062471952": {
+      "address": "401 Quay Commons"
+    },
+    "w1070121702": {
+      "hours": "Mo-Th,Su 16:00-21:30; Fr-Sa 16:00-22:30"
+    },
+    "w1123703347": {
+      "address": "1000 Washington Boulevard"
+    },
+    "w1138177037": {
+      "address": "3242 Southgate Circle",
+      "hours": "Tu-Fr 09:00-19:00"
+    },
+    "w1138177038": {
+      "address": "3240 Southgate Circle"
+    },
+    "w1181238727": {
+      "address": "988 Boulevard of the Arts"
+    },
+    "w1181238728": {
+      "address": "888 Boulevard of the Arts"
+    },
+    "w1222449661": {
+      "address": "1425 South Tamiami Trail"
+    },
+    "w1239780067": {
+      "address": "27 Fletcher Avenue"
+    },
+    "w1239785910": {
+      "address": "2650 Bahia Vista Street",
+      "hours": "Mo-Fr 09:30-17:00; We off"
+    },
+    "w1240915186": {
+      "address": "2677 South Tamiami Trail",
+      "hours": "Mo-Th 08:30-17:00; Fr 08:30-14:00"
+    },
+    "w1240926195": {
+      "address": "2222 South Tamiami Trail",
+      "hours": "24/7"
+    },
+    "w1313910436": {
+      "address": "990 Boulevard of the Arts"
+    },
+    "w140460019": {
+      "address": "2000 Main Street"
+    },
+    "w140464902": {
+      "address": "1771 Ringling Boulevard"
+    },
+    "w140464903": {
+      "address": "1777 Main Street"
+    },
+    "w140464907": {
+      "address": "1741 Main Street"
+    },
+    "w140464915": {
+      "address": "1330 Main Street",
+      "record": "https://npgallery.nps.gov/AssetDetail/NRIS/98001154"
+    },
+    "w140464916": {
+      "address": "101 South Gulfstream Avenue"
+    },
+    "w140464921": {
+      "address": "1819 Main Street"
+    },
+    "w140464925": {
+      "address": "1451 1st Street",
+      "hours": "Mo-Su 08:00-21:00"
+    },
+    "w140464930": {
+      "address": "1800 2nd Street"
+    },
+    "w140464933": {
+      "address": "100 Central Avenue"
+    },
+    "w140464939": {
+      "address": "33 South Gulfstream Avenue"
+    },
+    "w140465681": {
+      "address": "1605 Main Street"
+    },
+    "w140465687": {
+      "address": "22 North Lemon Avenue",
+      "hours": "Mo-Tu 09:00-24:00; We-Sa 09:00-01:00; Su 10:00-24:00"
+    },
+    "w140466551": {
+      "entry": "free"
+    },
+    "w140576802": {
+      "address": "340 South Palm Avenue"
+    },
+    "w140576804": {
+      "address": "435 South Gulfstream Avenue"
+    },
+    "w140576810": {
+      "address": "707 South Gulfstream Avenue"
+    },
+    "w140579299": {
+      "address": "506 Burns Court",
+      "hours": "14:00-22:00"
+    },
+    "w140579984": {
+      "address": "1223 Boulevard of the Arts"
+    },
+    "w140579987": {
+      "address": "800 North Tamiami Trail"
+    },
+    "w140579991": {
+      "address": "750 N Tamiami Trail"
+    },
+    "w142122718": {
+      "address": "1359 Main Street",
+      "hours": "07:30-21:00"
+    },
+    "w142122719": {
+      "address": "2 North Tamiami Trail"
+    },
+    "w142122724": {
+      "website": "http://www.sarasotaopera.org/",
+      "record": "https://npgallery.nps.gov/AssetDetail/NRIS/84003835"
+    },
+    "w142122952": {
+      "address": "1221 North Palm Avenue",
+      "record": "https://npgallery.nps.gov/AssetDetail/NRIS/84003837"
+    },
+    "w142124549": {
+      "address": "40 South Pineapple Avenue"
+    },
+    "w142673312": {
+      "address": "1515 Ringling Boulevard"
+    },
+    "w142673321": {
+      "address": "1626 Ringling Boulevard"
+    },
+    "w142673330": {
+      "address": "99 South Orange Avenue"
+    },
+    "w142673335": {
+      "address": "1549 Ringling Boulevard"
+    },
+    "w142673357": {
+      "address": "1661 Ringling Blvd"
+    },
+    "w1496732835": {
+      "address": "1558 4th Street"
+    },
+    "w1537317575": {
+      "address": "1501 North Orange Avenue"
+    },
+    "w156813144": {
+      "address": "2031 Bay Street",
+      "hours": "Mo-Su 07:00-22:00",
+      "entry": "free"
+    },
+    "w1597368657": {
+      "hours": "Mo-Su 07:00-24:00",
+      "entry": "free"
+    },
+    "w1597368658": {
+      "hours": "Mo-Su 07:00-24:00",
+      "entry": "free"
+    },
+    "w163595935": {
+      "address": "1415 2nd Street"
+    },
+    "w172229067": {
+      "address": "1000 Boulevard of the Arts"
+    },
+    "w172229068": {
+      "website": "https://www.vanwezel.org/"
+    },
+    "w172230232": {
+      "address": "707 Tamiami Trail",
+      "hours": "Mo-Sa 10:00-17:00",
+      "entry": "free"
+    },
+    "w172230233": {
+      "address": "601 Tamiami Trail",
+      "record": "https://npgallery.nps.gov/AssetDetail/NRIS/11000241"
+    },
+    "w172230234": {
+      "address": "801 N Tamiami Trail",
+      "record": "https://npgallery.nps.gov/AssetDetail/NRIS/95000164"
+    },
+    "w172594175": {
+      "address": "855 South Tamiami Trail",
+      "hours": "Mo-Th 09:00-04:00; Fr-Sa 09:00-05:00; Su 09:00-04:00"
+    },
+    "w172594176": {
+      "address": "811 South Tamiami Trail"
+    },
+    "w172783953": {
+      "address": "480B North Tamiami Trail"
+    },
+    "w172783967": {
+      "address": "480A North Tamiami Trail"
+    },
+    "w172783973": {
+      "address": "430C North Tamiami Trail",
+      "hours": "Mo-Fr 07:00-15:00"
+    },
+    "w184696426": {
+      "address": "5401 Bay Shore Road"
+    },
+    "w189891058": {
+      "address": "5000 North Tamiami Trail"
+    },
+    "w296765711": {
+      "address": "975 University Parkway"
+    },
+    "w308005833": {
+      "address": "1375 South Tamiami Trail"
+    },
+    "w308005834": {
+      "address": "787 Washington Boulevard",
+      "hours": "05:00-23:00"
+    },
+    "w308005859": {
+      "address": "4301 North Washington Boulevard",
+      "hours": "05:00-22:00"
+    },
+    "w32451494": {
+      "address": "5401 Bay Shore Road",
+      "hours": "Mo-Su 10:00-17:00",
+      "website": "https://ringling.org/"
+    },
+    "w32451731": {
+      "address": "5401 Bay Shore Road",
+      "hours": "Mo-Su 10:00-17:00",
+      "entry": "ticket",
+      "website": "https://www.ringling.org/ca-dzan"
+    },
+    "w324898136": {
+      "address": "1224 South Tamiami Trail"
+    },
+    "w39683866": {
+      "address": "5555 N Tamiami Trail",
+      "website": "http://www.asolo.org/"
+    },
+    "w397015316": {
+      "address": "1301 N Tamiami Trail"
+    },
+    "w397015371": {
+      "address": "1301 N Tamiami Trail"
+    },
+    "w40022517": {
+      "address": "507 58th Street"
+    },
+    "w40022518": {
+      "address": "557 58th Street"
+    },
+    "w40022519": {
+      "address": "501 58th Street"
+    },
+    "w40022520": {
+      "address": "549 58th Street"
+    },
+    "w40022523": {
+      "address": "513 58th Street"
+    },
+    "w402891639": {
+      "address": "950 University Parkway"
+    },
+    "w402891640": {
+      "address": "850 University Parkway"
+    },
+    "w449763552": {
+      "address": "233 Benjamin Franklin Dr"
+    },
+    "w449794394": {
+      "address": "220 Sands Point Road"
+    },
+    "w458338911": {
+      "address": "401 South Palm Avenue"
+    },
+    "w458338924": {
+      "address": "265 South Orange Avenue",
+      "hours": "\"by appointment\""
+    },
+    "w458339068": {
+      "address": "330 South Orange Avenue",
+      "hours": "Mo-Fr 10:00-16:00; Sa 10:00-14:00; Su closed"
+    },
+    "w458345364": {
+      "address": "1600 Ken Thompson Parkway",
+      "website": "http://www.mote.org/"
+    },
+    "w458529139": {
+      "address": "888 South Orange Avenue"
+    },
+    "w490231362": {
+      "entry": "free"
+    },
+    "w573276233": {
+      "hours": "Mo-Fr 08:00-18:00; Sa, Su 12:00-16:00"
+    },
+    "w67219037": {
+      "address": "5401 Bay Shore Road"
+    },
+    "w67256680": {
+      "address": "5401 Bay Shore Road",
+      "hours": "Mo-Su 10:00-17:00"
+    },
+    "w681145594": {
+      "hours": "Mo-Fr 09:00-17:00; Sa-Su closed"
+    },
+    "w755037757": {
+      "website": "https://www.regmovies.com/theatres/regal-hollywood-sarasota/0467"
+    },
+    "w764414123": {
+      "address": "202 Tamiami Trail"
+    },
+    "w764414124": {
+      "address": "1290 Boulevard of the Arts"
+    },
+    "w764414126": {
+      "address": "1300 Blvd of the Arts"
+    },
+    "w766456242": {
+      "address": "1301 Main Street"
+    },
+    "w766456243": {
+      "address": "1255 North Palm Avenue"
+    },
+    "w810906234": {
+      "address": "1659 Fruitville Road"
+    },
+    "w831865835": {
+      "address": "99 Sunset Drive"
+    },
+    "w831865836": {
+      "address": "97 Sunset Drive"
+    },
+    "w831865837": {
+      "address": "101 Sunset Drive"
+    },
+    "w831865838": {
+      "address": "37 Sunset Drive"
+    },
+    "w832655293": {
+      "address": "600 Golden Gate Point"
+    },
+    "w832655295": {
+      "address": "350 Golden Gate Point"
+    },
+    "w832758323": {
+      "address": "5933 Washington Boulevard"
+    },
+    "w835105920": {
+      "record": "https://npgallery.nps.gov/AssetDetail/NRIS/01000683"
+    },
+    "w857926461": {
+      "address": "1343 Main Street"
+    },
+    "w860237419": {
+      "address": "1438 Blvd of the Arts"
+    },
+    "w860237421": {
+      "address": "1450 Blvd of the Arts"
+    },
+    "w871547109": {
+      "address": "1707 South Tamiami Trail"
+    },
+    "w871547128": {
+      "address": "1650 South Osprey Avenue",
+      "hours": "24/7"
+    },
+    "w871547132": {
+      "address": "1601 South Tamiami Trail",
+      "hours": "08:00-22:00"
+    },
+    "w888243013": {
+      "address": "624 South Palm Avenue"
+    },
+    "w888514083": {
+      "address": "300 South Pineapple Avenue"
+    },
+    "w891686104": {
+      "address": "3700 North Lockwood Ridge Road"
+    },
+    "w891686105": {
+      "address": "3709 North Lockwood Ridge Road"
+    },
+    "w891686108": {
+      "address": "3802 North Lockwood Ridge Road"
+    },
+    "w891686109": {
+      "address": "3710 North Lockwood Ridge Road"
+    },
+    "w891949915": {
+      "address": "1 North Tamiami Trail"
+    },
+    "w891949917": {
+      "address": "11 Sunset Drive"
+    },
+    "w891949919": {
+      "address": "446 Golden Gate Point"
+    },
+    "w891949936": {
+      "address": "166 Golden Gate Point"
+    },
+    "w891949937": {
+      "address": "650 Golden Gate Point"
+    },
+    "w894015539": {
+      "address": "240 South Tuttle Avenue"
+    },
+    "w894015541": {
+      "address": "124 South Tuttle Avenue"
+    },
+    "w894015548": {
+      "address": "2831 Ringling Boulevard",
+      "hours": "Mo-Fr 09:00-19:00; Sa 09:00-16:00; Su off"
+    },
+    "w894015552": {
+      "address": "2890 Ringling Boulevard"
+    },
+    "w894015553": {
+      "address": "3100 Fruitville Road"
+    },
+    "w894015564": {
+      "address": "201 South Tuttle Avenue"
+    },
+    "w894022175": {
+      "address": "120 S Tuttle Ave",
+      "hours": "Mo-Th 08:00-16:00, Fr 08:00-12:00"
+    },
+    "w894022176": {
+      "address": "80 South Tuttle Avenue"
+    },
+    "w906188253": {
+      "address": "2099 Adams Lane"
+    },
+    "w912628651": {
+      "address": "1490 Main St"
+    },
+    "w915598501": {
+      "address": "1415 Dr Martin Luther King Way"
+    },
+    "w915598502": {
+      "address": "1417 Dr Martin Luther King Way"
+    },
+    "w915598503": {
+      "address": "1425 Dr Martin Luther King Way"
+    },
+    "w915609121": {
+      "address": "1494 Dr Martin Luther King Way"
+    },
+    "w915616788": {
+      "address": "1845 34th Street"
+    },
+    "w915938426": {
+      "address": "2504 Gillespie Avenue"
+    },
+    "w915938427": {
+      "address": "1959 Dr Martin Luther King Way"
+    },
+    "w915938428": {
+      "address": "2730 North Links Avenue"
+    },
+    "w915938429": {
+      "address": "2740 North Osprey Avenue"
+    },
+    "w915938430": {
+      "address": "1760 24th Street"
+    },
+    "w915941947": {
+      "address": "2869 North Osprey Avenue"
+    },
+    "w915941948": {
+      "address": "3099 North Osprey Avenue"
+    },
+    "w915941949": {
+      "address": "1947 31st Street"
+    },
+    "w918065154": {
+      "address": "1844 17th Street"
+    },
+    "w918065155": {
+      "address": "1864 17th Street"
+    },
+    "w918065156": {
+      "address": "1761 17th Street"
+    },
+    "w918065157": {
+      "address": "1750 17th Street"
+    },
+    "w918065159": {
+      "address": "1723 North Orange Avenue"
+    },
+    "w918549974": {
+      "address": "1401 Ringling Boulevard"
+    },
+    "w919152148": {
+      "address": "1020 University Parkway"
+    },
+    "w920856074": {
+      "address": "1040 University Parkway"
+    },
+    "w941930319": {
+      "address": "4450 Northgate Court"
+    },
+    "w954883967": {
+      "address": "4800 Tamiami Trail"
+    },
+    "w956226348": {
+      "address": "4309 North Tamiami Trail"
+    },
+    "w959877065": {
+      "address": "600 North Washington Boulevard"
+    },
+    "w961214213": {
+      "address": "525 Kumquat Court"
+    },
+    "w961214657": {
+      "address": "1603 N Tamiami Trail"
+    },
+    "w996312052": {
+      "address": "2836 N Tamiami Trail"
+    },
+    "w996312060": {
+      "address": "1130 Greensboro Lane"
+    },
+    "w996312062": {
+      "address": "2700 N Tamiami Trail"
+    },
+    "w996312068": {
+      "address": "2621 Bradenton Road"
+    },
+    "w996505362": {
+      "address": "2710 North Tamiami Trail"
+    }
+  }
+}

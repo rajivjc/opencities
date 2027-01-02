@@ -1,0 +1,14 @@
+{
+  "id": "w1153252380",
+  "name": "Building",
+  "by": "unbowedgod",
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/way/1153252380/full.json",
+    "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_A_2018_LAS_2019/ept.json",
+    "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPPlus/ImageServer/exportImage?bbox=-81.6967173,26.5878093,-81.6962551,26.5882225&bboxSR=4326&imageSR=4326&size=480,480&adjustAspectRatio=false&format=jpg&compressionQuality=95&interpolation=RSP_BilinearInterpolation&f=image"
+  ],
+  "notes": "Survey A canopy correction from 10.5 m. A low side roof and a ridge near 6 m are separate from the two higher crowns crossing the footprint. The replacement height, roof form and colors are estimates. The mapped outline is retained.",
+  "sections": [
+    {"outline": [[26.5879566, -81.6964434], [26.5879594, -81.6965168], [26.587991, -81.6965153], [26.5879919, -81.6965398], [26.5880702, -81.6965361], [26.5880666, -81.6964383]], "base": 0, "top": 6.15, "roof": "gable", "wall": "#dcd6c9", "roofColor": "#9a958d", "windows": "separate", "roofHeight": 1.85}
+  ]
+}

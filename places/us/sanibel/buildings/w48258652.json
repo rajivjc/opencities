@@ -1,0 +1,270 @@
+{
+  "id": "w48258652",
+  "name": "J.N. \"Ding\" Darling Visitor and Education Center",
+  "by": "unbowedgod",
+  "facts": {
+    "height": {
+      "value": 13.7,
+      "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_A_2018_LAS_2019/ept.json",
+      "checked": "2026-12-27"
+    }
+  },
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/way/48258652/full.json",
+    "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_A_2018_LAS_2019/ept.json",
+    "https://www.fws.gov/sites/default/files/documents/low-cost-methods-to-reduce-bird-collisions-with-glass.pdf"
+  ],
+  "notes": "The 2018 USGS point cloud shows a 24 m ridge 13.7 m above local ground, with a lower hipped roof at either end. OSM sets the two projecting bays. The glazed entrance follows the USFWS photo on page 4. Roof color, window pattern and doorway placement are estimated. The separate walkway is omitted.",
+  "sections": [
+    {
+      "outline": [
+        [
+          26.4454277,
+          -82.1125695
+        ],
+        [
+          26.4452964,
+          -82.1123785
+        ],
+        [
+          26.4455241,
+          -82.1121834
+        ],
+        [
+          26.4456553,
+          -82.1123744
+        ]
+      ],
+      "top": 13.7,
+      "roof": "gable",
+      "roofHeight": 6.65,
+      "wall": "#e1daca",
+      "roofColor": "#9baea7",
+      "windows": "separate",
+      "ridge": "short"
+    },
+    {
+      "outline": [
+        [
+          26.4454753,
+          -82.1126387
+        ],
+        [
+          26.4457029,
+          -82.1124437
+        ],
+        [
+          26.4455933,
+          -82.1124275
+        ],
+        [
+          26.4454897,
+          -82.1125163
+        ]
+      ],
+      "top": 10.68,
+      "roof": "slope",
+      "roofHeight": 3.63,
+      "wall": "#e1daca",
+      "roofColor": "#9baea7",
+      "windows": "separate",
+      "slopeToward": 308
+    },
+    {
+      "outline": [
+        [
+          26.4454753,
+          -82.1126387
+        ],
+        [
+          26.4454277,
+          -82.1125695
+        ],
+        [
+          26.4454897,
+          -82.1125163
+        ]
+      ],
+      "top": 10.68,
+      "roof": "slope",
+      "roofHeight": 3.63,
+      "wall": "#e1daca",
+      "roofColor": "#9baea7",
+      "windows": "separate",
+      "slopeToward": 218
+    },
+    {
+      "outline": [
+        [
+          26.4457029,
+          -82.1124437
+        ],
+        [
+          26.4456553,
+          -82.1123744
+        ],
+        [
+          26.4455933,
+          -82.1124275
+        ]
+      ],
+      "top": 10.68,
+      "roof": "slope",
+      "roofHeight": 3.63,
+      "wall": "#e1daca",
+      "roofColor": "#9baea7",
+      "windows": "separate",
+      "slopeToward": 38
+    },
+    {
+      "outline": [
+        [
+          26.4452475,
+          -82.1123072
+        ],
+        [
+          26.4454751,
+          -82.1121121
+        ],
+        [
+          26.4454603,
+          -82.112238
+        ],
+        [
+          26.4453602,
+          -82.1123238
+        ]
+      ],
+      "top": 10.68,
+      "roof": "slope",
+      "roofHeight": 3.63,
+      "wall": "#e1daca",
+      "roofColor": "#9baea7",
+      "windows": "separate",
+      "slopeToward": 128
+    },
+    {
+      "outline": [
+        [
+          26.4452475,
+          -82.1123072
+        ],
+        [
+          26.4452964,
+          -82.1123785
+        ],
+        [
+          26.4453602,
+          -82.1123238
+        ]
+      ],
+      "top": 10.68,
+      "roof": "slope",
+      "roofHeight": 3.63,
+      "wall": "#e1daca",
+      "roofColor": "#9baea7",
+      "windows": "separate",
+      "slopeToward": 218
+    },
+    {
+      "outline": [
+        [
+          26.4454751,
+          -82.1121121
+        ],
+        [
+          26.4455241,
+          -82.1121834
+        ],
+        [
+          26.4454603,
+          -82.112238
+        ]
+      ],
+      "top": 10.68,
+      "roof": "slope",
+      "roofHeight": 3.63,
+      "wall": "#e1daca",
+      "roofColor": "#9baea7",
+      "windows": "separate",
+      "slopeToward": 38
+    },
+    {
+      "outline": [
+        [
+          26.4453078,
+          -82.1124557
+        ],
+        [
+          26.4452765,
+          -82.1124101
+        ],
+        [
+          26.4453225,
+          -82.1123707
+        ],
+        [
+          26.4453538,
+          -82.1124163
+        ]
+      ],
+      "top": 8.21,
+      "roof": "gable",
+      "roofHeight": 1.22,
+      "wall": "#e1daca",
+      "roofColor": "#9baea7",
+      "windows": "none"
+    },
+    {
+      "outline": [
+        [
+          26.4455419,
+          -82.1122551
+        ],
+        [
+          26.4455106,
+          -82.1122094
+        ],
+        [
+          26.4455638,
+          -82.1121639
+        ],
+        [
+          26.4455951,
+          -82.1122095
+        ]
+      ],
+      "top": 8.21,
+      "roof": "gable",
+      "roofHeight": 1.22,
+      "wall": "#e1daca",
+      "roofColor": "#9baea7",
+      "windows": "none"
+    },
+    {
+      "outline": [
+        [
+          26.4455887,
+          -82.1122007
+        ],
+        [
+          26.4455698,
+          -82.1121731
+        ],
+        [
+          26.4455708,
+          -82.1121723
+        ],
+        [
+          26.4455897,
+          -82.1121998
+        ]
+      ],
+      "top": 6.45,
+      "base": 3.24,
+      "wall": "#455d5d",
+      "roofColor": "#9baea7",
+      "windows": "glass"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+ "id": "w483555579",
+ "name": "Saint Louis Art Museum, East Building",
+ "by": "trxphxle",
+ "facts": {
+  "height": {
+   "value": 8.5,
+   "source": "https://www.usgs.gov/3d-elevation-program",
+   "checked": "2026-12-26"
+  }
+ },
+ "shapeSources": [
+  "https://www.openstreetmap.org/way/483555579",
+  "https://www.usgs.gov/3d-elevation-program",
+  "https://commons.wikimedia.org/wiki/Category:Saint_Louis_Art_Museum"
+ ],
+ "notes": "The outline is from OpenStreetMap and the heights are from the 2017 laser scan. Its dark concrete is estimated from the aerial photo.",
+ "sections": [
+  {
+   "outline": [
+    [
+     38.6389799,
+     -90.2938778
+    ],
+    [
+     38.6390742,
+     -90.2940331
+    ],
+    [
+     38.6389978,
+     -90.2941078
+    ],
+    [
+     38.6389709,
+     -90.2940618
+    ],
+    [
+     38.6387822,
+     -90.2942458
+    ],
+    [
+     38.6388541,
+     -90.2943666
+    ],
+    [
+     38.63889,
+     -90.2943321
+    ],
+    [
+     38.638926,
+     -90.2943896
+    ],
+    [
+     38.63889,
+     -90.2944241
+    ],
+    [
+     38.6389619,
+     -90.2945506
+    ],
+    [
+     38.6388137,
+     -90.2946943
+    ],
+    [
+     38.638634,
+     -90.2943896
+    ],
+    [
+     38.6385487,
+     -90.2944701
+    ],
+    [
+     38.6384274,
+     -90.2942688
+    ],
+    [
+     38.6386071,
+     -90.2940906
+    ],
+    [
+     38.6384139,
+     -90.2937628
+    ],
+    [
+     38.6385667,
+     -90.2936133
+    ],
+    [
+     38.6386475,
+     -90.2937456
+    ],
+    [
+     38.6388631,
+     -90.2935443
+    ],
+    [
+     38.6390293,
+     -90.2938318
+    ]
+   ],
+   "base": 0,
+   "top": 8.5,
+   "wall": "#6d6a66",
+   "roofColor": "#c4c2bc",
+   "windows": "bands"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "w524772755",
+  "name": "Outbuilding",
+  "by": "unbowedgod",
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/way/524772755/full.json",
+    "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_B_2018_LAS_2019/ept.json"
+  ],
+  "notes": "Survey B recorded overhanging canopy next to overridden w524772756 on this 43 square meter outbuilding. Single-story height and colors estimated. Checked 2026-12-27.",
+  "sections": [
+    {
+      "outline": [
+        [
+          26.3290397,
+          -81.7692581
+        ],
+        [
+          26.3290061,
+          -81.7693359
+        ],
+        [
+          26.3289664,
+          -81.7693037
+        ],
+        [
+          26.3290049,
+          -81.7692312
+        ]
+      ],
+      "top": 3.5,
+      "wall": "#d5cfc2",
+      "roofColor": "#9b9d99",
+      "windows": "none",
+      "roof": "gable",
+      "roofHeight": 0.6
+    }
+  ]
+}

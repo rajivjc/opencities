@@ -1,0 +1,63 @@
+{
+  "id": "w541240469",
+  "name": "Building on Rua António Pedro",
+  "by": "ee02217",
+  "shapeSources": [
+    "https://dados.gov.pt/pt/datasets/ortofotos-25-cm-portugal-continental-2025/",
+    "https://github.com/ee02217/opencities/blob/pr-pictures/lisbon-clay-roofs-ee02217-cc-by-4.0.jpg",
+    "https://www.openstreetmap.org/way/541240469"
+  ],
+  "notes": "The heights and the slopes of the roof are measured in the national laser scan of 2024 (height models of 50 cm), and the colors are from the official aerial photo of 2025. The outline is OpenStreetMap's.",
+  "sections": [
+    {
+      "outline": [
+        [
+          38.7284161,
+          -9.1354152
+        ],
+        [
+          38.7285535,
+          -9.1354036
+        ],
+        [
+          38.7285562,
+          -9.1354831
+        ],
+        [
+          38.7284215,
+          -9.1354946
+        ]
+      ],
+      "top": 20.0,
+      "roof": "slope",
+      "roofHeight": 3.0,
+      "slopeToward": 274,
+      "roofColor": "#96604d"
+    },
+    {
+      "outline": [
+        [
+          38.7285535,
+          -9.1354036
+        ],
+        [
+          38.7284161,
+          -9.1354152
+        ],
+        [
+          38.7284125,
+          -9.1353622
+        ],
+        [
+          38.7285517,
+          -9.1353507
+        ]
+      ],
+      "top": 20.0,
+      "roof": "slope",
+      "roofHeight": 2.0,
+      "slopeToward": 94,
+      "roofColor": "#96604d"
+    }
+  ]
+}

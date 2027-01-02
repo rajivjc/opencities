@@ -1,0 +1,5 @@
+# What we learned building Cognac
+
+- **Compare a large block with the aerial photo before you shape it.** OpenStreetMap still had Hennessy's block by the old gate at its full size, 12,000 m². IGN's laser scan and aerial photo both show the part toward the château as a building site, and the building beside it was gone. The scan's surface minus its bare ground (MNS minus MNT) shows such holes at once.
+- **France's surface model can shape a whole quay without drawing.** `site/scripts/art/cognac.mjs` cuts each outline into rectangles where that explains the measured heights best, until each is flat or one even slope. Eight buildings took a few seconds, and most are within 1 m of the scan on average. Try the direction of each long wall and let a slope face any way, or the wings of an old castle turn into saw teeth. Never let a slope go beyond the measured heights, or narrow pieces grow spikes.
+- **Take the round towers out first.** The method makes steps of them, so the gate and the château's tower are drawn by hand at the spot the scan gives.

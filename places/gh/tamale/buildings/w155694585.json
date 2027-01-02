@@ -1,0 +1,155 @@
+{
+ "id": "w155694585",
+ "name": "Tamale Central Mosque",
+ "by": "dickinsonre",
+ "facts": {},
+ "shapeSources": [
+  "https://www.openstreetmap.org/way/155694585",
+  "https://commons.wikimedia.org/wiki/File:Tamale_Central_Mosque_2024_View.jpg"
+ ],
+ "notes": "Plain blocks on purpose, because we found no date or architect that shows the design is out of copyright. The outline is from OpenStreetMap. No source for a height was found, so the heights, the spots of the dome and the minaret, and the colors are estimated from an open photo.",
+ "sections": [
+  {
+   "outline": [
+    [
+     9.4018907,
+     -0.8413513
+    ],
+    [
+     9.4019766,
+     -0.8409057
+    ],
+    [
+     9.4017111,
+     -0.8408532
+    ],
+    [
+     9.4016253,
+     -0.8412988
+    ]
+   ],
+   "top": 13,
+   "wall": "#eee6d4",
+   "windows": "none",
+   "roofColor": "#e6dfcf"
+  },
+  {
+   "outline": [
+    [
+     9.4018197,
+     -0.8410046
+    ],
+    [
+     9.4018406,
+     -0.8410123
+    ],
+    [
+     9.4018581,
+     -0.8410261
+    ],
+    [
+     9.4018706,
+     -0.8410448
+    ],
+    [
+     9.4018767,
+     -0.8410664
+    ],
+    [
+     9.4018759,
+     -0.8410889
+    ],
+    [
+     9.4018683,
+     -0.8411101
+    ],
+    [
+     9.4018546,
+     -0.8411278
+    ],
+    [
+     9.4018362,
+     -0.8411404
+    ],
+    [
+     9.4018148,
+     -0.8411466
+    ],
+    [
+     9.4017926,
+     -0.8411458
+    ],
+    [
+     9.4017717,
+     -0.8411381
+    ],
+    [
+     9.4017542,
+     -0.8411242
+    ],
+    [
+     9.4017417,
+     -0.8411056
+    ],
+    [
+     9.4017356,
+     -0.841084
+    ],
+    [
+     9.4017364,
+     -0.8410615
+    ],
+    [
+     9.401744,
+     -0.8410403
+    ],
+    [
+     9.4017577,
+     -0.8410226
+    ],
+    [
+     9.4017761,
+     -0.84101
+    ],
+    [
+     9.4017975,
+     -0.8410038
+    ]
+   ],
+   "top": 24,
+   "wall": "#4f9d86",
+   "windows": "none",
+   "base": 13,
+   "roof": "dome",
+   "roofHeight": 8,
+   "roofColor": "#4f9d86"
+  },
+  {
+   "outline": [
+    [
+     9.4016277,
+     -0.841298
+    ],
+    [
+     9.4016366,
+     -0.8412515
+    ],
+    [
+     9.4016826,
+     -0.8412605
+    ],
+    [
+     9.4016736,
+     -0.841307
+    ]
+   ],
+   "top": 27,
+   "wall": "#eee6d4",
+   "windows": "none",
+   "base": 13,
+   "roof": "pointed",
+   "roofHeight": 2,
+   "roofColor": "#4f9d86"
+  }
+ ]
+}

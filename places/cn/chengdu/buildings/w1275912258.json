@@ -1,0 +1,66 @@
+{
+ "id": "w1275912258",
+ "name": "Courtyard House, Kuanzhai Alley",
+ "by": "tongtongflyaway",
+ "shapeSources": [
+  "https://www.openstreetmap.org/way/1275912258",
+  "https://news.sina.cn/sa/2008-06-13/detail-ikknscsk3847155.d.html",
+  "https://commons.wikimedia.org/wiki/File:Wide_and_Narrow_Alleys%2C_Chengdu_(20240905).jpg",
+  "https://commons.wikimedia.org/wiki/File:Narrow_Lane_of_Chengdu.jpg"
+ ],
+ "notes": "The map has only the outline of the lot. The report on its restoration says that the houses are mostly of one floor, with parts of two, and all have a patio. Where each patio and second floor is, and every height, are estimates.",
+ "sections": [
+  {
+   "outline": [
+    [30.6655376, 104.0514061],
+    [30.6654806, 104.0515218],
+    [30.6655459, 104.0515653],
+    [30.6656029, 104.0514496]
+   ],
+   "top": 0.25,
+   "wall": "#a7a39a",
+   "roofColor": "#b1ada3",
+   "windows": "none"
+  },
+  {
+   "outline": [
+    [30.6655418, 104.0514165],
+    [30.6654904, 104.0515208],
+    [30.6655417, 104.0515549],
+    [30.6655931, 104.0514506]
+   ],
+   "base": 0.25,
+   "top": 3.9,
+   "wall": "#8d8b85",
+   "windows": "separate"
+  },
+  {
+   "outline": [
+    [30.6655376, 104.0514061],
+    [30.6654806, 104.0515218],
+    [30.6655459, 104.0515653],
+    [30.6656029, 104.0514496]
+   ],
+   "base": 3.6,
+   "top": 6.21,
+   "roof": "gable",
+   "roofHeight": 2.31,
+   "wall": "#93918b",
+   "roofColor": "#6b6f70",
+   "windows": "none"
+  },
+  {
+   "outline": [
+    [30.6655685, 104.0514267],
+    [30.6655115, 104.0515424],
+    [30.6655149, 104.0515447],
+    [30.6655719, 104.051429]
+   ],
+   "base": 5.81,
+   "top": 6.56,
+   "wall": "#54585a",
+   "roofColor": "#54585a",
+   "windows": "none"
+  }
+ ]
+}

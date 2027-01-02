@@ -1,0 +1,7 @@
+{"source":"OpenStreetMap contributors and Wikidata","license":"ODbL","read":"2026-12-26",
+"sights":{
+"n431363823":{"kind":"peak","name":"Dunkery Beacon","at":[51.1627865,-3.5866757],"elevation":519,"wikidata":"Q5315367","names":{"fr":"Dunkery Hill","ja":"ダンカリー峰","pl":"Dunkery Hill","he":"דאנקרי ביקון"}},
+"n668104311":{"kind":"peak","name":"Wind Hill","at":[51.228924,-3.8064465],"elevation":261,"wikidata":"Q8023924"},
+"n2802039110":{"kind":"peak","name":"Haddon Hill","at":[51.0473937,-3.4829129],"elevation":355,"wikidata":"Q18640352"},
+"n5673272098":{"kind":"peak","name":"Selworthy Beacon","at":[51.220816,-3.5495047],"elevation":308,"wikidata":"Q15275975"}
+}}

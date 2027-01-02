@@ -1,0 +1,188 @@
+{
+  "id": "w286371822",
+  "name": "Bailey-Matthews National Shell Museum & Aquarium",
+  "by": "unbowedgod",
+  "facts": {
+    "height": {
+      "value": 12.2,
+      "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_A_2018_LAS_2019/ept.json",
+      "checked": "2026-12-27"
+    }
+  },
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/way/286371822/full.json",
+    "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_A_2018_LAS_2019/ept.json",
+    "https://commons.wikimedia.org/wiki/File:Bailey_Matthews,_Sanibel,_Florida.JPG"
+  ],
+  "notes": "USGS Southwest Florida A 2018 returns place the west clerestory peak 12.2 m above nearby ground. Two intersecting octagons follow the scan and OSM. The east roof pitches more steeply. Window spacing, eaves and taupe finishes are approximate, based on the exterior photo. The model reflects the scan era.",
+  "sections": [
+    {
+      "outline": [
+        [
+          26.4382068,
+          -82.0925113
+        ],
+        [
+          26.4382898,
+          -82.092604
+        ],
+        [
+          26.4382898,
+          -82.0927302
+        ],
+        [
+          26.4382068,
+          -82.0928229
+        ],
+        [
+          26.4380938,
+          -82.0928229
+        ],
+        [
+          26.4380108,
+          -82.0927302
+        ],
+        [
+          26.4380108,
+          -82.092604
+        ],
+        [
+          26.4380938,
+          -82.0925113
+        ]
+      ],
+      "top": 12.0,
+      "roof": "pointed",
+      "roofHeight": 6.24,
+      "wall": "#b8ac9a",
+      "roofColor": "#b6bdbe",
+      "windows": "separate"
+    },
+    {
+      "outline": [
+        [
+          26.4381654,
+          -82.0926653
+        ],
+        [
+          26.4382282,
+          -82.0927354
+        ],
+        [
+          26.4382282,
+          -82.0928353
+        ],
+        [
+          26.4381654,
+          -82.0929055
+        ],
+        [
+          26.4380759,
+          -82.0929055
+        ],
+        [
+          26.4380131,
+          -82.0928353
+        ],
+        [
+          26.4380131,
+          -82.0927354
+        ],
+        [
+          26.4380759,
+          -82.0926653
+        ]
+      ],
+      "top": 5.55,
+      "wall": "#bcae9d",
+      "roofColor": "#d4d2c9",
+      "windows": "none"
+    },
+    {
+      "outline": [
+        [
+          26.4381658,
+          -82.0926642
+        ],
+        [
+          26.4382291,
+          -82.092735
+        ],
+        [
+          26.4382291,
+          -82.0928358
+        ],
+        [
+          26.4381658,
+          -82.0929066
+        ],
+        [
+          26.4380755,
+          -82.0929066
+        ],
+        [
+          26.4380121,
+          -82.0928358
+        ],
+        [
+          26.4380121,
+          -82.092735
+        ],
+        [
+          26.4380755,
+          -82.0926642
+        ]
+      ],
+      "top": 10.87,
+      "base": 5.5,
+      "roof": "pointed",
+      "roofHeight": 3.05,
+      "wall": "#bcae9d",
+      "roofColor": "#d4d2c9",
+      "windows": "separate"
+    },
+    {
+      "outline": [
+        [
+          26.4381405,
+          -82.0927319
+        ],
+        [
+          26.4381685,
+          -82.0927631
+        ],
+        [
+          26.4381685,
+          -82.0928076
+        ],
+        [
+          26.4381405,
+          -82.0928389
+        ],
+        [
+          26.4381007,
+          -82.0928389
+        ],
+        [
+          26.4380727,
+          -82.0928076
+        ],
+        [
+          26.4380727,
+          -82.0927631
+        ],
+        [
+          26.4381007,
+          -82.0927319
+        ]
+      ],
+      "top": 12.2,
+      "base": 7.78,
+      "roof": "pointed",
+      "roofHeight": 1.22,
+      "wall": "#cbbfac",
+      "roofColor": "#d4d2c9",
+      "windows": "separate"
+    }
+  ]
+}

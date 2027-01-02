@@ -1,0 +1,14 @@
+{
+  "id": "w1116409675",
+  "name": "Building",
+  "by": "unbowedgod",
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/way/1116409675/full.json",
+    "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_A_2018_LAS_2019/ept.json",
+    "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPPlus/ImageServer/exportImage?bbox=-81.7131843,26.6262009,-81.7126417,26.626686&bboxSR=4326&imageSR=4326&size=480,480&adjustAspectRatio=false&format=jpg&compressionQuality=95&interpolation=RSP_BilinearInterpolation&f=image"
+  ],
+  "notes": "Survey A canopy correction from 12.5 m. Tree returns on opposite sides span the footprint above a broad lower group at 4 to 6 m. The replacement height, roof form and colors are estimates. The mapped outline is retained.",
+  "sections": [
+    {"outline": [[26.6263803, -81.7129998], [26.6263796, -81.7129623], [26.6263557, -81.7129628], [26.6263547, -81.7129108], [26.6263811, -81.7129102], [26.6263799, -81.7128405], [26.6265346, -81.7128371], [26.6265359, -81.7129095], [26.6264914, -81.7129105], [26.626493, -81.7129973]], "base": 0, "top": 5.7, "roof": "gable", "wall": "#dcd6c9", "roofColor": "#9a958d", "windows": "separate", "roofHeight": 2}
+  ]
+}

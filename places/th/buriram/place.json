@@ -1,0 +1,177 @@
+{
+  "id": "th/buriram",
+  "name": "Buriram",
+  "region": "Buriram Province",
+  "country": "Thailand",
+  "names": {
+    "fr": {
+      "name": "Buriram",
+      "region": "Buriram"
+    },
+    "ja": {
+      "name": "ブリーラム",
+      "region": "ブリーラム県"
+    },
+    "ru": {
+      "name": "Бурирам",
+      "region": "Бурирам"
+    },
+    "th": {
+      "name": "บุรีรัมย์",
+      "region": "จังหวัดบุรีรัมย์"
+    }
+  },
+  "kind": "city",
+  "center": [
+    14.9685,
+    103.097
+  ],
+  "reach": 3900,
+  "population": 28333,
+  "populationSource": "https://www.openstreetmap.org/node/257904596",
+  "qualifies": "Buriram has about 28,333 people.",
+  "osm": "node/257904596",
+  "wikidata": "Q327510",
+  "style": "isan",
+  "maintainers": [
+    "MrBigleg"
+  ],
+  "photos": null,
+  "counts": {
+    "mapped": 735,
+    "drawn": 735,
+    "recorded": 683,
+    "floors": 2,
+    "guessed": 50,
+    "sections": 1,
+    "bridges": 2,
+    "trees": 60001,
+    "mappedTrees": 1,
+    "joined": 25720,
+    "blocks": 15869,
+    "canopy": 268881
+  },
+  "relief": 74,
+  "built": "2026-12-27",
+  "added": "2026-12-27",
+  "view": {
+    "at": [
+      14.9652,
+      103.0948
+    ],
+    "facing": 325,
+    "distance": 520,
+    "rise": 0.32
+  },
+  "walk": {
+    "at": [
+      14.965,
+      103.093
+    ],
+    "facing": 52,
+    "rise": 0.03
+  },
+  "landmarks": [
+    {
+      "id": "r8059542",
+      "name": "Chang Arena",
+      "wikidata": "Q1771247",
+      "names": {
+        "zh": "电信体育场",
+        "es": "Estadio New I-Mobile",
+        "ja": "ニュー・アイモバイル・スタジアム",
+        "de": "Chang Arena",
+        "ko": "뉴아이모바일 스타디움",
+        "pl": "New I-Mobile Stadium",
+        "ru": "Чанг Арена",
+        "ar": "ملعب بوريرام",
+        "id": "Chang Arena",
+        "vi": "Chang Arena",
+        "th": "ช้างอารีนา"
+      }
+    },
+    {
+      "id": "w442694158",
+      "name": "Chang International Circuit",
+      "wikidata": "Q16307503",
+      "names": {
+        "zh": "武里南國際賽車場",
+        "es": "Circuito Internacional de Chang",
+        "fr": "Circuit international de Buriram",
+        "ja": "チャーン・インターナショナル・サーキット",
+        "de": "Chang International Circuit",
+        "pt": "Circuito Internacional de Chang",
+        "it": "Circuito internazionale di Buriram",
+        "pl": "Chang International Circuit",
+        "ru": "Chang International Circuit",
+        "fi": "Chang International Circuit",
+        "ar": "حلبة تشانغ الدولية",
+        "id": "Buriram United International Circuit",
+        "vi": "Trường đua Chang",
+        "th": "บุรีรัมย์ อินเตอร์เนชันแนล เซอร์กิต"
+      }
+    },
+    {
+      "id": "w735627017",
+      "name": "Khao Kradong Buddha",
+      "names": {
+        "th": "พระสุภัทรบพิตร เขากระโดง"
+      }
+    },
+    {
+      "id": "n14372462573",
+      "name": "Buriram City Pillar Shrine",
+      "names": {
+        "th": "ศาลหลักเมืองบุรีรัมย์"
+      }
+    },
+    {
+      "id": "w564766348",
+      "name": "Buriram Castle",
+      "names": {
+        "th": "ปราสาทบุรีรัมย์"
+      }
+    }
+  ],
+  "private": [
+    "n10766647202"
+  ],
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights along the water"
+    },
+    {
+      "name": "OpenGeoHub, GEDTM30 v1.2, edited by OpenCities",
+      "license": "CC BY 4.0",
+      "url": "https://zenodo.org/records/18887460",
+      "used": "Ground heights"
+    },
+    {
+      "name": "Overture Maps Foundation, from Microsoft Global ML Building Footprints and Google Open Buildings",
+      "license": "ODbL-1.0 (Microsoft); CC BY 4.0, also offered under ODbL-1.0 (Google)",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "used": "Houses that OpenStreetMap doesn't have"
+    },
+    {
+      "name": "ESA WorldCover project 2021, contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium",
+      "license": "CC BY 4.0",
+      "url": "https://esa-worldcover.org/en/data-access",
+      "used": "Where there is farmland, and where wild trees stand"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal (2023)",
+      "license": "CC BY 4.0, also offered under ODbL-1.0",
+      "url": "https://sites.research.google/gr/open-buildings/temporal/",
+      "used": "Heights that nobody recorded"
+    }
+  ]
+}

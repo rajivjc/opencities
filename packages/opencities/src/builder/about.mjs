@@ -1,0 +1,143 @@
+// Everything the building panel says beyond facts.json: the address, opening hours, official record and website, and what is inside. Exa tells the rest live, in the visitor's language, so nothing here needs translating.
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
+import { houseNumber } from "../private.mjs";
+import { CLOSED } from "../sources.mjs";
+import { areasFor } from "./areas.mjs";
+import { LANGUAGES } from "./languages.mjs";
+import { linkedTo, standing } from "./wikidata.mjs";
+import { overpass, RECENT } from "./net.mjs";
+import { recordsOf } from "./years-file.mjs";
+import { namesOf as namesIn } from "./places.mjs";
+
+/** The site downloads one small piece at a time, and finds a building's piece by its number. */
+export const PIECES = 64;
+export const pieceOf = (id) => Number(id.slice(-6).replace(/\D/g, "")) % PIECES;
+
+const web = (v) => { try { const u = new URL(v); return /^https?:$/.test(u.protocol) && !u.username && !CLOSED.test(u.hostname) ? u.href : undefined; } catch { return undefined; } };
+const tidy = (o) => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== undefined && !(Array.isArray(v) && !v.length)));
+
+/** Someone's house. Its address isn't shown. */
+const HOME = /^(house|detached|semidetached_house|semi|terrace|bungalow|residential|cabin|farm|houseboat|static_caravan|garage|garages|shed)$/;
+/** What OpenStreetMap records about one building. Nothing is guessed. */
+export function fromMap(t) {
+  const street = t["addr:street"], listed = t["ref:GB:nhle"] ?? t.HE_ref, us = t["ref:nrhp"];
+  return tidy({
+    // A range of numbers for a whole terrace reads badly, but it is what the map says.
+    address: street && houseNumber(t["addr:housenumber"]) && !(HOME.test(t.building ?? "") && !t.name) ? `${t["addr:housenumber"].replaceAll(";", ", ")} ${street}` : undefined,
+    hours: t.opening_hours, entry: t.fee === "no" ? "free" : t.fee === "yes" ? "ticket" : undefined,
+    record: /^\d{7}$/.test(listed ?? "") ? `https://historicengland.org.uk/listing/the-list/list-entry/${listed}` : /^\d{8}$/.test(us ?? "") ? `https://npgallery.nps.gov/AssetDetail/NRIS/${us}` : undefined,
+  });
+}
+
+/** The best values of one property. Ones an editor marked as wrong, or that ended, are left out. */
+const best = (claims, p) => {
+  const all = (claims[p] ?? []).filter((c) => c.rank !== "deprecated" && c.mainsnak.datavalue && !c.qualifiers?.P582), top = all.filter((c) => c.rank === "preferred");
+  return (top.length ? top : all).map((c) => c.mainsnak.datavalue.value);
+};
+/** What Wikidata says about a building. */
+export function fromWikidata({ claims }) {
+  const record = best(claims, "P1216")[0], us = best(claims, "P649")[0];
+  return tidy({
+    website: web(best(claims, "P856")[0]),
+    record: /^\d{7}$/.test(record ?? "") ? `https://historicengland.org.uk/listing/the-list/list-entry/${record}` : /^\d{8}$/.test(us ?? "") ? `https://npgallery.nps.gov/AssetDetail/NRIS/${us}` : undefined,
+  });
+}
+
+/** Writes `about.json`. `extract` is a downloaded map, which saves asking the free service for a big city. */
+export async function addAbout(folder, say, { extract } = {}) {
+  const json = (f) => JSON.parse(readFileSync(join(folder, f), "utf8")), place = json("place.json"), scene = json("scene.json"), facts = json("facts.json"), drawn = standing(scene);
+  const [lat, lon] = place.center, half = scene.reach / 111320, wide = half / Math.cos((lat * Math.PI) / 180), box = [lat - half, lon - wide, lat + half, lon + wide].map((n) => Number(n.toFixed(5)));
+  const kinds = ['["addr:housenumber"]', '["opening_hours"]', '["fee"]', '["ref:GB:nhle"]', '["HE_ref"]', '["ref:nrhp"]', '["building:material"]'], buildings = {};
+  const homes = new Set(place.private), add = (id, more) => { if (drawn.has(id) && !homes.has(id) && Object.keys(more).length) buildings[id] = { ...buildings[id], ...more }; };
+  // The map also draws the buildings that stand across its edge. A city that says `acrossEdge` reads their addresses too, a little beyond the edge. The site bundles this file, so the builder's records are only loaded here.
+  const { readsAcrossEdge } = await import("./records.mjs"), more = readsAcrossEdge([lat, lon]) ? 0.1 : 0, wider = [box[0] - half * more, box[1] - wide * more, box[2] + half * more, box[3] + wide * more];
+  if (extract) { const [found] = (await import("./extract.mjs")).readExtract(extract, [['way["building"]', 'relation["building"]']], wider); for (const e of found) add(`${e.type[0]}${e.id}`, fromMap(e.tags)); }
+  else {
+    // A big city's addresses are too much for one question.
+    const rows = Math.max(1, Math.round(scene.reach / 2000));
+    for (let i = 0; i < rows; i++) {
+      const part = [box[0] + ((box[2] - box[0]) * i) / rows, box[1], box[0] + ((box[2] - box[0]) * (i + 1)) / rows, box[3]].map((n) => n.toFixed(5)).join(",");
+      for (const e of await overpass(`[out:json][timeout:180];(${kinds.map((k) => `wr["building"]${k}(${part});`).join("")});out tags;`, { maxAge: RECENT })) add(`${e.type[0]}${e.id}`, fromMap(e.tags));
+    }
+  }
+  const linked = await linkedTo(place, scene, facts);
+  for (const [id, e] of linked) { const w = fromWikidata(e); add(id, { ...w, ...(buildings[id]?.record && { record: buildings[id].record }) }); }
+  save(folder, { read: new Date().toISOString().slice(0, 10), buildings, areas: await areasFor(place, scene, facts, buildings) });
+  const has = (k) => Object.values(buildings).filter((b) => b[k]).length;
+  say(`Building panel: ${has("address")} addresses, ${has("record")} official records, ${has("hours")} with opening hours.`);
+}
+
+/** Adds the languages a place doesn't have yet, and changes nothing else about it. For when the site learns a new language. */
+export async function addLanguages(folder, say) {
+  const json = (f) => JSON.parse(readFileSync(join(folder, f), "utf8")), place = json("place.json");
+  const lacks = LANGUAGES.filter((l) => !place.names?.[l]);
+  if (lacks.length && place.names && place.osm) { place.names = { ...place.names, ...(await namesIn(place.osm, lacks)) }; 
+    // Only the names change. The rest of the file keeps the layout its author gave it.
+    const text = readFileSync(join(folder, "place.json"), "utf8"), from = text.indexOf("{", text.indexOf('"names":')), short = /"names": \{\s*"\w+": \{"/.test(text);
+    const inner = short ? `{\n${Object.entries(place.names).map(([l, n]) => `    "${l}": {"name": ${JSON.stringify(n.name)}, "region": ${JSON.stringify(n.region)}}`).join(",\n")}\n  }` : JSON.stringify(place.names, null, 2).replaceAll("\n", "\n  ");
+    let to = from; for (let deep = 0; ; to++) { if (text[to] === "{") deep++; if (text[to] === "}" && !--deep) break; }
+    writeFileSync(join(folder, "place.json"), text.slice(0, from) + inner + text.slice(to + 1));
+  }
+  say(`${folder}: ${lacks.length ? `named in ${lacks.map((l) => `${l} (${place.names?.[l]?.name ?? "nothing found"})`).join(", ")}` : "already named in every language"}.`);
+}
+
+/** Finds the neighborhoods of a place again, and changes nothing else about it. */
+export async function addAreas(folder, say) {
+  const json = (f) => JSON.parse(readFileSync(join(folder, f), "utf8")), about = json("about.json"), areas = await areasFor(json("place.json"), json("scene.json"), json("facts.json"), about.buildings);
+  if (!areas) return say(`${folder}: streets have names there, so neighborhoods aren't needed.`);
+  save(folder, { ...about, areas });
+  say(`${folder}: ${areas.reduce((n, a) => n + a.in.length, 0)} named buildings in ${areas.length} neighborhoods.`);
+}
+
+function save(folder, { read, buildings, areas }) {
+  const lines = (o) => `{\n${Object.entries(o).sort((a, b) => a[0].localeCompare(b[0])).map(([k, v]) => `${JSON.stringify(k)}:${JSON.stringify(v)}`).join(",\n")}\n}`;
+  writeFileSync(join(folder, "about.json"), `{"source":"OpenStreetMap contributors and Wikidata","license":"ODbL","read":"${read}",\n"buildings":${lines(buildings)}${areas ? `,\n"areas":[\n${areas.map((a) => JSON.stringify(a)).join(",\n")}\n]` : ""}}\n`);
+}
+
+/** The shops and services on the map inside each building, by building id. */
+export function insideOf(scene, center, shops) {
+  const [lat0, lon0] = center, wide = 222640 * Math.cos((lat0 * Math.PI) / 180), CELL = 200, cells = new Map(), found = new Map();
+  const put = (id, r) => { const xs = r.filter((_, i) => i % 2 === 0), ys = r.filter((_, i) => i % 2), b = { id, r, box: [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)] }; for (let x = Math.floor(b.box[0] / CELL); x <= b.box[2] / CELL; x++) for (let y = Math.floor(b.box[1] / CELL); y <= b.box[3] / CELL; y++) { const k = `${x},${y}`; cells.has(k) ? cells.get(k).push(b) : cells.set(k, [b]); } };
+  for (const [id, , ...r] of scene.buildings) if (id) put(id, r);
+  for (const p of scene.parts ?? []) if (p[9]) put(p[9], p.slice(10));
+  const within = (r, x, y) => { let is = false; for (let i = 0, j = r.length - 2; i < r.length; j = i, i += 2) if (r[i + 1] > y !== r[j + 1] > y && x < ((r[j] - r[i]) * (y - r[i + 1])) / (r[j + 1] - r[i + 1]) + r[i]) is = !is; return is; };
+  for (const s of shops) {
+    const x = (s.at[1] - lon0) * wide, y = (s.at[0] - lat0) * 222640, b = cells.get(`${Math.floor(x / CELL)},${Math.floor(y / CELL)}`)?.find(({ r, box }) => x >= box[0] && x <= box[2] && y >= box[1] && y <= box[3] && within(r, x, y));
+    if (b) found.has(b.id) ? found.get(b.id).push(s) : found.set(b.id, [s]);
+  }
+  return found;
+}
+
+const streetOf = (address) => address.replace(/^[\d\s,;–-]+[a-z]?\s+(?=\p{L})/iu, "");
+/** The streets around each building that has a name but no address, nearest first, so a search can tell it from another with the same name. */
+export function streetsNear(scene, facts, buildings, most = 4, reach = 220) {
+  const at = standing(scene), cells = new Map(), near = {}, cell = (v) => Math.floor(v / reach);
+  for (const [id, { address }] of Object.entries(buildings)) if (address && at.has(id)) { const [x, y] = at.get(id), k = `${cell(x)},${cell(y)}`; if (!cells.has(k)) cells.set(k, []); cells.get(k).push([x, y, streetOf(address)]); }
+  for (const [id, f] of Object.entries(facts)) {
+    if (!f.name || buildings[id]?.address || !at.has(id)) continue;
+    const [x, y] = at.get(id), around = [];
+    for (let i = -1; i <= 1; i++) for (let j = -1; j <= 1; j++) for (const [a, b, street] of cells.get(`${cell(x) + i},${cell(y) + j}`) ?? []) { const d = Math.hypot(a - x, b - y); if (d <= reach) around.push([d, street]); }
+    const streets = [...new Set(around.sort((a, b) => a[0] - b[0]).map(([, s]) => s))].slice(0, most);
+    if (streets.length) near[id] = streets;
+  }
+  return near;
+}
+
+/** Everything about each building in one place, cut into the pieces the site downloads. */
+export function piecesOf(folder) {
+  const json = (f, none) => (existsSync(join(folder, f)) ? JSON.parse(readFileSync(join(folder, f), "utf8")) : none), about = json("about.json", { buildings: {} }), street = json("street.json", { shops: [] }), facts = json("facts.json", {});
+  const scene = json("scene.json"), near = streetsNear(scene, facts, about.buildings), inside = insideOf(scene, json("place.json").center, street.shops), pieces = Array.from({ length: PIECES }, () => ({})), area = new Map((about.areas ?? []).flatMap((a) => a.in.map((id) => [id, [a.name, a.en].filter(Boolean)])));
+  for (const id of new Set([...Object.keys(about.buildings), ...inside.keys(), ...Object.keys(near), ...area.keys()])) {
+    const b = { ...about.buildings[id] }, own = facts[id]?.name?.toLowerCase();
+    // The panel leaves these to Exa, which answers in the visitor's language. Places made earlier may still have some.
+    for (const k of ["architect", "style", "heritage", "named", "year", "material", "doubt"]) delete b[k];
+    const shops = (inside.get(id) ?? []).filter((s) => s.name.toLowerCase() !== own).sort((x, y) => x.name.localeCompare(y.name)).map(({ name, kind, website }) => tidy({ name, kind, website }));
+    pieces[pieceOf(id)][id] = tidy({ ...b, inside: shops, near: near[id], area: area.get(id), zone: b.hours ? street.timeZone : undefined });
+  }
+  // When it was built, from the city's records with where that comes from, or else from the map. The same few words in every line shrink to nothing on their way.
+  for (const [id, built] of recordsOf(folder, facts)?.years ?? []) { const own = pieces[pieceOf(id)]; own[id] = { ...own[id], built }; }
+  // A park's peaks and waterfalls have a page too.
+  for (const [id, { website }] of Object.entries(json("sights.json", { sights: {} }).sights)) pieces[pieceOf(id)][id] = tidy({ website });
+  return pieces;
+}

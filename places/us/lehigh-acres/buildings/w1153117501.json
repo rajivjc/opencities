@@ -1,0 +1,14 @@
+{
+  "id": "w1153117501",
+  "name": "Building",
+  "by": "unbowedgod",
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/way/1153117501/full.json",
+    "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_A_2018_LAS_2019/ept.json",
+    "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPPlus/ImageServer/exportImage?bbox=-81.6912873,26.5848315,-81.6908251,26.5852447&bboxSR=4326&imageSR=4326&size=480,480&adjustAspectRatio=false&format=jpg&compressionQuality=95&interpolation=RSP_BilinearInterpolation&f=image"
+  ],
+  "notes": "Survey A canopy correction from 14 m. A tree covers two adjoining low roof groups, one near 4 to 5 m and another near 7 m. The taller roof sets this simplified envelope. The replacement height, roof form and colors are estimates. The mapped outline is retained.",
+  "sections": [
+    {"outline": [[26.5850842, -81.691015], [26.5850677, -81.6910148], [26.5850678, -81.6909873], [26.5849963, -81.6909868], [26.5849955, -81.6911214], [26.5850835, -81.6911221]], "base": 0, "top": 7.6, "roof": "gable", "wall": "#dcd6c9", "roofColor": "#9a958d", "windows": "separate", "roofHeight": 1.25}
+  ]
+}

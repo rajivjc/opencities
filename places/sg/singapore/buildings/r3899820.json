@@ -1,0 +1,29 @@
+{
+ "id": "r3899820",
+ "name": "Victoria Theatre and Concert Hall",
+ "by": "william-wei-zhu",
+ "facts": {
+  "height": {
+   "value": 54,
+   "source": "https://www.roots.gov.sg/places/places-landing/Places/national-monuments/victoria-theatre-and-concert-hall",
+   "checked": "2026-12-24"
+  },
+  "year": {
+   "value": "1862",
+   "source": "https://www.roots.gov.sg/places/places-landing/Places/national-monuments/victoria-theatre-and-concert-hall",
+   "checked": "2026-12-24"
+  },
+  "architect": {
+   "value": "John Bennett, Alexander Murray and Regent A. J. Bidwell",
+   "source": "https://en.wikipedia.org/wiki/Victoria_Theatre_and_Concert_Hall",
+   "checked": "2026-12-24"
+  }
+ },
+ "shapeSources": [
+  "https://www.openstreetmap.org/relation/3899820",
+  "https://commons.wikimedia.org/wiki/File:2016_Singapur,_Downtown_Core,_Teatr_Wiktorii_i_Hala_Koncertowa_(02).jpg",
+  "https://commons.wikimedia.org/wiki/File:Singapore_Victoria_Hall_viewed_from_Marina_Bay_Sands.jpg",
+  "https://commons.wikimedia.org/wiki/File:Singapore_Victoria_Hall_viewed_from_The_Stamford_2.jpg"
+ ],
+ "notes": "The clock tower is set to its published height. The first of the two halls was finished in 1862, the clock tower and Memorial Hall in 1905, and the theatre took its present form in 1909. The shape is a 3D model, in models/victoria-theatre-and-concert-hall.json."
+}

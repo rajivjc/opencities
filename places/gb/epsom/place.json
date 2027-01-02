@@ -1,0 +1,177 @@
+{
+  "id": "gb/epsom",
+  "name": "Epsom",
+  "region": "England",
+  "country": "United Kingdom",
+  "names": {
+    "zh": {
+      "name": "Epsom",
+      "region": "英格兰"
+    },
+    "es": {
+      "name": "Epsom",
+      "region": "Inglaterra"
+    },
+    "fr": {
+      "name": "Epsom",
+      "region": "Angleterre"
+    },
+    "ja": {
+      "name": "Epsom",
+      "region": "イングランド"
+    },
+    "de": {
+      "name": "Epsom",
+      "region": "England"
+    },
+    "pt": {
+      "name": "Epsom",
+      "region": "Inglaterra"
+    },
+    "it": {
+      "name": "Epsom",
+      "region": "Inghilterra"
+    },
+    "ko": {
+      "name": "Epsom",
+      "region": "잉글랜드"
+    },
+    "hi": {
+      "name": "Epsom",
+      "region": "England"
+    },
+    "pl": {
+      "name": "Epsom",
+      "region": "Anglia"
+    },
+    "ru": {
+      "name": "Epsom",
+      "region": "Англия"
+    },
+    "he": {
+      "name": "Epsom",
+      "region": "אנגליה"
+    },
+    "fi": {
+      "name": "Epsom",
+      "region": "Englanti"
+    },
+    "ar": {
+      "name": "إبسوم",
+      "region": "إنجلترا"
+    },
+    "id": {
+      "name": "Epsom",
+      "region": "England"
+    },
+    "tr": {
+      "name": "Epsom",
+      "region": "İngiltere"
+    },
+    "vi": {
+      "name": "Epsom",
+      "region": "Anh"
+    },
+    "ne": {
+      "name": "Epsom",
+      "region": "England"
+    }
+  },
+  "kind": "city",
+  "center": [
+    51.33262,
+    -0.26783
+  ],
+  "reach": 3500,
+  "population": 31489,
+  "populationSource": "https://www.openstreetmap.org/node/1588340047",
+  "qualifies": "Epsom has about 31,489 people.",
+  "osm": "node/1588340047",
+  "wikidata": "Q993164",
+  "style": "london",
+  "maintainers": [
+    "maldoteth"
+  ],
+  "photos": [
+    700,
+    1610,
+    3675
+  ],
+  "counts": {
+    "mapped": 35474,
+    "drawn": 32725,
+    "sections": 67385,
+    "bridges": 0,
+    "trees": 90000,
+    "mappedTrees": 1433,
+    "measured": 32932,
+    "notMeasured": 113,
+    "scanned": 6725,
+    "chimneys": 19815,
+    "guessed": 113
+  },
+  "relief": 144,
+  "built": "2026-12-26",
+  "added": "2026-12-26",
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Environment Agency, National LIDAR Programme",
+      "license": "OGL-UK-3.0",
+      "url": "https://www.data.gov.uk/dataset/f0db0249-f17b-4036-9e65-309148c97ce4/national-lidar-programme",
+      "used": "Heights of the ground, roofs, chimneys and trees. Contains public sector information licensed under the Open Government Licence v3.0"
+    },
+    {
+      "name": "Surrey County Council, Surrey Air Survey",
+      "license": "ODbL-1.0",
+      "url": "https://wiki.openstreetmap.org/wiki/Surrey_Air_Survey",
+      "used": "Photos of the ground and roof colors"
+    },
+    {
+      "name": "Copernicus Sentinel-2",
+      "license": "Copernicus Sentinel data terms",
+      "url": "https://dataspace.copernicus.eu",
+      "used": "Colors of the ground beyond the aerial photos. Contains modified Copernicus Sentinel data 2022 and 2023"
+    },
+    {
+      "name": "maldoteth",
+      "license": "MIT",
+      "url": "https://github.com/maldoteth/world-walk/blob/main/tools/england/epsom_clock_tower.py",
+      "used": "Shape of Epsom Clock Tower"
+    }
+  ],
+  "landmarks": [
+    {"id":"w24511058","name":"Epsom Downs Racecourse"},
+    {"id":"w660789312","name":"Epsom Clock Tower"},
+    {"id":"w24510899","name":"St Martin of Tours","names":{},"wikidata":"Q17547276"},
+    {"id":"w23265515","name":"Nonsuch Mansion","wikidata":"Q7049612","names":{"pt":"Mansão Nonsuch"}},
+    {"id":"w248723761","name":"The Horton"}
+  ],
+  "view": {
+    "at": [
+      51.332981,
+      -0.269459
+    ],
+    "facing": 76,
+    "distance": 85,
+    "rise": 0.28
+  },
+  "walk": {
+    "at": [
+      51.33301,
+      -0.26915
+    ],
+    "facing": 72
+  },
+  "photoSpots": {
+    "near": [
+      51.33425,
+      -0.26427
+    ]
+  }
+}

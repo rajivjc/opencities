@@ -1,0 +1,13 @@
+{
+  "id": "w57856845",
+  "name": "Amsterdam Centraal",
+  "by": "trxphxle",
+  "facts": {
+    "height": {
+      "value": 41,
+      "source": "https://service.pdok.nl/rws/ahn/wcs/v1_0?service=WCS&version=2.0.1&request=GetCoverage&coverageId=dsm_05m&format=image/tiff&subset=x(121748,121968)&subset=y(487845,488065)",
+      "checked": "2026-12-26"
+    }
+  },
+  "notes": "This is the top of its two towers in the laser scan AHN4, above Stationsplein. The train sheds behind them reach 26 m, and 3DBAG has the whole station as one flat block of 23 m. The link gives that square of the scan as a picture of heights above sea level. The highest is 44.0 m, and the ground here is 3.0 m."
+}

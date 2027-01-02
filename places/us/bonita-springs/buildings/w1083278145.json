@@ -1,0 +1,38 @@
+{
+  "id": "w1083278145",
+  "name": "Outbuilding",
+  "by": "unbowedgod",
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/way/1083278145/full.json",
+    "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_B_2018_LAS_2019/ept.json"
+  ],
+  "notes": "Survey B recorded tall oak and pine canopy up to 22.9 m overhanging this 47 square meter downtown outbuilding near Wonder Gardens. Single-story height and colors estimated. Checked 2026-12-27.",
+  "sections": [
+    {
+      "outline": [
+        [
+          26.3442648,
+          -81.7812956
+        ],
+        [
+          26.3443095,
+          -81.7813576
+        ],
+        [
+          26.3443523,
+          -81.7813191
+        ],
+        [
+          26.3443076,
+          -81.7812572
+        ]
+      ],
+      "top": 3.5,
+      "wall": "#d5cfc2",
+      "roofColor": "#9b9d99",
+      "windows": "none",
+      "roof": "gable",
+      "roofHeight": 0.6
+    }
+  ]
+}

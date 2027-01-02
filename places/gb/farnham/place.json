@@ -1,0 +1,216 @@
+{
+  "id": "gb/farnham",
+  "name": "Farnham",
+  "region": "England",
+  "country": "United Kingdom",
+  "names": {
+    "zh": {
+      "name": "Farnham",
+      "region": "英格兰"
+    },
+    "es": {
+      "name": "Farnham",
+      "region": "Inglaterra"
+    },
+    "fr": {
+      "name": "Farnham",
+      "region": "Angleterre"
+    },
+    "ja": {
+      "name": "Farnham",
+      "region": "イングランド"
+    },
+    "de": {
+      "name": "Farnham",
+      "region": "England"
+    },
+    "pt": {
+      "name": "Farnham",
+      "region": "Inglaterra"
+    },
+    "it": {
+      "name": "Farnham",
+      "region": "Inghilterra"
+    },
+    "ko": {
+      "name": "Farnham",
+      "region": "잉글랜드"
+    },
+    "hi": {
+      "name": "Farnham",
+      "region": "England"
+    },
+    "pl": {
+      "name": "Farnham",
+      "region": "Anglia"
+    },
+    "ru": {
+      "name": "Фарнем",
+      "region": "Англия"
+    },
+    "he": {
+      "name": "Farnham",
+      "region": "אנגליה"
+    },
+    "fi": {
+      "name": "Farnham",
+      "region": "Englanti"
+    },
+    "ar": {
+      "name": "فارنهام",
+      "region": "إنجلترا"
+    },
+    "id": {
+      "name": "Farnham",
+      "region": "England"
+    },
+    "tr": {
+      "name": "Farnham",
+      "region": "İngiltere"
+    },
+    "vi": {
+      "name": "Farnham",
+      "region": "Anh"
+    },
+    "ne": {
+      "name": "Farnham",
+      "region": "England"
+    }
+  },
+  "kind": "city",
+  "center": [
+    51.20857,
+    -0.78844
+  ],
+  "reach": 2300,
+  "population": 25604,
+  "populationSource": "https://www.wikidata.org/wiki/Q643160",
+  "qualifies": "Farnham has about 25,604 people.",
+  "osm": "relation/3011843",
+  "wikidata": "Q643160",
+  "style": "london",
+  "maintainers": [
+    "maldoteth"
+  ],
+  "photos": [
+    600,
+    1380,
+    2415
+  ],
+  "counts": {
+    "mapped": 8857,
+    "drawn": 10992,
+    "sections": 32957,
+    "bridges": 23,
+    "trees": 66124,
+    "mappedTrees": 332,
+    "measured": 10432,
+    "notMeasured": 560,
+    "scanned": 2135,
+    "chimneys": 11595,
+    "guessed": 560
+  },
+  "relief": 116,
+  "built": "2026-12-26",
+  "added": "2026-12-26",
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Environment Agency, National LIDAR Programme",
+      "license": "OGL-UK-3.0",
+      "url": "https://www.data.gov.uk/dataset/f0db0249-f17b-4036-9e65-309148c97ce4/national-lidar-programme",
+      "used": "Heights of the ground, roofs, chimneys and trees. Contains public sector information licensed under the Open Government Licence v3.0"
+    },
+    {
+      "name": "Surrey County Council, Surrey Air Survey",
+      "license": "ODbL-1.0",
+      "url": "https://wiki.openstreetmap.org/wiki/Surrey_Air_Survey",
+      "used": "Photos of the ground and roof colors"
+    },
+    {
+      "name": "Hampshire County Council, aerial photography 2013",
+      "license": "OGL-UK-3.0",
+      "url": "http://hampshire.geodata.soton.ac.uk/",
+      "used": "Photos of the ground and roof colors"
+    },
+    {
+      "name": "maldoteth",
+      "license": "MIT",
+      "url": "https://github.com/maldoteth/world-walk/blob/main/tools/england/farnham_castle.py",
+      "used": "Shape of Farnham Castle"
+    },
+    {
+      "name": "maldoteth",
+      "license": "MIT",
+      "url": "https://github.com/maldoteth/world-walk/blob/main/tools/england/farnham_waverley_house.py",
+      "used": "Shape of Waverley Abbey House"
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w189966655",
+      "name": "Farnham Castle",
+      "names": {
+        "zh": "法納姆城堡",
+        "fr": "Château de Farnham",
+        "de": "Farnham Castle",
+        "he": "טירת פרנהאם",
+        "tr": "Farnham Kalesi"
+      }
+    },
+    {
+      "id": "w151696664",
+      "name": "St Andrew's Church",
+      "names": {
+        "hi": "सेंट एंड्रयूज़ चर्च, फ़ार्नहम",
+        "he": "כנסיית סנט אנדרו בפרנהאם"
+      }
+    },
+    {
+      "id": "w152124645",
+      "name": "Waverley Abbey House",
+      "names": {}
+    },
+    {
+      "id": "w527073234",
+      "name": "Farnham Pottery",
+      "names": {}
+    },
+    {
+      "id": "w151777040",
+      "name": "St Thomas on the Bourne",
+      "names": {}
+    }
+  ],
+  "view": {
+    "at": [
+      51.21858,
+      -0.80205
+    ],
+    "facing": 138,
+    "distance": 330,
+    "rise": 0.38
+  },
+  "walk": {
+    "at": [
+      51.21575,
+      -0.79959
+    ],
+    "facing": 331
+  },
+  "photoSpots": {
+    "near": [
+      51.21516,
+      -0.79848
+    ],
+    "mid": [
+      51.21516,
+      -0.79848
+    ]
+  }
+}

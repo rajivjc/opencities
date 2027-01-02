@@ -1,0 +1,48 @@
+{
+  "id": "w898155753",
+  "name": "Rosetto's Garden Apartments Shed",
+  "by": "unbowedgod",
+  "facts": {
+    "height": {
+      "value": 3.5,
+      "source": "https://www.fisheries.noaa.gov/inport/item/59066",
+      "checked": "2026-12-26"
+    }
+  },
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/way/898155753/full.json"
+  ],
+  "notes": "1-story shed per OpenStreetMap tags (building=shed, building:levels=1); 2018 USGS scan read 16.0 m due to overhanging tree canopy. Filtered local roof return is 3.5 m; roof color typical.",
+  "sections": [
+    {
+      "outline": [
+        [
+          26.5590274,
+          -81.9521745
+        ],
+        [
+          26.5589936,
+          -81.9521747
+        ],
+        [
+          26.5589617,
+          -81.9521749
+        ],
+        [
+          26.5589619,
+          -81.9522222
+        ],
+        [
+          26.5590276,
+          -81.9522217
+        ]
+      ],
+      "base": 0,
+      "top": 3.5,
+      "roof": "flat",
+      "wall": "#e4dfd4",
+      "roofColor": "#b4b0a7",
+      "windows": "separate"
+    }
+  ]
+}

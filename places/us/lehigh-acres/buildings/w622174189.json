@@ -1,0 +1,41 @@
+{
+  "id": "w622174189",
+  "name": "Lehigh Acres Fire District Administration",
+  "by": "unbowedgod",
+  "facts": {
+    "height": {
+      "value": 6.4,
+      "source": "https://www.fisheries.noaa.gov/inport/item/59066",
+      "checked": "2026-12-27"
+    }
+  },
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/way/622174189/full.json",
+    "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_A_2018_LAS_2019/ept.json",
+    "https://www.lehighfd.com/1241/Administration-Logistics-Fleet",
+    "https://www.lehighfd.com/ImageRepository/Document?documentId=301",
+    "https://www.lehighfd.com/1243/Station-102",
+    "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPPlus/ImageServer/exportImage?bbox=-81.6403385,26.5979951,-81.6394543,26.5987856&bboxSR=4326&imageSR=4326&size=480,480&adjustAspectRatio=false&format=jpg&compressionQuality=95&interpolation=RSP_BilinearInterpolation&f=image"
+  ],
+  "notes": "The district lists Administration, Logistics and Fleet at 11 Homestead Rd S. OSM still says Station 102, now at 44 Homestead Rd S. Survey A places this footprint southwest of the map outline. The central bay parapet reaches 6.4 m above grade. The photo supports a shallow entry surround, red doors and gray walls. Door count, opening sizes, trim and colors are approximate. Isolated high returns and roadside wires are excluded.",
+  "sections": [
+    {"outline": [[26.5984795, -81.6401969], [26.5983556, -81.6400583], [26.5984566, -81.6399454], [26.5985805, -81.6400839]], "base": 0, "top": 6.15, "roof": "slope", "wall": "#a29f97", "roofColor": "#b7b8b8", "windows": "separate", "roofHeight": 0.67, "slopeToward": 45},
+    {"outline": [[26.5983423, -81.6400733], [26.5982292, -81.6399468], [26.5983626, -81.6397976], [26.5984757, -81.6399241]], "base": 0, "top": 6.06, "roof": "gable", "wall": "#a29f97", "roofColor": "#b3b9ba", "windows": "none", "roofHeight": 0.9, "ridge": "short"},
+    {"outline": [[26.598214, -81.6399639], [26.5981162, -81.6398544], [26.5982896, -81.6396605], [26.5983874, -81.6397699]], "base": 0, "top": 5.15, "roof": "slope", "wall": "#b3aea3", "roofColor": "#d1d2ce", "windows": "separate", "roofHeight": 0.36, "slopeToward": 45},
+    {"outline": [[26.5983398, -81.6400761], [26.5982267, -81.6399496], [26.5982292, -81.6399468], [26.5983423, -81.6400733]], "base": 0, "top": 6.4, "roof": "flat", "wall": "#a29f97", "roofColor": "#f1ede0", "windows": "none"},
+    {"outline": [[26.5984757, -81.6399241], [26.5983626, -81.6397976], [26.5983652, -81.6397948], [26.5984782, -81.6399212]], "base": 0, "top": 6.4, "roof": "flat", "wall": "#a29f97", "roofColor": "#f1ede0", "windows": "none"},
+    {"outline": [[26.5983341, -81.6400718], [26.5983027, -81.6400366], [26.5983036, -81.6400356], [26.598335, -81.6400708]], "base": 0, "top": 4.57, "roof": "flat", "wall": "#a44237", "roofColor": "#737c83", "windows": "none"},
+    {"outline": [[26.5983338, -81.6400721], [26.5983024, -81.640037], [26.5983031, -81.6400362], [26.5983345, -81.6400714]], "base": 2.15, "top": 2.95, "roof": "flat", "wall": "#4d5b60", "roofColor": "#737c83", "windows": "glass"},
+    {"outline": [[26.5982985, -81.640032], [26.5982671, -81.6399968], [26.598268, -81.6399958], [26.5982994, -81.640031]], "base": 0, "top": 4.57, "roof": "flat", "wall": "#a44237", "roofColor": "#737c83", "windows": "none"},
+    {"outline": [[26.5982982, -81.6400323], [26.5982668, -81.6399972], [26.5982675, -81.6399964], [26.5982989, -81.6400316]], "base": 2.15, "top": 2.95, "roof": "flat", "wall": "#4d5b60", "roofColor": "#737c83", "windows": "glass"},
+    {"outline": [[26.598263, -81.6399922], [26.5982315, -81.639957], [26.5982324, -81.639956], [26.5982639, -81.6399912]], "base": 0, "top": 4.57, "roof": "flat", "wall": "#a44237", "roofColor": "#737c83", "windows": "none"},
+    {"outline": [[26.5982627, -81.6399926], [26.5982312, -81.6399574], [26.5982319, -81.6399566], [26.5982634, -81.6399918]], "base": 2.15, "top": 2.95, "roof": "flat", "wall": "#4d5b60", "roofColor": "#737c83", "windows": "glass"},
+    {"outline": [[26.5983385, -81.6400775], [26.5982254, -81.6399511], [26.5982271, -81.6399492], [26.5983402, -81.6400757]], "base": 4.57, "top": 6.4, "roof": "flat", "wall": "#e7e4dc", "roofColor": "#f1ede0", "windows": "none"},
+    {"outline": [[26.5982132, -81.6399648], [26.5981154, -81.6398554], [26.5981165, -81.6398541], [26.5982143, -81.6399635]], "base": 4.59, "top": 5.16, "roof": "flat", "wall": "#e7e4dc", "roofColor": "#f1ede0", "windows": "none"},
+    {"outline": [[26.5981804, -81.6399382], [26.5981782, -81.6399358], [26.5981836, -81.6399298], [26.5981857, -81.6399322]], "base": 0, "top": 3.34, "roof": "flat", "wall": "#737c83", "roofColor": "#737c83", "windows": "none"},
+    {"outline": [[26.5981664, -81.6399226], [26.5981643, -81.6399202], [26.5981696, -81.6399142], [26.5981718, -81.6399166]], "base": 0, "top": 3.34, "roof": "flat", "wall": "#737c83", "roofColor": "#737c83", "windows": "none"},
+    {"outline": [[26.5981804, -81.6399382], [26.5981643, -81.6399202], [26.5981696, -81.6399142], [26.5981857, -81.6399322]], "base": 3.34, "top": 3.83, "roof": "flat", "wall": "#737c83", "roofColor": "#737c83", "windows": "none"},
+    {"outline": [[26.5981825, -81.639931], [26.5981707, -81.6399178], [26.5981718, -81.6399166], [26.5981836, -81.6399298]], "base": 0, "top": 2.72, "roof": "flat", "wall": "#a44237", "roofColor": "#737c83", "windows": "none"},
+    {"outline": [[26.5981825, -81.639931], [26.5981707, -81.6399178], [26.5981718, -81.6399166], [26.5981836, -81.6399298]], "base": 2.72, "top": 3.34, "roof": "flat", "wall": "#637985", "roofColor": "#737c83", "windows": "glass"}
+  ]
+}

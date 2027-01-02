@@ -1,0 +1,8 @@
+{
+  "id": "quercus-virginiana",
+  "name": "Southern live oak",
+  "scientific": "Quercus virginiana",
+  "parent": "quercus",
+  "alsoCalled": ["Live oak", "Southern live oak"],
+  "shape": "liveoak"
+}

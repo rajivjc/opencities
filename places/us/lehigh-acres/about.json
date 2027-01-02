@@ -1,0 +1,62 @@
+{
+  "source": "OpenStreetMap contributors and Wikidata",
+  "license": "ODbL",
+  "read": "2026-12-27",
+  "buildings": {
+    "w1155354028": {
+      "address": "1245 Homestead Road North",
+      "hours": "24/7"
+    },
+    "w188895747": {
+      "address": "1301 Woodward Court"
+    },
+    "w188935914": {
+      "address": "1201 Wings Way"
+    },
+    "w188935915": {
+      "address": "1262 Wings Way"
+    },
+    "w188935917": {
+      "address": "1260 Wings Way"
+    },
+    "w197999842": {
+      "address": "3102 16th Street Southwest"
+    },
+    "w198118739": {
+      "address": "308 Gunnery Road South"
+    },
+    "w205707621": {
+      "address": "6550 Felix Romano Avenue"
+    },
+    "w322421616": {
+      "address": "2714 Lee Boulevard",
+      "hours": "Mo-We 07:00-03:00; Th 07:00-04:00; Fr-Sa 07:00-05:00; Su 07:00-03:00"
+    },
+    "w322421617": {
+      "address": "2710 Lee Boulevard",
+      "hours": "10:30-22:00"
+    },
+    "w322421618": {
+      "address": "2706 Lee Boulevard",
+      "hours": "04:00-21:00"
+    },
+    "w322421632": {
+      "address": "2501 Lee Boulevard",
+      "hours": "08:00-00:00"
+    },
+    "w322421651": {
+      "address": "2523 Lee Boulevard",
+      "hours": "Mo-Su 06:00-24:00"
+    },
+    "w374777571": {
+      "address": "881 Gunnery Road North"
+    },
+    "w622174189": {
+      "address": "11 Homestead Road South"
+    },
+    "w629541768": {
+      "address": "2511 Lee Boulevard",
+      "hours": "Mo-Su 10:00-24:00"
+    }
+  }
+}

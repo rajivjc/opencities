@@ -1,0 +1,8 @@
+{
+  "id": "pinus-pinea",
+  "name": "Stone pine",
+  "scientific": "Pinus pinea",
+  "parent": "pinus",
+  "alsoCalled": ["P. pinea", "Stone pine", "Umbrella pine", "Parasol pine", "Italian stone pine", "Italian umbrella pine", "Italian parasol pine", "Roman stone pine", "Roman umbrella pine", "Roman parasol pine"],
+  "shape": "parasol"
+}

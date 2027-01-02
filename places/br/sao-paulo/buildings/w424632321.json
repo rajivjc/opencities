@@ -1,0 +1,29 @@
+{
+  "id": "w424632321",
+  "name": "Capela dos Aflitos",
+  "by": "Iucarassi",
+  "shapeSources": [
+    "https://www.openstreetmap.org/way/424632321",
+    "https://prefeitura.sp.gov.br/web/cultura/w/capela-dos-aflitos-na-liberdade-reabre-neste-s%C3%A1bado-27-",
+    "https://vejasp.abril.com.br/cidades/capela-dos-aflitos-bastidores-do-restauro/",
+    "https://commons.wikimedia.org/wiki/File:Capela_dos_Aflitos_-_S%C3%A3o_Paulo_-_201801.jpg",
+    "https://commons.wikimedia.org/wiki/File:Capela_dos_Aflitos_S%C3%A3o_Paulo_detalhe.jpg"
+  ],
+  "notes": "The mapped height of 5.78 m guides the nave. I estimated the lower wing, entrance, belfry, cross and colors from the restoration photographs. The gable approximates the tiled roof.",
+  "sections": [
+    {"outline":[[-23.5561259,-46.6347306],[-23.5561737,-46.6347313],[-23.5561757,-46.6345797],[-23.5561279,-46.634579]],"top":5.78,"wall":"#f1eee2","roofColor":"#ab6747","windows":"none","roof":"gable","roofHeight":1.82},
+    {"outline":[[-23.5560884,-46.6346062],[-23.5561275,-46.6346068],[-23.5561279,-46.6345792],[-23.5560887,-46.6345786]],"top":4.61,"wall":"#f1eee2","roofColor":"#ab6747","windows":"none","roof":"gable","roofHeight":0.86},
+    {"outline":[[-23.5561096,-46.6346435],[-23.5561271,-46.6346438],[-23.5561276,-46.6346079],[-23.5561101,-46.6346076]],"top":4.59,"wall":"#f1eee2","roofColor":"#988f81","windows":"none"},
+    {"outline":[[-23.5561095,-46.6346435],[-23.5561125,-46.6346436],[-23.556113,-46.6346077],[-23.55611,-46.6346076]],"base":4.55,"top":5.26,"wall":"#f1eee2","roofColor":"#988f81","windows":"none","roof":"gable","roofHeight":0.67,"ridge":"short"},
+    {"outline":[[-23.5561084,-46.6346337],[-23.5561099,-46.6346338],[-23.5561101,-46.6346176],[-23.5561086,-46.6346176]],"top":2.82,"wall":"#5e412e","roofColor":"#5e412e","windows":"none"},
+    {"outline":[[-23.5561084,-46.6346431],[-23.5561097,-46.6346431],[-23.5561102,-46.6346082],[-23.5561088,-46.6346082]],"base":3.65,"top":3.85,"wall":"#988f81","roofColor":"#988f81","windows":"none"},
+    {"outline":[[-23.556109,-46.6346604],[-23.5561269,-46.6346606],[-23.5561271,-46.6346439],[-23.5561092,-46.6346436]],"top":5.16,"wall":"#f1eee2","roofColor":"#f1eee2","windows":"none"},
+    {"outline":[[-23.5561083,-46.634661],[-23.5561272,-46.6346613],[-23.5561274,-46.6346432],[-23.5561085,-46.6346429]],"base":5.15,"top":5.28,"wall":"#988f81","roofColor":"#988f81","windows":"none"},
+    {"outline":[[-23.5561094,-46.6346597],[-23.5561262,-46.6346599],[-23.5561264,-46.6346446],[-23.5561096,-46.6346443]],"base":5.27,"top":6.68,"wall":"#f1eee2","roofColor":"#f1eee2","windows":"none"},
+    {"outline":[[-23.5561083,-46.6346555],[-23.5561097,-46.6346555],[-23.5561098,-46.6346486],[-23.5561083,-46.6346485]],"base":5.48,"top":6.32,"wall":"#493833","roofColor":"#493833","windows":"none"},
+    {"outline":[[-23.5561086,-46.6346605],[-23.5561264,-46.6346608],[-23.5561266,-46.6346438],[-23.5561088,-46.6346435]],"base":6.67,"top":6.84,"wall":"#988f81","roofColor":"#988f81","windows":"none"},
+    {"outline":[[-23.5561095,-46.6346596],[-23.5561258,-46.6346598],[-23.556126,-46.6346446],[-23.5561097,-46.6346444]],"base":6.83,"top":7.93,"wall":"#988f81","roofColor":"#988f81","windows":"none","roof":"pointed","roofHeight":1.06},
+    {"outline":[[-23.556117,-46.634653],[-23.5561186,-46.6346531],[-23.5561186,-46.6346513],[-23.556117,-46.6346513]],"base":7.88,"top":8.63,"wall":"#806e51","roofColor":"#806e51","windows":"none"},
+    {"outline":[[-23.556117,-46.6346544],[-23.5561185,-46.6346545],[-23.5561185,-46.6346499],[-23.5561171,-46.6346499]],"base":8.25,"top":8.43,"wall":"#806e51","roofColor":"#806e51","windows":"none"}
+  ]
+}

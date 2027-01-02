@@ -1,0 +1,26 @@
+{
+  "id": "w421318705",
+  "name": "Shopping Light",
+  "by": "Iucarassi",
+  "shapeSources": [
+    "https://www.openstreetmap.org/way/421318705",
+    "https://lopesdias.com.br/portfolio/shopping-light/",
+    "https://commons.wikimedia.org/wiki/File:A_building_at_Viaduto_do_Cha,_Sao_Paulo.jpg",
+    "https://commons.wikimedia.org/wiki/File:Alexandre_Mackenzie_Building,_S%C3%A3o_Paulo,_Brazil.jpg",
+    "https://commons.wikimedia.org/wiki/File:Edificio_Alexandre_Mackenzie_visto_das_escadarias_do_Teatro_Municipal.jpg",
+    "https://commons.wikimedia.org/wiki/File:Edificio_Alexandre_Mackenzie_visto_do_in%C3%ADcio_do_Viaduto_do_Ch%C3%A1.jpg",
+    "https://commons.wikimedia.org/wiki/File:Edificio_Alexandre_Mackenzie_visto_do_Vale_do_Anhangaba%C3%BA.jpg"
+  ],
+  "notes": "The mapped 40.3 m height guides the roofline above the mean ground. Levels below the viaduct, cornices, two glass roofs and colors are estimates. The street wings follow the angled corner and the setback on Rua Formosa.",
+  "sections": [
+    {"outline":[[-23.5466713,-46.638246],[-23.546215,-46.6388141],[-23.5462242,-46.6388769],[-23.5465678,-46.639091],[-23.5468386,-46.6386808],[-23.5469348,-46.6387588],[-23.5468848,-46.6388355],[-23.5469722,-46.6389077],[-23.547154,-46.6386489]],"top":3.5,"wall":"#a19a92","roofColor":"#c4c3bf","windows":"separate"},
+    {"outline":[[-23.5466713,-46.638246],[-23.546215,-46.6388141],[-23.5462242,-46.6388769],[-23.5465678,-46.639091],[-23.5468386,-46.6386808],[-23.5469348,-46.6387588],[-23.5468848,-46.6388355],[-23.5469722,-46.6389077],[-23.547154,-46.6386489]],"top":14.72,"wall":"#c4c3bf","roofColor":"#e1d6bd","windows":"separate","base":3.5},
+    {"outline":[[-23.5466735,-46.6382344],[-23.5462049,-46.6388178],[-23.5462143,-46.6388823],[-23.5465671,-46.6391022],[-23.5468453,-46.6386809],[-23.5469441,-46.6387611],[-23.5468927,-46.6388398],[-23.5469825,-46.638914],[-23.5471692,-46.6386482]],"top":15.06,"wall":"#e1d6bd","roofColor":"#e1d6bd","windows":"none","base":14.72},
+    {"outline":[[-23.5466713,-46.638246],[-23.546215,-46.6388141],[-23.5462242,-46.6388769],[-23.5465678,-46.639091],[-23.5468386,-46.6386808],[-23.5469348,-46.6387588],[-23.5468848,-46.6388355],[-23.5469722,-46.6389077],[-23.547154,-46.6386489]],"top":31,"wall":"#c4b69f","roofColor":"#c4b69f","windows":"separate","base":15.06},
+    {"outline":[[-23.5466739,-46.6382323],[-23.546203,-46.6388185],[-23.5462124,-46.6388834],[-23.546567,-46.6391043],[-23.5468466,-46.638681],[-23.5469458,-46.6387615],[-23.5468942,-46.6388406],[-23.5469844,-46.6389151],[-23.5471721,-46.6386481]],"top":32.64,"wall":"#e1d6bd","roofColor":"#e1d6bd","windows":"none","base":31},
+    {"outline":[[-23.5466713,-46.638246],[-23.546215,-46.6388141],[-23.5462242,-46.6388769],[-23.5465678,-46.639091],[-23.5468386,-46.6386808],[-23.5469348,-46.6387588],[-23.5468848,-46.6388355],[-23.5469722,-46.6389077],[-23.547154,-46.6386489]],"top":36.7,"wall":"#c4b69f","roofColor":"#88817c","windows":"separate","base":32.64},
+    {"outline":[[-23.5466724,-46.63824],[-23.5462098,-46.638816],[-23.546219,-46.6388797],[-23.5465675,-46.6390968],[-23.5468421,-46.6386809],[-23.5469396,-46.63876],[-23.5468889,-46.6388377],[-23.5469776,-46.6389109],[-23.5471619,-46.6386485]],"top":37.5,"wall":"#d4d1c5","roofColor":"#88817c","windows":"none","base":36.7},
+    {"outline":[[-23.5465298,-46.6389357],[-23.5466473,-46.6387888],[-23.5464809,-46.6386304],[-23.5463634,-46.6387773]],"top":40.3,"wall":"#7b7970","roofColor":"#88a3ae","windows":"none","base":37.5,"roof":"gable","roofHeight":2.71},
+    {"outline":[[-23.5467011,-46.6387216],[-23.5468186,-46.6385747],[-23.5466522,-46.6384163],[-23.5465347,-46.6385632]],"top":40.3,"wall":"#7b7970","roofColor":"#88a3ae","windows":"none","base":37.5,"roof":"gable","roofHeight":2.71}
+  ]
+}

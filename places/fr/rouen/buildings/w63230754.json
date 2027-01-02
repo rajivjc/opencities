@@ -1,0 +1,21 @@
+{
+  "id": "w63230754",
+  "name": "Halle aux Toiles",
+  "by": "omartineau",
+  "facts": {
+    "height": {
+      "value": 25.46,
+      "source": "https://data.geopf.fr/telechargement/download/LiDARHD-NUALID/NUALHD_1-0__LAZ_LAMB93_ID_2024-12-20/LHD_FXX_0561_6929_PTS_LAMB93_IGN69.copc.laz",
+      "checked": "2026-12-29"
+    }
+  },
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/way/63230754/full.json",
+    "https://data.geopf.fr/telechargement/download/LiDARHD-NUALID/NUALHD_1-0__LAZ_LAMB93_ID_2024-12-20/LHD_FXX_0561_6929_PTS_LAMB93_IGN69.copc.laz",
+    "https://www.rouen.fr/halletoiles",
+    "https://commons.wikimedia.org/wiki/File:Fierte_Saint-Romain_et_la_halle_aux_toiles4.jpg",
+    "https://commons.wikimedia.org/wiki/File:Rouen_-_halle_aux_toiles_06.jpg",
+    "https://commons.wikimedia.org/wiki/File:Place_de_la_Basse-Vieille-Tour.jpg"
+  ],
+  "notes": "The chimney rises above the 23.6 m ridge. The north windows and customs arch use estimated proportions. The reconstructed south front stays schematic. See SOURCES.md for the other references."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "w425691597",
+  "name": "Edifício São João — base",
+  "by": "Iucarassi",
+  "shapeSources": [
+    "https://www.openstreetmap.org/way/425691597",
+    "https://gestaourbana.prefeitura.sp.gov.br/wp-content/uploads/2022/11/Web_Ficha-dos-Edif%C3%ADcios-REV2022.pdf#page=548",
+    "https://commons.wikimedia.org/wiki/File:At_S%C3%A3o_Paulo_2018_202_cropped.jpg"
+  ],
+  "notes": "One of five adjoining footprints of the former Banco do Brasil headquarters. The outline and 63.03 m height come from OpenStreetMap. Colors are approximate.",
+  "sections": [
+    {"outline":[[-23.5453145,-46.6347272],[-23.5452993,-46.6347529],[-23.5453188,-46.6347653],[-23.5451738,-46.6350219],[-23.5450395,-46.6352596],[-23.5450149,-46.6352424],[-23.5450035,-46.6352587],[-23.5449645,-46.6352252],[-23.5448807,-46.6351531],[-23.5449196,-46.6350701],[-23.5449278,-46.6350755],[-23.5449127,-46.6351023],[-23.5450569,-46.6351974],[-23.5450805,-46.6351553],[-23.5450886,-46.6351608],[-23.5452583,-46.6348611],[-23.5452515,-46.6348567],[-23.5452745,-46.6348156],[-23.5451028,-46.6347025],[-23.5450903,-46.6347248],[-23.5450835,-46.6347203],[-23.5451043,-46.6346758],[-23.5451285,-46.6346243],[-23.545244,-46.6346882]],"top":63.03,"wall":"#ddcdae","roofColor":"#9c9383","windows":"separate"}
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "id": "w541240468",
+  "name": "Building on Rua António Pedro",
+  "by": "ee02217",
+  "shapeSources": [
+    "https://dados.gov.pt/pt/datasets/ortofotos-25-cm-portugal-continental-2025/",
+    "https://github.com/ee02217/opencities/blob/pr-pictures/lisbon-clay-roofs-ee02217-cc-by-4.0.jpg",
+    "https://www.openstreetmap.org/way/541240468"
+  ],
+  "notes": "The heights and the slopes of the roof are measured in the national laser scan of 2024 (height models of 50 cm), and the colors are from the official aerial photo of 2025. The outline is OpenStreetMap's.",
+  "sections": [
+    {
+      "outline": [
+        [
+          38.7283784,
+          -9.135471
+        ],
+        [
+          38.7283734,
+          -9.1354002
+        ],
+        [
+          38.7284148,
+          -9.1353956
+        ],
+        [
+          38.7284197,
+          -9.1354658
+        ]
+      ],
+      "top": 21.0,
+      "roof": "slope",
+      "roofHeight": 3.5,
+      "slopeToward": 275,
+      "roofColor": "#96604d"
+    },
+    {
+      "outline": [
+        [
+          38.7283784,
+          -9.135471
+        ],
+        [
+          38.7283308,
+          -9.1354762
+        ],
+        [
+          38.7283258,
+          -9.135406
+        ],
+        [
+          38.7283734,
+          -9.1354002
+        ]
+      ],
+      "top": 21.0,
+      "roof": "slope",
+      "roofHeight": 3.5,
+      "slopeToward": 275,
+      "roofColor": "#77564b"
+    },
+    {
+      "outline": [
+        [
+          38.7283258,
+          -9.135406
+        ],
+        [
+          38.7283308,
+          -9.1354762
+        ],
+        [
+          38.7282715,
+          -9.1354831
+        ],
+        [
+          38.728267,
+          -9.1354123
+        ]
+      ],
+      "top": 21.0,
+      "roof": "slope",
+      "roofHeight": 3.5,
+      "slopeToward": 275,
+      "roofColor": "#96604d"
+    },
+    {
+      "outline": [
+        [
+          38.7284125,
+          -9.1353622
+        ],
+        [
+          38.7284148,
+          -9.1353956
+        ],
+        [
+          38.728267,
+          -9.1354123
+        ],
+        [
+          38.7282643,
+          -9.1353737
+        ]
+      ],
+      "top": 21.0,
+      "roof": "slope",
+      "roofHeight": 1.5,
+      "slopeToward": 95,
+      "roofColor": "#96604d"
+    },
+    {
+      "outline": [
+        [
+          38.7282715,
+          -9.1354831
+        ],
+        [
+          38.7284197,
+          -9.1354658
+        ],
+        [
+          38.7284215,
+          -9.1354946
+        ],
+        [
+          38.7282733,
+          -9.1355119
+        ]
+      ],
+      "top": 14.5,
+      "roof": "flat",
+      "roofColor": "#96604d"
+    }
+  ]
+}

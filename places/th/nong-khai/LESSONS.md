@@ -1,0 +1,9 @@
+# What we learned building Nong Khai
+
+- **A bridge longer than 500 m needs two models.** `npm run check` refuses a model that reaches more than 500 m from its own spot. The First Thai–Lao Friendship Bridge is 1,174 m long, so it has a north and a south half. Both name the same `building`, and each carries its own part of the road.
+- **A model with a `road` counts its heights from the road, not from the ground.** With the ground as zero, the cars drove halfway between the river and the deck. `site/scripts/art/nong-khai.mjs` takes the road's height off every corner.
+- **Read both banks of the Mekong.** The free map service filled in the town and the far bank in one reading. An extract that stops at the river would leave the far bank empty.
+- **Satellite greenery matters in a town on a floodplain.** OpenStreetMap has two trees and few fields here, so the first map was almost bare. Sentinel-2 and WorldCover brought about 60,000 trees, the most a map may have. The dry season has the clear days.
+- **Sculptures may still be protected.** Sala Kaeo Ku's sculptures are by Bunleua Sulilat, who died in 1996, so only the white pavilion beside them is drawn, as a simple shape. Phra That La Nong on the bank is a copy from 2005, so it is a simple shape too, without its porches and moldings. The hall of Wat Pho Chai is from the 1970s, and no date was found for the hall of Wat Hai Sok, so both are plain as well, without doors, windows and roof decorations.
+- **Two heights can both be right.** OpenStreetMap gives 28.5 m for Phra That La Nong, and the town 15 m. The photos show why: 15 m is only the white part, above a terrace and a lower floor.
+- **Uncertain:** the height of the bridge's road, its girders, piers and approaches, and which outline is the Sala Kaeo Ku pavilion. Phra That La Nong has no Wikidata link, because the closest entry is for another temple about 330 m away.

@@ -1,0 +1,21 @@
+{
+  "id": "w1420847155",
+  "name": "Hangar do Campo de Marte",
+  "by": "Iucarassi",
+  "shapeSources": [
+    "https://www.openstreetmap.org/way/1420847155",
+    "https://data.inpe.br/bdc/stac/v1/collections/CB4A-WPM-PCA-FUSED-1/items/CBERS4A_WPM_PCA_RGB321_20250227_203_143"
+  ],
+  "notes": "OpenStreetMap gives the footprint and identifies this as a hangar. The height and sliding door layout are estimated from the span. Roof pitch and colors are estimates using the February 2025 INPE image.",
+  "sections": [
+    {"outline":[[-23.5124953,-46.636711],[-23.5124828,-46.6366434],[-23.512507,-46.6366356],[-23.5124307,-46.6361595],[-23.5119869,-46.6362525],[-23.5120812,-46.6367864]],"top":11.5,"wall":"#c7c7bc","windows":"none","roof":"gable","roofHeight":2,"roofColor":"#dddfda"},
+    {"outline":[[-23.5125028,-46.6366264],[-23.5124295,-46.6361696],[-23.5124366,-46.6361683],[-23.5125099,-46.6366251]],"top":8.5,"wall":"#49565e","windows":"none"},
+    {"outline":[[-23.512502,-46.6366216],[-23.5124905,-46.6365495],[-23.5125011,-46.6365475],[-23.5125126,-46.6366196]],"top":8.25,"wall":"#9caab1","windows":"none"},
+    {"outline":[[-23.5124901,-46.6365471],[-23.5124785,-46.636475],[-23.5124891,-46.636473],[-23.5125007,-46.6365451]],"top":8.25,"wall":"#8d9ca4","windows":"none"},
+    {"outline":[[-23.5124781,-46.6364726],[-23.5124666,-46.6364005],[-23.5124772,-46.6363984],[-23.5124887,-46.6364705]],"top":8.25,"wall":"#9caab1","windows":"none"},
+    {"outline":[[-23.5124662,-46.636398],[-23.5124546,-46.6363259],[-23.5124652,-46.6363239],[-23.5124768,-46.636396]],"top":8.25,"wall":"#8d9ca4","windows":"none"},
+    {"outline":[[-23.5124542,-46.6363235],[-23.5124427,-46.6362514],[-23.5124533,-46.6362494],[-23.5124648,-46.6363215]],"top":8.25,"wall":"#9caab1","windows":"none"},
+    {"outline":[[-23.5124423,-46.636249],[-23.5124307,-46.6361769],[-23.5124413,-46.6361749],[-23.5124529,-46.636247]],"top":8.25,"wall":"#8d9ca4","windows":"none"},
+    {"outline":[[-23.512504,-46.6366335],[-23.5124284,-46.6361626],[-23.512443,-46.6361598],[-23.5125186,-46.6366307]],"base":8.25,"top":9,"wall":"#acb7b8","windows":"none"}
+  ]
+}

@@ -1,0 +1,560 @@
+{
+  "id": "gb/edinburgh",
+  "name": "Edinburgh",
+  "region": "Scotland",
+  "country": "United Kingdom",
+  "names": {
+    "zh": {
+      "name": "爱丁堡",
+      "region": "苏格兰"
+    },
+    "es": {
+      "name": "Edimburgo",
+      "region": "Escocia"
+    },
+    "fr": {
+      "name": "Édimbourg",
+      "region": "Écosse"
+    },
+    "ja": {
+      "name": "エディンバラ",
+      "region": "スコットランド"
+    },
+    "de": {
+      "name": "Edinburg",
+      "region": "Schottland"
+    },
+    "pt": {
+      "name": "Edimburgo",
+      "region": "Escócia"
+    },
+    "it": {
+      "name": "Edimburgo",
+      "region": "Scozia"
+    },
+    "ko": {
+      "name": "에든버러",
+      "region": "스코틀랜드"
+    },
+    "hi": {
+      "name": "एडिनबरा",
+      "region": "स्कॉटलैंड"
+    },
+    "pl": {
+      "name": "Edynburg",
+      "region": "Szkocja"
+    },
+    "ru": {
+      "name": "Эдинбург",
+      "region": "Шотландия"
+    },
+    "he": {
+      "name": "אדינבורג",
+      "region": "סקוטלנד"
+    },
+    "fi": {
+      "name": "Edinburgh",
+      "region": "Skotlanti"
+    },
+    "ar": {
+      "name": "إدنبرة",
+      "region": "إسكتلندا"
+    },
+    "id": {
+      "name": "Edinburgh",
+      "region": "Skotlandia"
+    },
+    "tr": {
+      "name": "Edinburgh",
+      "region": "İskoçya"
+    },
+    "vi": {
+      "name": "Edinburgh",
+      "region": "Scotland"
+    },
+    "ne": {
+      "name": "एडिनबरा",
+      "region": "स्कटल्यान्ड"
+    },
+    "th": {
+      "name": "เอดินบะระ",
+      "region": "สกอตแลนด์"
+    }
+  },
+  "kind": "city",
+  "center": [
+    55.952,
+    -3.192
+  ],
+  "reach": 5200,
+  "population": 488050,
+  "populationSource": "https://www.openstreetmap.org/relation/1920901",
+  "qualifies": "Edinburgh has about 488,050 people.",
+  "osm": "relation/1920901",
+  "wikidata": "Q23436",
+  "style": "edinburgh",
+  "maintainers": [
+    "jasoncartwright"
+  ],
+  "photos": [
+    1040,
+    2392,
+    5460
+  ],
+  "most": 44200,
+  "counts": {
+    "mapped": 107578,
+    "drawn": 44200,
+    "recorded": 43691,
+    "floors": 312,
+    "guessed": 197,
+    "sections": 22494,
+    "bridges": 132,
+    "trees": 90000,
+    "mappedTrees": 125115,
+    "joined": 63378,
+    "blocks": 26480
+  },
+  "relief": 162,
+  "built": "2026-12-26",
+  "added": "2026-12-26",
+  "view": {
+    "at": [
+      55.9487,
+      -3.1985
+    ],
+    "facing": 97,
+    "distance": 800,
+    "rise": 0.28
+  },
+  "walk": {
+    "at": [
+      55.95105,
+      -3.1975
+    ],
+    "facing": 215,
+    "rise": 0.05
+  },
+  "landmarks": [
+    {
+      "id": "w4301292",
+      "name": "Edinburgh Castle",
+      "wikidata": "Q212065",
+      "names": {
+        "zh": "爱丁堡城堡",
+        "es": "Castillo de Edimburgo",
+        "fr": "Château d'Édimbourg",
+        "ja": "エディンバラ城",
+        "de": "Edinburgh Castle",
+        "pt": "Castelo de Edimburgo",
+        "it": "Castello di Edimburgo",
+        "ko": "에든버러성",
+        "hi": "एडिनबर्ग किला",
+        "pl": "Zamek w Edynburgu",
+        "ru": "Эдинбургский замок",
+        "he": "טירת אדינבורו",
+        "fi": "Edinburghin linna",
+        "ar": "قلعة إدنبرة",
+        "id": "Kastel Edinburgh",
+        "tr": "Edinburgh Kalesi",
+        "vi": "Lâu đài Edinburgh",
+        "th": "ปราสาทเอดินบะระ"
+      }
+    },
+    {
+      "id": "n31209291",
+      "name": "Arthur's Seat",
+      "wikidata": "Q712311",
+      "shape": [
+        {
+          "ends": [
+            [
+              55.94396,
+              -3.162
+            ],
+            [
+              55.94405,
+              -3.16144
+            ]
+          ],
+          "width": 45,
+          "low": 200,
+          "high": 256
+        },
+        {
+          "ends": [
+            [
+              55.94275,
+              -3.16192
+            ],
+            [
+              55.94275,
+              -3.15919
+            ]
+          ],
+          "width": 170,
+          "low": 184,
+          "high": 233
+        },
+        {
+          "ends": [
+            [
+              55.94427,
+              -3.16192
+            ],
+            [
+              55.94427,
+              -3.15919
+            ]
+          ],
+          "width": 170,
+          "low": 160,
+          "high": 226
+        },
+        {
+          "ends": [
+            [
+              55.94275,
+              -3.16464
+            ],
+            [
+              55.94275,
+              -3.16192
+            ]
+          ],
+          "width": 170,
+          "low": 102,
+          "high": 223
+        },
+        {
+          "ends": [
+            [
+              55.94275,
+              -3.15919
+            ],
+            [
+              55.94275,
+              -3.15646
+            ]
+          ],
+          "width": 170,
+          "low": 133,
+          "high": 217
+        },
+        {
+          "ends": [
+            [
+              55.94122,
+              -3.16192
+            ],
+            [
+              55.94122,
+              -3.15919
+            ]
+          ],
+          "width": 170,
+          "low": 94,
+          "high": 202
+        },
+        {
+          "ends": [
+            [
+              55.94427,
+              -3.16464
+            ],
+            [
+              55.94427,
+              -3.16192
+            ]
+          ],
+          "width": 170,
+          "low": 77,
+          "high": 200
+        },
+        {
+          "ends": [
+            [
+              55.94427,
+              -3.15919
+            ],
+            [
+              55.94427,
+              -3.15646
+            ]
+          ],
+          "width": 170,
+          "low": 146,
+          "high": 199
+        },
+        {
+          "ends": [
+            [
+              55.94122,
+              -3.16464
+            ],
+            [
+              55.94122,
+              -3.16192
+            ]
+          ],
+          "width": 170,
+          "low": 95,
+          "high": 183
+        },
+        {
+          "ends": [
+            [
+              55.94733,
+              -3.15919
+            ],
+            [
+              55.94733,
+              -3.15646
+            ]
+          ],
+          "width": 170,
+          "low": 130,
+          "high": 178
+        },
+        {
+          "ends": [
+            [
+              55.9458,
+              -3.15919
+            ],
+            [
+              55.9458,
+              -3.15646
+            ]
+          ],
+          "width": 170,
+          "low": 127,
+          "high": 168
+        },
+        {
+          "ends": [
+            [
+              55.9458,
+              -3.16192
+            ],
+            [
+              55.9458,
+              -3.15919
+            ]
+          ],
+          "width": 170,
+          "low": 116,
+          "high": 167
+        },
+        {
+          "ends": [
+            [
+              55.94122,
+              -3.15919
+            ],
+            [
+              55.94122,
+              -3.15646
+            ]
+          ],
+          "width": 170,
+          "low": 42,
+          "high": 163
+        },
+        {
+          "ends": [
+            [
+              55.9458,
+              -3.16464
+            ],
+            [
+              55.9458,
+              -3.16192
+            ]
+          ],
+          "width": 170,
+          "low": 57,
+          "high": 159
+        },
+        {
+          "ends": [
+            [
+              55.94275,
+              -3.15646
+            ],
+            [
+              55.94275,
+              -3.15373
+            ]
+          ],
+          "width": 170,
+          "low": 75,
+          "high": 159
+        },
+        {
+          "ends": [
+            [
+              55.94427,
+              -3.15646
+            ],
+            [
+              55.94427,
+              -3.15373
+            ]
+          ],
+          "width": 170,
+          "low": 104,
+          "high": 156
+        },
+        {
+          "ends": [
+            [
+              55.94733,
+              -3.16192
+            ],
+            [
+              55.94733,
+              -3.15919
+            ]
+          ],
+          "width": 170,
+          "low": 95,
+          "high": 155
+        },
+        {
+          "ends": [
+            [
+              55.9458,
+              -3.15646
+            ],
+            [
+              55.9458,
+              -3.15373
+            ]
+          ],
+          "width": 170,
+          "low": 97,
+          "high": 142
+        },
+        {
+          "ends": [
+            [
+              55.94733,
+              -3.16464
+            ],
+            [
+              55.94733,
+              -3.16192
+            ]
+          ],
+          "width": 170,
+          "low": 46,
+          "high": 122
+        }
+      ],
+      "names": {
+        "zh": "亞瑟王座",
+        "es": "Arthur's Seat",
+        "fr": "Arthur's Seat",
+        "ja": "アーサーの玉座",
+        "de": "Arthur’s Seat",
+        "pt": "Arthur's Seat",
+        "it": "Arthur's Seat",
+        "pl": "Arthur's Seat",
+        "ru": "Трон Артура",
+        "he": "ארתורס סיט",
+        "fi": "Arthur’s Seat"
+      }
+    },
+    {
+      "id": "w39044819",
+      "name": "Scott Monument",
+      "names": {
+        "zh": "司各特纪念塔",
+        "es": "Monumento a Walter Scott en Edimburgo",
+        "fr": "Scott Monument",
+        "ja": "スコット記念塔",
+        "it": "Monumento a Scott",
+        "ru": "Монумент Скотта",
+        "he": "אנדרטת סקוט",
+        "fi": "Scottin muistomerkki"
+      }
+    },
+    {
+      "id": "r16769442",
+      "name": "Palace of Holyroodhouse",
+      "names": {
+        "zh": "霍利鲁德宫",
+        "es": "Palacio de Holyrood",
+        "fr": "Palais de Holyrood",
+        "ja": "ホリールード宮殿",
+        "de": "Holyrood Palace",
+        "pt": "Palácio de Holyrood",
+        "it": "Palazzo di Holyrood",
+        "ko": "홀리루드 궁전",
+        "hi": "होलीरूड महल",
+        "pl": "Pałac Holyrood",
+        "ru": "Холирудский дворец",
+        "he": "ארמון הולירוד",
+        "fi": "Holyroodin palatsi",
+        "ar": "قصر هوليرود",
+        "id": "Istana Holyrood",
+        "tr": "Holyrood Sarayı",
+        "th": "พระราชวังฮอลีรูด"
+      }
+    },
+    {
+      "id": "w99889822",
+      "name": "Royal Yacht Britannia",
+      "names": {
+        "zh": "不列颠尼亚号",
+        "es": "HMY Britannia",
+        "fr": "Britannia",
+        "ja": "HMYブリタニア",
+        "de": "HMY Britannia",
+        "pt": "HMY Britannia",
+        "it": "HMY Britannia",
+        "pl": "HMY Britannia",
+        "ru": "HMY Britannia",
+        "he": "היאכטה המלכותית בריטניה",
+        "fi": "HMY Britannia",
+        "id": "HMY Britannia",
+        "th": "เอชเอ็มวาย บริแทนเนีย"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights"
+    },
+    {
+      "name": "Scottish Government and Fugro, LiDAR for Scotland Phase 5 (2020 and 2021), edited by OpenCities",
+      "license": "OGL-UK-3.0",
+      "url": "https://remotesensingdata.gov.scot/data",
+      "notice": "Crown copyright Scottish Government and Fugro (2020)",
+      "used": "Bare ground, and heights and shapes of roofs"
+    },
+    {
+      "name": "Scottish Government and Fugro, LiDAR for Scotland Phase 5 (2020 and 2021), edited by OpenCities",
+      "license": "OGL-UK-3.0",
+      "url": "https://remotesensingdata.gov.scot/data",
+      "notice": "Crown copyright Scottish Government and Fugro (2020)",
+      "used": "Positions and heights of trees"
+    },
+    {
+      "name": "Contains modified Copernicus Sentinel data 2026",
+      "license": "Copernicus Sentinel data terms (free, full and open)",
+      "url": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "used": "Aerial photos"
+    }
+  ]
+}

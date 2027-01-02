@@ -1,0 +1,183 @@
+{
+  "id": "gb/camberley",
+  "name": "Camberley",
+  "region": "England",
+  "country": "United Kingdom",
+  "names": {
+    "zh": {
+      "name": "Camberley",
+      "region": "英格兰"
+    },
+    "es": {
+      "name": "Camberley",
+      "region": "Inglaterra"
+    },
+    "fr": {
+      "name": "Camberley",
+      "region": "Angleterre"
+    },
+    "ja": {
+      "name": "Camberley",
+      "region": "イングランド"
+    },
+    "de": {
+      "name": "Camberley",
+      "region": "England"
+    },
+    "pt": {
+      "name": "Camberley",
+      "region": "Inglaterra"
+    },
+    "it": {
+      "name": "Camberley",
+      "region": "Inghilterra"
+    },
+    "ko": {
+      "name": "Camberley",
+      "region": "잉글랜드"
+    },
+    "hi": {
+      "name": "Camberley",
+      "region": "England"
+    },
+    "pl": {
+      "name": "Camberley",
+      "region": "Anglia"
+    },
+    "ru": {
+      "name": "Camberley",
+      "region": "Англия"
+    },
+    "he": {
+      "name": "Camberley",
+      "region": "אנגליה"
+    },
+    "fi": {
+      "name": "Camberley",
+      "region": "Englanti"
+    },
+    "ar": {
+      "name": "كامبرلي",
+      "region": "إنجلترا"
+    },
+    "id": {
+      "name": "Camberley",
+      "region": "England"
+    },
+    "tr": {
+      "name": "Camberley",
+      "region": "İngiltere"
+    },
+    "vi": {
+      "name": "Camberley",
+      "region": "Anh"
+    },
+    "ne": {
+      "name": "Camberley",
+      "region": "England"
+    }
+  },
+  "kind": "city",
+  "center": [
+    51.33927,
+    -0.74608
+  ],
+  "reach": 3500,
+  "population": 36783,
+  "populationSource": "https://www.wikidata.org/wiki/Q741400",
+  "qualifies": "Camberley has about 36,783 people.",
+  "osm": "node/45473897",
+  "wikidata": "Q741400",
+  "style": "london",
+  "maintainers": [
+    "maldoteth"
+  ],
+  "photos": [
+    700,
+    1610,
+    3675
+  ],
+  "counts": {
+    "mapped": 10514,
+    "drawn": 24211,
+    "sections": 52266,
+    "bridges": 132,
+    "trees": 90000,
+    "mappedTrees": 268,
+    "measured": 24322,
+    "notMeasured": 40,
+    "scanned": 13697,
+    "chimneys": 18833,
+    "guessed": 40
+  },
+  "relief": 71,
+  "built": "2026-12-26",
+  "added": "2026-12-26",
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Environment Agency, National LIDAR Programme",
+      "license": "OGL-UK-3.0",
+      "url": "https://www.data.gov.uk/dataset/f0db0249-f17b-4036-9e65-309148c97ce4/national-lidar-programme",
+      "used": "Heights of the ground, roofs, chimneys and trees. Contains public sector information licensed under the Open Government Licence v3.0"
+    },
+    {
+      "name": "Surrey County Council, Surrey Air Survey",
+      "license": "ODbL-1.0",
+      "url": "https://wiki.openstreetmap.org/wiki/Surrey_Air_Survey",
+      "used": "Photos of the ground and roof colors"
+    },
+    {
+      "name": "Hampshire County Council, aerial photography 2013",
+      "license": "OGL-UK-3.0",
+      "url": "http://hampshire.geodata.soton.ac.uk/",
+      "used": "Photos of the ground and roof colors"
+    },
+    {
+      "name": "Copernicus Sentinel-2",
+      "license": "Copernicus Sentinel data terms",
+      "url": "https://dataspace.copernicus.eu",
+      "used": "Colors of the ground beyond the aerial photos. Contains modified Copernicus Sentinel data 2022 and 2023"
+    },
+    {
+      "name": "maldoteth",
+      "license": "MIT",
+      "url": "https://github.com/maldoteth/world-walk/blob/main/tools/england/camberley_old_college.py",
+      "used": "Shape of Old College, Sandhurst"
+    },
+    {
+      "name": "maldoteth",
+      "license": "MIT",
+      "url": "https://github.com/maldoteth/world-walk/blob/main/tools/england/camberley_st_michael.py",
+      "used": "Shape of St Michael's Church"
+    }
+  ],
+  "landmarks": [
+    {"id":"w130594434","name":"Old College, Sandhurst","names":{},"wikidata":"Q17534458"},
+    {"id":"w183435349","name":"Staff College"},
+    {"id":"w130594987","name":"New College, Sandhurst"},
+    {"id":"w241923636","name":"St Michael's Church","names":{},"wikidata":"Q26281280"},
+    {"id":"w166344297","name":"Camberley Theatre","names":{},"wikidata":"Q5025042"}
+  ],
+  "view": {
+    "at": [
+      51.33945,
+      -0.76741
+    ],
+    "facing": 318,
+    "distance": 260,
+    "rise": 0.27
+  },
+  "walk": {
+    "at": [
+      51.33848,
+      -0.74469
+    ],
+    "facing": 157
+  }
+}

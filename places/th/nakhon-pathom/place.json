@@ -1,0 +1,116 @@
+{
+  "id": "th/nakhon-pathom",
+  "name": "Nakhon Pathom",
+  "region": "Nakhon Pathom Province",
+  "country": "Thailand",
+  "names": {
+    "zh": {
+      "name": "佛统",
+      "region": "佛統府"
+    },
+    "fr": {
+      "name": "Nakhon Pathom",
+      "region": "Nakhon Pathom"
+    },
+    "ja": {
+      "name": "ナコーンパトム",
+      "region": "ナコーンパトム県"
+    },
+    "ru": {
+      "name": "Накхонпатхом",
+      "region": "Наконпатом"
+    },
+    "th": {
+      "name": "เทศบาลนครนครปฐม",
+      "region": "จังหวัดนครปฐม"
+    }
+  },
+  "kind": "city",
+  "center": [
+    13.819,
+    100.066
+  ],
+  "reach": 5000,
+  "elevation": 7,
+  "population": 74446,
+  "populationSource": "https://www.openstreetmap.org/relation/19984698",
+  "qualifies": "Nakhon Pathom has about 74,446 people.",
+  "osm": "relation/19984698",
+  "wikidata": "Q520338",
+  "style": "central-thailand",
+  "maintainers": [
+    "MrBigleg"
+  ],
+  "photos": null,
+  "most": 44200,
+  "counts": {
+    "mapped": 3385,
+    "drawn": 3385,
+    "recorded": 3195,
+    "floors": 38,
+    "guessed": 152,
+    "sections": 63,
+    "bridges": 151,
+    "trees": 3308,
+    "mappedTrees": 423,
+    "joined": 70910,
+    "blocks": 41980
+  },
+  "relief": 10,
+  "built": "2026-12-27",
+  "added": "2026-12-26",
+  "view": {
+    "at": [
+      13.819677,
+      100.060104
+    ],
+    "facing": 183,
+    "distance": 400,
+    "rise": 0.2,
+    "lookUp": 20
+  },
+  "walk": {
+    "at": [
+      13.82145,
+      100.05983
+    ],
+    "facing": 171,
+    "rise": -0.12
+  },
+  "landmarks": [
+    {"id":"w260617833","name":"Phra Pathom Chedi","wikidata":"Q1150964","names":{"zh":"佛统大塔","es":"Phra Pathom Chedi","ja":"ワット・プラパトムチェーディー","de":"Phra Pathom Chedi","ko":"프라 빠톰체디","ru":"Пхра Патом Чеди","fi":"Phra Pathom Chedi","vi":"Wat Phra Pathom Chedi","th":"วัดพระปฐมเจดีย์ราชวรมหาวิหาร"}},
+    {"id":"w96940850","name":"Chali Mongkhon Asana Residence"},
+    {"id":"w1227287979","name":"Phra Prathon Chedi"},
+    {"id":"w96937112","name":"Samakkhi Mukhamat Hall"},
+    {"id":"w260617816","name":"Thap Khwan Thai House"}
+  ],
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights"
+    },
+    {
+      "name": "Overture Maps Foundation, from Microsoft Global ML Building Footprints and Google Open Buildings",
+      "license": "ODbL-1.0 (Microsoft); CC BY 4.0, also offered under ODbL-1.0 (Google)",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "used": "Houses that OpenStreetMap doesn't have"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal (2023)",
+      "license": "CC BY 4.0, also offered under ODbL-1.0",
+      "url": "https://sites.research.google/gr/open-buildings/temporal/",
+      "used": "Heights that nobody recorded"
+    }
+  ],
+  "private": [
+    "w1500053541"
+  ]
+}

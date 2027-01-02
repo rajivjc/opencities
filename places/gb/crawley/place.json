@@ -1,0 +1,174 @@
+{
+  "id": "gb/crawley",
+  "name": "Crawley",
+  "region": "England",
+  "country": "United Kingdom",
+  "names": {
+    "zh": {
+      "name": "Crawley",
+      "region": "英格兰"
+    },
+    "es": {
+      "name": "Crawley",
+      "region": "Inglaterra"
+    },
+    "fr": {
+      "name": "Crawley",
+      "region": "Angleterre"
+    },
+    "ja": {
+      "name": "Crawley",
+      "region": "イングランド"
+    },
+    "de": {
+      "name": "Crawley",
+      "region": "England"
+    },
+    "pt": {
+      "name": "Crawley",
+      "region": "Inglaterra"
+    },
+    "it": {
+      "name": "Crawley",
+      "region": "Inghilterra"
+    },
+    "ko": {
+      "name": "크롤리",
+      "region": "잉글랜드"
+    },
+    "hi": {
+      "name": "Crawley",
+      "region": "England"
+    },
+    "pl": {
+      "name": "Crawley",
+      "region": "Anglia"
+    },
+    "ru": {
+      "name": "Crawley",
+      "region": "Англия"
+    },
+    "he": {
+      "name": "Crawley",
+      "region": "אנגליה"
+    },
+    "fi": {
+      "name": "Crawley",
+      "region": "Englanti"
+    },
+    "ar": {
+      "name": "كرولي",
+      "region": "إنجلترا"
+    },
+    "id": {
+      "name": "Crawley",
+      "region": "England"
+    },
+    "tr": {
+      "name": "Crawley",
+      "region": "İngiltere"
+    },
+    "vi": {
+      "name": "Crawley",
+      "region": "Anh"
+    },
+    "ne": {
+      "name": "Crawley",
+      "region": "England"
+    }
+  },
+  "kind": "city",
+  "center": [
+    51.11034,
+    -0.18012
+  ],
+  "reach": 4500,
+  "population": 112448,
+  "populationSource": "https://www.openstreetmap.org/relation/114858",
+  "qualifies": "Crawley has about 112,448 people.",
+  "osm": "relation/114858",
+  "wikidata": "Q844908",
+  "style": "london",
+  "maintainers": [
+    "maldoteth"
+  ],
+  "photos": [
+    900,
+    2070,
+    4725
+  ],
+  "counts": {
+    "mapped": 58390,
+    "drawn": 34441,
+    "sections": 62993,
+    "bridges": 78,
+    "trees": 89962,
+    "mappedTrees": 11681,
+    "measured": 34203,
+    "notMeasured": 465,
+    "scanned": 8441,
+    "chimneys": 18106,
+    "guessed": 465,
+    "joined": 5118,
+    "blocks": 2903
+  },
+  "relief": 85,
+  "built": "2026-12-26",
+  "added": "2026-12-26",
+  "private": ["w1233439550"],
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Environment Agency, National LIDAR Programme",
+      "license": "OGL-UK-3.0",
+      "url": "https://www.data.gov.uk/dataset/f0db0249-f17b-4036-9e65-309148c97ce4/national-lidar-programme",
+      "used": "Heights of the ground, roofs, chimneys and trees. Contains public sector information licensed under the Open Government Licence v3.0"
+    },
+    {
+      "name": "Copernicus Sentinel-2",
+      "license": "Copernicus Sentinel data terms",
+      "url": "https://dataspace.copernicus.eu",
+      "used": "Colors of the ground. Contains modified Copernicus Sentinel data 2022 and 2023"
+    },
+    {
+      "name": "maldoteth",
+      "license": "MIT",
+      "url": "https://github.com/maldoteth/world-walk/blob/main/tools/england/crawley_worth_church.py",
+      "used": "Shape of St Nicholas' Church, Worth"
+    }
+  ],
+  "landmarks": [
+    {"id":"w123189746","name":"St Nicholas' Church, Worth","wikidata":"Q7594936","names":{"hi":"सेंट निकोलस चर्च, वर्थ"}},
+    {"id":"r2610641","name":"The Hawth","names":{},"wikidata":"Q15223378"},
+    {"id":"w23687373","name":"The Beehive","wikidata":"Q4879789","names":{}},
+    {"id":"w963375428","name":"Ifield Water Mill","names":{},"wikidata":"Q5991194"},
+    {"id":"w18096216","name":"County Mall"}
+  ],
+  "view": {
+    "at": [
+      51.1098,
+      -0.1413
+    ],
+    "facing": 345,
+    "distance": 115,
+    "rise": 0.27
+  },
+  "walk": {
+    "at": [
+      51.11518,
+      -0.18817
+    ],
+    "facing": 180
+  },
+  "photoSpots": {
+    "near": [
+      51.11518,
+      -0.18817
+    ]
+  }
+}

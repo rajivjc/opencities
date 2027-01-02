@@ -1,0 +1,13 @@
+{
+  "id": "w1420798572",
+  "name": "Hangar do Campo de Marte",
+  "by": "Iucarassi",
+  "shapeSources": [
+    "https://www.openstreetmap.org/way/1420798572",
+    "https://data.inpe.br/bdc/stac/v1/collections/CB4A-WPM-PCA-FUSED-1/items/CBERS4A_WPM_PCA_RGB321_20250227_203_143"
+  ],
+  "notes": "OpenStreetMap gives the footprint and identifies this as a hangar. Its height is estimated from the span. The roof pitch and colors are estimates using the February 2025 INPE image. The neighboring building leaves little room at the front, so the opening is omitted.",
+  "sections": [
+    {"outline":[[-23.5132355,-46.6339926],[-23.5133119,-46.6339896],[-23.5133119,-46.6339201],[-23.5136506,-46.633925],[-23.5136604,-46.6334557],[-23.5132382,-46.6334469]],"top":11.5,"wall":"#c7c7bc","windows":"none","roof":"gable","roofHeight":2,"roofColor":"#afb4b6","ridge":"short"}
+  ]
+}

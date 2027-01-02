@@ -1,0 +1,467 @@
+{
+  "id": "fr/rouen",
+  "name": "Rouen",
+  "region": "Normandy",
+  "country": "France",
+  "names": {
+    "zh": {
+      "name": "鲁昂",
+      "region": "诺曼底"
+    },
+    "es": {
+      "name": "Ruan",
+      "region": "Normandía"
+    },
+    "fr": {
+      "name": "Rouen",
+      "region": "Normandie"
+    },
+    "ja": {
+      "name": "ルーアン",
+      "region": "ノルマンディー地域圏"
+    },
+    "de": {
+      "name": "Rouen",
+      "region": "Normandie"
+    },
+    "pt": {
+      "name": "Ruão",
+      "region": "Normandia"
+    },
+    "it": {
+      "name": "Rouen",
+      "region": "Normandia"
+    },
+    "ko": {
+      "name": "루앙",
+      "region": "Normandie"
+    },
+    "hi": {
+      "name": "रुआं",
+      "region": "Normandie"
+    },
+    "pl": {
+      "name": "Rouen",
+      "region": "Normandia"
+    },
+    "ru": {
+      "name": "Руан",
+      "region": "Нормандия"
+    },
+    "he": {
+      "name": "רואן",
+      "region": "נורמנדי"
+    },
+    "fi": {
+      "name": "Rouen",
+      "region": "Normandia"
+    },
+    "ar": {
+      "name": "روان",
+      "region": "نورماندي"
+    },
+    "id": {
+      "name": "Rouen",
+      "region": "Normandie"
+    },
+    "tr": {
+      "name": "Rouen",
+      "region": "Normandie"
+    },
+    "vi": {
+      "name": "Rouen",
+      "region": "Normandie"
+    },
+    "ne": {
+      "name": "Rouen",
+      "region": "Normandie"
+    },
+    "th": {
+      "name": "รูอ็อง",
+      "region": "Normandie"
+    }
+  },
+  "kind": "city",
+  "center": [
+    49.4402,
+    1.095
+  ],
+  "reach": 3000,
+  "population": 114083,
+  "populationSource": "https://www.openstreetmap.org/relation/75628",
+  "qualifies": "Rouen has about 114,083 people.",
+  "osm": "relation/75628",
+  "wikidata": "Q30974",
+  "style": "rouen",
+  "maintainers": [
+    "omartineau"
+  ],
+  "photos": [
+    600,
+    1380,
+    3150
+  ],
+  "most": 44200,
+  "counts": {
+    "mapped": 57464,
+    "drawn": 44200,
+    "recorded": 42855,
+    "floors": 41,
+    "guessed": 1304,
+    "sections": 17153,
+    "bridges": 331,
+    "trees": 55603,
+    "mappedTrees": 9912,
+    "canopy": 45691
+  },
+  "relief": 154,
+  "built": "2026-12-27",
+  "added": "2026-12-27",
+  "view": {
+    "at": [
+      49.4402,
+      1.095
+    ],
+    "facing": 60,
+    "distance": 700,
+    "rise": 0.3
+  },
+  "walk": {
+    "at": [
+      49.44057,
+      1.09386
+    ],
+    "facing": 116,
+    "rise": -0.25
+  },
+  "mappedSidewalks": {
+    "quays": [
+      "Quai du Havre",
+      "Quai de la Bourse",
+      "Quai Pierre Corneille",
+      "Quai de Paris",
+      "Quai Cavelier de la Salle",
+      "Quai Jean Moulin",
+      "Voie sur Berge Rive Droite",
+      "Tunnel de Boieldieu"
+    ]
+  },
+  "landmarks": [
+    {
+      "id": "w63420359",
+      "name": "Rouen Cathedral",
+      "names": {
+        "zh": "鲁昂主教座堂",
+        "es": "Catedral de Ruán",
+        "fr": "Cathédrale Notre-Dame de Rouen",
+        "ja": "ルーアン大聖堂",
+        "de": "Kathedrale von Rouen",
+        "pt": "Catedral de Ruão",
+        "it": "Cattedrale di Notre-Dame",
+        "ko": "루앙 대성당",
+        "pl": "Katedra Najświętszej Marii Panny w Rouen",
+        "ru": "Руанский собор",
+        "he": "קתדרלת רואן",
+        "fi": "Rouenin katedraali",
+        "ar": "كاتدرائية روان",
+        "id": "Katedral Rouen",
+        "tr": "Rouen Katedrali",
+        "th": "มหาวิหารรูอ็อง"
+      }
+    },
+    {
+      "id": "w63205872",
+      "name": "Gros-Horloge",
+      "names": {
+        "zh": "大时钟",
+        "es": "Gros Horloge",
+        "fr": "Gros-Horloge",
+        "de": "Gros Horloge",
+        "pt": "Relógio Gros",
+        "it": "Gros-Horloge",
+        "tr": "Gros Horloge"
+      }
+    },
+    {
+      "id": "w63606197",
+      "name": "Church of St Joan of Arc",
+      "names": {
+        "zh": "圣女贞德教堂",
+        "fr": "Église Sainte-Jeanne-d'Arc de Rouen",
+        "ja": "聖ジャンヌ・ダルク教会",
+        "de": "Église Sainte-Jeanne-d'Arc",
+        "pt": "Igreja de Santa Joana d'Arc",
+        "hi": "सेंट जोआन ऑफ आर्क चर्च"
+      }
+    },
+    {
+      "id": "w64451463",
+      "name": "Saint-Ouen Abbey Church",
+      "names": {
+        "zh": "圣旺教堂",
+        "es": "Iglesia abacial de Saint-Ouen",
+        "fr": "Abbatiale de Saint-Ouen de Rouen",
+        "ja": "サントゥーアン教会",
+        "de": "Abteikirche von St-Ouen",
+        "it": "Chiesa abbaziale di Saint-Ouen",
+        "ru": "Аббатство Сент-Уэн",
+        "he": "כנסיית סנט אואן"
+      }
+    },
+    {
+      "id": "w64201735",
+      "name": "Aître Saint-Maclou",
+      "wikidata": "Q2876188",
+      "names": {
+        "zh": "圣玛洛公墓",
+        "fr": "Aître Saint-Maclou",
+        "de": "Aître Saint-Maclou",
+        "it": "Atrio di San Maclovio"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "IGN, LiDAR HD",
+      "license": "Licence Ouverte 2.0",
+      "url": "https://www.data.gouv.fr/datasets/mnt-lidar-hd",
+      "used": "Ground heights and profiles of the upper and lower Seine quays"
+    },
+    {
+      "name": "IGN, BD TOPO",
+      "license": "Licence Ouverte 2.0",
+      "url": "https://geoservices.ign.fr/bdtopo",
+      "used": "Heights of buildings up to the gutter, and what their roofs and walls are made of"
+    },
+    {
+      "name": "IGN, BD ORTHO",
+      "license": "Licence Ouverte 2.0",
+      "url": "https://geoservices.ign.fr/bdortho",
+      "used": "Aerial photos, roof layouts and tree positions in parks"
+    },
+    {
+      "name": "IGN, LiDAR HD 0561-6929",
+      "license": "Licence Ouverte 2.0",
+      "url": "https://data.geopf.fr/telechargement/download/LiDARHD-NUALID/NUALHD_1-0__LAZ_LAMB93_ID_2024-12-20/LHD_FXX_0561_6929_PTS_LAMB93_IGN69.copc.laz",
+      "used": "Heights and roof profiles for the Gros-Horloge, its belfry, Notre-Dame Cathedral and the Théâtre des Arts, Saint-Godard and Tour Saint-André"
+    },
+    {
+      "name": "IGN, LiDAR HD",
+      "license": "Licence Ouverte 2.0",
+      "url": "https://www.data.gouv.fr/datasets/mns-lidar-hd",
+      "used": "Roof profiles of churches, civic buildings, the donjon, the Aître Saint-Maclou, old town houses, warehouses, Docks 76 and Seine Innopolis, heights of Bonsecours and the Archives tower, profiles of the seven Seine crossings and street level over the Martainville rail tunnel"
+    },
+    {
+      "name": "IGN, LiDAR HD 0561-6930",
+      "license": "Licence Ouverte 2.0",
+      "url": "https://data.geopf.fr/telechargement/download/LiDARHD-NUALID/NUALHD_1-0__LAZ_LAMB93_ID_2024-12-20/LHD_FXX_0561_6930_PTS_LAMB93_IGN69.copc.laz",
+      "used": "Clock tower, roof and forecourt of Rouen Rive-Droite station"
+    },
+    {
+      "name": "IGN, LiDAR HD 0560-6929",
+      "license": "Licence Ouverte 2.0",
+      "url": "https://data.geopf.fr/telechargement/download/LiDARHD-NUALID/NUALHD_1-0__LAZ_LAMB93_ID_2024-12-20/LHD_FXX_0560_6929_PTS_LAMB93_IGN69.copc.laz",
+      "used": "Heights, machinery and jib positions of both Picasso cranes, the Marégraphe"
+    },
+    {
+      "name": "IGN, LiDAR HD 0560-6930",
+      "license": "Licence Ouverte 2.0",
+      "url": "https://data.geopf.fr/telechargement/download/LiDARHD-NUALID/NUALHD_1-0__LAZ_LAMB93_ID_2024-12-20/LHD_FXX_0560_6930_PTS_LAMB93_IGN69.copc.laz",
+      "used": "Lantern over the Hôtel-Dieu and roof profiles at Sainte-Madeleine, Musée Flaubert and the gardens"
+    },
+    {
+      "name": "IGN, LiDAR HD",
+      "license": "Licence Ouverte 2.0",
+      "url": "https://www.data.gouv.fr/datasets/nuages-de-points-lidar-hd",
+      "used": "Raw survey tiles for 0562-6928 (Twin spires and roofs of Saint-Paul), 0562-6929 (Porte Guillaume-Lion and Hôtel de Région), 0562-6930 (Muséum and Fontaine Sainte-Marie), 0560-6927 (Roofs at the Jardin des Plantes), 0559-6927 (Chapelle Saint-Julien and both parts of the Théâtre de la Foudre), 0559-6930 (Roof profile of the Chai à vin), 0559-6929 (Sugar silo, gallery and ground on the quay)"
+    }
+  ],
+  "pits": [
+    {
+      "name": "Rouen-Rive-Droite 1",
+      "edge": [
+        [
+          49.4493448,
+          1.0918916
+        ],
+        [
+          49.4492686,
+          1.0922784
+        ],
+        [
+          49.4491447,
+          1.0930383
+        ],
+        [
+          49.4495848,
+          1.0930383
+        ],
+        [
+          49.4495938,
+          1.0926929
+        ],
+        [
+          49.4495608,
+          1.0923199
+        ],
+        [
+          49.4495424,
+          1.0918916
+        ]
+      ],
+      "floor": [
+        [
+          [
+            49.4493448,
+            1.0918916,
+            27.5
+          ],
+          [
+            49.4492686,
+            1.0922784,
+            27.388
+          ],
+          [
+            49.4491447,
+            1.0930383,
+            27.168
+          ],
+          [
+            49.4495848,
+            1.0930383,
+            27.168
+          ],
+          [
+            49.4495938,
+            1.0926929,
+            27.268
+          ],
+          [
+            49.4495608,
+            1.0923199,
+            27.376
+          ],
+          [
+            49.4495424,
+            1.0918916,
+            27.5
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Rouen-Rive-Droite 2",
+      "edge": [
+        [
+          49.4489535,
+          1.095221
+        ],
+        [
+          49.4489222,
+          1.0956079
+        ],
+        [
+          49.4493714,
+          1.0956079
+        ],
+        [
+          49.4494386,
+          1.095221
+        ]
+      ],
+      "floor": [
+        [
+          [
+            49.4489535,
+            1.095221,
+            26.536
+          ],
+          [
+            49.4489222,
+            1.0956079,
+            26.424
+          ],
+          [
+            49.4493714,
+            1.0956079,
+            26.424
+          ],
+          [
+            49.4494386,
+            1.095221,
+            26.536
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "Rouen-Rive-Droite 3",
+      "edge": [
+        [
+          49.4489668,
+          1.0958703
+        ],
+        [
+          49.4489567,
+          1.0963124
+        ],
+        [
+          49.4489319,
+          1.0968098
+        ],
+        [
+          49.4490667,
+          1.0968098
+        ],
+        [
+          49.4491454,
+          1.0963124
+        ],
+        [
+          49.4492632,
+          1.0958703
+        ]
+      ],
+      "floor": [
+        [
+          [
+            49.4489668,
+            1.0958703,
+            26.348
+          ],
+          [
+            49.4489567,
+            1.0963124,
+            26.22
+          ],
+          [
+            49.4489319,
+            1.0968098,
+            26.076
+          ],
+          [
+            49.4490667,
+            1.0968098,
+            26.076
+          ],
+          [
+            49.4491454,
+            1.0963124,
+            26.22
+          ],
+          [
+            49.4492632,
+            1.0958703,
+            26.348
+          ]
+        ]
+      ]
+    }
+  ]
+}

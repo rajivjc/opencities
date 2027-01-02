@@ -1,0 +1,190 @@
+{
+  "id": "w151777040",
+  "name": "St Thomas on the Bourne",
+  "by": "maldoteth",
+  "facts": {},
+  "shapeSources": [
+    "https://www.data.gov.uk/dataset/f0db0249-f17b-4036-9e65-309148c97ce4/national-lidar-programme"
+  ],
+  "notes": "Plain blocks at the heights measured in the national laser scan, without windows or decoration. The colors are estimated from openly licensed photos.",
+  "sections": [
+    {
+      "outline": [
+        [
+          51.202902,
+          -0.792091
+        ],
+        [
+          51.203012,
+          -0.791698
+        ],
+        [
+          51.203087,
+          -0.791752
+        ],
+        [
+          51.202978,
+          -0.792145
+        ]
+      ],
+      "top": 14.4,
+      "roof": "gable",
+      "roofHeight": 6.6,
+      "wall": "#a5916a",
+      "roofColor": "#7f5240",
+      "windows": "none"
+    },
+    {
+      "outline": [
+        [
+          51.202978,
+          -0.792145
+        ],
+        [
+          51.203087,
+          -0.791752
+        ],
+        [
+          51.203122,
+          -0.791776
+        ],
+        [
+          51.203012,
+          -0.792169
+        ]
+      ],
+      "top": 8.6,
+      "roof": "slope",
+      "roofHeight": 2.9,
+      "slopeToward": 336,
+      "wall": "#a5916a",
+      "roofColor": "#7f5240",
+      "windows": "none"
+    },
+    {
+      "outline": [
+        [
+          51.202873,
+          -0.79207
+        ],
+        [
+          51.202911,
+          -0.791933
+        ],
+        [
+          51.202941,
+          -0.791954
+        ],
+        [
+          51.202902,
+          -0.792091
+        ]
+      ],
+      "top": 7.6,
+      "roof": "slope",
+      "roofHeight": 2,
+      "slopeToward": 156,
+      "wall": "#a5916a",
+      "roofColor": "#7f5240",
+      "windows": "none"
+    },
+    {
+      "outline": [
+        [
+          51.202895,
+          -0.791921
+        ],
+        [
+          51.20295,
+          -0.791724
+        ],
+        [
+          51.202995,
+          -0.791757
+        ],
+        [
+          51.202941,
+          -0.791954
+        ]
+      ],
+      "top": 11,
+      "wall": "#a5916a",
+      "roofColor": "#7f5240",
+      "windows": "none"
+    },
+    {
+      "outline": [
+        [
+          51.202895,
+          -0.791796
+        ],
+        [
+          51.202937,
+          -0.791645
+        ],
+        [
+          51.202966,
+          -0.791665
+        ],
+        [
+          51.202924,
+          -0.791816
+        ]
+      ],
+      "top": 3.6,
+      "wall": "#a5916a",
+      "roofColor": "#7f5240",
+      "windows": "none"
+    },
+    {
+      "outline": [
+        [
+          51.202837,
+          -0.791747
+        ],
+        [
+          51.202878,
+          -0.791599
+        ],
+        [
+          51.202938,
+          -0.791641
+        ],
+        [
+          51.202897,
+          -0.791789
+        ]
+      ],
+      "top": 9.9,
+      "roof": "gable",
+      "roofHeight": 3,
+      "wall": "#a5916a",
+      "roofColor": "#7f5240",
+      "windows": "none"
+    },
+    {
+      "outline": [
+        [
+          51.202722,
+          -0.792167
+        ],
+        [
+          51.202769,
+          -0.791997
+        ],
+        [
+          51.203008,
+          -0.792166
+        ],
+        [
+          51.202961,
+          -0.792337
+        ]
+      ],
+      "top": 4,
+      "wall": "#a5916a",
+      "roofColor": "#7f5240",
+      "windows": "none"
+    }
+  ]
+}

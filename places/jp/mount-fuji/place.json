@@ -1,0 +1,171 @@
+{
+  "id": "jp/mount-fuji",
+  "name": "Mount Fuji",
+  "region": "Yamanashi and Shizuoka",
+  "country": "Japan",
+  "names": {
+    "zh": {
+      "name": "富士山",
+      "region": "山梨县和静冈县"
+    },
+    "es": {
+      "name": "Monte Fuji",
+      "region": "Yamanashi y Shizuoka"
+    },
+    "fr": {
+      "name": "Mont Fuji",
+      "region": "Yamanashi et Shizuoka"
+    },
+    "ja": {
+      "name": "富士山",
+      "region": "山梨県・静岡県"
+    },
+    "de": {
+      "name": "Fuji",
+      "region": "Yamanashi und Shizuoka"
+    },
+    "pt": {
+      "name": "Monte Fuji",
+      "region": "Yamanashi e Shizuoka"
+    },
+    "it": {
+      "name": "Monte Fuji",
+      "region": "Yamanashi e Shizuoka"
+    },
+    "ko": {
+      "name": "후지산",
+      "region": "야마나시현·시즈오카현"
+    },
+    "hi": {
+      "name": "माउंट फ़ूजी",
+      "region": "यामानाशी और शिज़ुओका"
+    },
+    "pl": {
+      "name": "Fudżi",
+      "region": "Prefektura Yamanashi"
+    },
+    "ru": {
+      "name": "Фудзияма",
+      "region": "Яманаси"
+    },
+    "he": {
+      "name": "הר פוג׳י",
+      "region": "יאמאנאשי"
+    },
+    "fi": {
+      "name": "Fuji",
+      "region": "Yamanashi ja Shizuoka"
+    },
+    "ar": {
+      "name": "جبل فوجي",
+      "region": "ياماناشي وشيزوكا"
+    },
+    "id": {
+      "name": "Gunung Fuji",
+      "region": "Yamanashi dan Shizuoka"
+    },
+    "tr": {
+      "name": "Fuji Dağı",
+      "region": "Yamanashi ve Shizuoka"
+    },
+    "vi": {
+      "name": "Núi Phú Sĩ",
+      "region": "Yamanashi và Shizuoka"
+    },
+    "th": {
+      "name": "ภูเขาฟูจิ",
+      "region": "จังหวัดยามานาชิและจังหวัดชิซูโอกะ"
+    }
+  },
+  "kind": "park",
+  "center": [
+    35.425,
+    138.745
+  ],
+  "reach": 14000,
+  "population": null,
+  "populationSource": null,
+  "qualifies": "Mount Fuji is a protected national or major park.",
+  "osm": "relation/10621048",
+  "wikidata": "Q1137542",
+  "style": "fuji",
+  "maintainers": [
+    "william-wei-zhu"
+  ],
+  "photos": [
+    2800,
+    6440,
+    14700
+  ],
+  "photoSpots": {
+    "near": [
+      35.507,
+      138.775
+    ],
+    "mid": [
+      35.3606,
+      138.7274
+    ]
+  },
+  "counts": {
+    "mapped": 72310,
+    "drawn": 44200,
+    "recorded": 3,
+    "floors": 83,
+    "guessed": 44114,
+    "sections": 35,
+    "bridges": 253,
+    "trees": 90060,
+    "mappedTrees": 85,
+    "joined": 25837,
+    "blocks": 20022
+  },
+  "relief": 2087,
+  "built": "2026-12-24",
+  "added": "2026-12-24",
+  "view": {
+    "at": [
+      35.512,
+      138.757
+    ],
+    "facing": 189,
+    "distance": 4200,
+    "rise": 0.16,
+    "lookUp": 420
+  },
+  "walk": {
+    "at": [
+      35.52309,
+      138.74673
+    ],
+    "facing": 186,
+    "rise": -0.05
+  },
+  "landmarks": [
+    {"id":"n873531353","name":"Summit of Mount Fuji","names":{"zh":"富士山顶","es":"Cima del monte Fuji","fr":"Sommet du mont Fuji","ja":"富士山頂","de":"Gipfel des Fuji","pt":"Cume do Monte Fuji","it":"Vetta del Monte Fuji","ko":"후지산 정상","hi":"माउंट फ़ूजी का शिखर","ar":"قمة كينغامين"}},
+    {"id":"w242668128","name":"Chureito Pagoda","names":{"zh":"忠灵塔","ja":"忠霊塔"}},
+    {"id":"n3703211251","name":"Shiraito Falls","names":{"zh":"白丝瀑布","es":"Catarata Shiraito","fr":"Chutes de Shiraito","ja":"白糸の滝","de":"Shiraito-Wasserfall","it":"Cascate Shiraito","ko":"시라이토 폭포","pl":"Shiraito","ru":"Сираито","tr":"Shiraito Şelalesi","ne":"सिराइतो झरना","th":"น้ำตกชิระอิโตะ"}},
+    {"id":"w715815249","name":"Okumiya, the summit shrine","names":{"zh":"富士山本宫浅间大社奥宫","ja":"富士山本宮浅間大社 奥宮","ko":"후지산 본궁 센겐타이샤 오쿠미야"}},
+    {"id":"r17259559","name":"Fujisan World Heritage Center","names":{"zh":"山梨县立富士山世界遗产中心","fr":"Centre du patrimoine mondial du mont Fuji de la préfecture de Yamanashi","ja":"山梨県立富士山世界遺産センター"}}
+  ],
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights"
+    },
+    {
+      "name": "Contains modified Copernicus Sentinel data 2023, and GSI Japan photos edited by OpenCities",
+      "license": "Copernicus Sentinel data terms (free, full and open), and Public Data License 1.0 (Japan), compatible with CC BY 4.0",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html",
+      "used": "Aerial photos"
+    }
+  ]
+}

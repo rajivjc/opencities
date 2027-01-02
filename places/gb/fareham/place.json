@@ -1,0 +1,202 @@
+{
+  "id": "gb/fareham",
+  "name": "Fareham",
+  "region": "England",
+  "country": "United Kingdom",
+  "names": {
+    "zh": {
+      "name": "Fareham",
+      "region": "英格兰"
+    },
+    "es": {
+      "name": "Fareham",
+      "region": "Inglaterra"
+    },
+    "fr": {
+      "name": "Fareham",
+      "region": "Angleterre"
+    },
+    "ja": {
+      "name": "Fareham",
+      "region": "イングランド"
+    },
+    "de": {
+      "name": "Fareham",
+      "region": "England"
+    },
+    "pt": {
+      "name": "Fareham",
+      "region": "Inglaterra"
+    },
+    "it": {
+      "name": "Fareham",
+      "region": "Inghilterra"
+    },
+    "ko": {
+      "name": "Fareham",
+      "region": "잉글랜드"
+    },
+    "hi": {
+      "name": "Fareham",
+      "region": "England"
+    },
+    "pl": {
+      "name": "Fareham",
+      "region": "Anglia"
+    },
+    "ru": {
+      "name": "Fareham",
+      "region": "Англия"
+    },
+    "he": {
+      "name": "Fareham",
+      "region": "אנגליה"
+    },
+    "fi": {
+      "name": "Fareham",
+      "region": "Englanti"
+    },
+    "ar": {
+      "name": "Fareham",
+      "region": "إنجلترا"
+    },
+    "id": {
+      "name": "Fareham",
+      "region": "England"
+    },
+    "tr": {
+      "name": "Fareham",
+      "region": "İngiltere"
+    },
+    "vi": {
+      "name": "Fareham",
+      "region": "Anh"
+    },
+    "ne": {
+      "name": "Fareham",
+      "region": "England"
+    }
+  },
+  "kind": "city",
+  "center": [
+    50.84548,
+    -1.18473
+  ],
+  "reach": 2650,
+  "population": 111266,
+  "populationSource": "https://www.openstreetmap.org/relation/127232",
+  "qualifies": "Fareham has about 111,266 people.",
+  "osm": "relation/127232",
+  "wikidata": "Q894084",
+  "style": "london",
+  "maintainers": [
+    "maldoteth"
+  ],
+  "photos": [
+    700,
+    1610,
+    2782
+  ],
+  "counts": {
+    "mapped": 9756,
+    "drawn": 15262,
+    "sections": 37293,
+    "bridges": 55,
+    "trees": 77379,
+    "mappedTrees": 706,
+    "measured": 15059,
+    "notMeasured": 203,
+    "scanned": 5506,
+    "chimneys": 13220,
+    "guessed": 203
+  },
+  "relief": 78,
+  "built": "2026-12-26",
+  "added": "2026-12-26",
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Environment Agency, National LIDAR Programme",
+      "license": "OGL-UK-3.0",
+      "url": "https://www.data.gov.uk/dataset/f0db0249-f17b-4036-9e65-309148c97ce4/national-lidar-programme",
+      "used": "Heights of the ground, roofs, chimneys and trees. Contains public sector information licensed under the Open Government Licence v3.0"
+    },
+    {
+      "name": "Hampshire County Council, aerial photography 2013",
+      "license": "OGL-UK-3.0",
+      "url": "http://hampshire.geodata.soton.ac.uk/",
+      "used": "Photos of the ground and roof colors"
+    },
+    {
+      "name": "maldoteth",
+      "license": "MIT",
+      "url": "https://github.com/maldoteth/world-walk/blob/main/tools/england/fareham_cams_hall.py",
+      "used": "Shape of Cams Hall"
+    },
+    {
+      "name": "Overture Maps Foundation, from OpenStreetMap",
+      "license": "ODbL-1.0",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "used": "Which main roads are one-way"
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w126915793",
+      "name": "Holy Trinity Church",
+      "names": {},
+      "wikidata": "Q17533856"
+    },
+    {
+      "id": "w486354191",
+      "name": "Cams Hall",
+      "names": {},
+      "wikidata": "Q5028791"
+    },
+    {
+      "id": "w486872454",
+      "name": "Cams Mill"
+    },
+    {
+      "id": "w360731795",
+      "name": "St Peter and St Paul's Church",
+      "wikidata": "Q17533751",
+      "names": {}
+    },
+    {
+      "id": "w29274573",
+      "name": "Civic Tower"
+    }
+  ],
+  "view": {
+    "at": [
+      50.847566,
+      -1.1642
+    ],
+    "facing": 0,
+    "distance": 115,
+    "rise": 0.26
+  },
+  "walk": {
+    "at": [
+      50.85251,
+      -1.17793
+    ],
+    "facing": 94
+  },
+  "photoSpots": {
+    "near": [
+      50.85267,
+      -1.17833
+    ],
+    "mid": [
+      50.85267,
+      -1.17833
+    ]
+  }
+}

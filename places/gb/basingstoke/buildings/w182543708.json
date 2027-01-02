@@ -1,0 +1,184 @@
+{
+  "id": "w182543708",
+  "name": "The Anvil",
+  "by": "maldoteth",
+  "facts": {},
+  "shapeSources": [
+    "https://www.data.gov.uk/dataset/f0db0249-f17b-4036-9e65-309148c97ce4/national-lidar-programme"
+  ],
+  "notes": "Plain blocks at the heights measured in the national laser scan, without windows or decoration. The colors are estimated from openly licensed photos.",
+  "sections": [
+    {
+      "outline": [
+        [
+          51.266818,
+          -1.089825
+        ],
+        [
+          51.266818,
+          -1.089394
+        ],
+        [
+          51.267078,
+          -1.089394
+        ],
+        [
+          51.267078,
+          -1.089825
+        ]
+      ],
+      "top": 21,
+      "roof": "slope",
+      "roofHeight": 5,
+      "slopeToward": 90,
+      "wall": "#c9bd9f",
+      "roofColor": "#a3a9ac",
+      "windows": "none"
+    },
+    {
+      "outline": [
+        [
+          51.266813,
+          -1.090011
+        ],
+        [
+          51.266813,
+          -1.089825
+        ],
+        [
+          51.266998,
+          -1.089825
+        ],
+        [
+          51.266998,
+          -1.090011
+        ]
+      ],
+      "top": 25,
+      "wall": "#c9bd9f",
+      "roofColor": "#a3a9ac",
+      "windows": "none"
+    },
+    {
+      "outline": [
+        [
+          51.266827,
+          -1.090212
+        ],
+        [
+          51.266827,
+          -1.090011
+        ],
+        [
+          51.266894,
+          -1.090011
+        ],
+        [
+          51.266894,
+          -1.090212
+        ]
+      ],
+      "top": 25,
+      "base": 12,
+      "wall": "#c9bd9f",
+      "roofColor": "#a3a9ac",
+      "windows": "none"
+    },
+    {
+      "outline": [
+        [
+          51.266926,
+          -1.090227
+        ],
+        [
+          51.266926,
+          -1.090011
+        ],
+        [
+          51.267105,
+          -1.090011
+        ],
+        [
+          51.267105,
+          -1.090227
+        ]
+      ],
+      "top": 11.2,
+      "wall": "#c9bd9f",
+      "roofColor": "#a3a9ac",
+      "windows": "none"
+    },
+    {
+      "outline": [
+        [
+          51.266998,
+          -1.090011
+        ],
+        [
+          51.266998,
+          -1.089825
+        ],
+        [
+          51.267105,
+          -1.089825
+        ],
+        [
+          51.267105,
+          -1.090011
+        ]
+      ],
+      "top": 11.2,
+      "wall": "#c9bd9f",
+      "roofColor": "#a3a9ac",
+      "windows": "none"
+    },
+    {
+      "outline": [
+        [
+          51.266827,
+          -1.089394
+        ],
+        [
+          51.266827,
+          -1.088978
+        ],
+        [
+          51.267105,
+          -1.088978
+        ],
+        [
+          51.267105,
+          -1.089394
+        ]
+      ],
+      "top": 11.2,
+      "wall": "#c9bd9f",
+      "roofColor": "#a3a9ac",
+      "windows": "none"
+    },
+    {
+      "outline": [
+        [
+          51.267105,
+          -1.089394
+        ],
+        [
+          51.267105,
+          -1.089193
+        ],
+        [
+          51.267146,
+          -1.089193
+        ],
+        [
+          51.267146,
+          -1.089394
+        ]
+      ],
+      "top": 9.1,
+      "wall": "#c9bd9f",
+      "roofColor": "#a3a9ac",
+      "windows": "none"
+    }
+  ]
+}

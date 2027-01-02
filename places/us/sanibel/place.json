@@ -1,0 +1,179 @@
+{
+  "id": "us/sanibel",
+  "name": "Sanibel",
+  "region": "Florida",
+  "country": "United States",
+  "names": {
+    "zh": {
+      "name": "Sanibel",
+      "region": "佛罗里达州"
+    },
+    "es": {
+      "name": "Sanibel",
+      "region": "Florida"
+    },
+    "fr": {
+      "name": "Sanibel",
+      "region": "Floride"
+    },
+    "ja": {
+      "name": "Sanibel",
+      "region": "フロリダ州"
+    },
+    "de": {
+      "name": "Sanibel",
+      "region": "Florida"
+    },
+    "pt": {
+      "name": "Sanibel",
+      "region": "Flórida"
+    },
+    "it": {
+      "name": "Sanibel",
+      "region": "Florida"
+    },
+    "ko": {
+      "name": "Sanibel",
+      "region": "플로리다"
+    },
+    "hi": {
+      "name": "Sanibel",
+      "region": "फ़्लोरिडा"
+    },
+    "pl": {
+      "name": "Sanibel",
+      "region": "Floryda"
+    },
+    "ru": {
+      "name": "Sanibel",
+      "region": "Флорида"
+    },
+    "he": {
+      "name": "Sanibel",
+      "region": "פלורידה"
+    },
+    "fi": {
+      "name": "Sanibel",
+      "region": "Florida"
+    },
+    "ar": {
+      "name": "Sanibel",
+      "region": "فلوريدا"
+    },
+    "id": {
+      "name": "Sanibel",
+      "region": "Florida"
+    },
+    "tr": {
+      "name": "Sanibel",
+      "region": "Florida"
+    },
+    "vi": {
+      "name": "Sanibel",
+      "region": "Florida"
+    },
+    "ne": {
+      "name": "Sanibel",
+      "region": "फ्लोरिडा"
+    },
+    "th": {
+      "name": "Sanibel",
+      "region": "รัฐฟลอริดา"
+    }
+  },
+  "kind": "city",
+  "center": [
+    26.446,
+    -82.063
+  ],
+  "reach": 5300,
+  "population": 5812,
+  "populationSource": "https://www.openstreetmap.org/relation/1216827",
+  "qualifies": "Sanibel has about 5,812 people.",
+  "osm": "relation/1216827",
+  "wikidata": "Q284242",
+  "style": "florida",
+  "maintainers": [
+    "unbowedgod"
+  ],
+  "photos": [
+    1060,
+    2438,
+    5565
+  ],
+  "counts": {
+    "mapped": 4324,
+    "drawn": 4324,
+    "recorded": 1,
+    "floors": 5,
+    "guessed": 4318,
+    "sections": 164,
+    "bridges": 4,
+    "trees": 22497,
+    "mappedTrees": 7,
+    "canopy": 22490,
+    "measured": 4287,
+    "notMeasured": 37
+  },
+  "relief": 2,
+  "built": "2026-12-27",
+  "added": "2026-12-27",
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights"
+    },
+    {
+      "name": "US Geological Survey 3DEP",
+      "license": "Public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "used": "Building heights and ground heights from the 2019 laser scan"
+    },
+    {
+      "name": "USDA NAIP through USGS",
+      "license": "Public domain",
+      "url": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip",
+      "used": "Aerial photos"
+    },
+    {
+      "name": "unbowedgod",
+      "license": "MIT",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/74000648_text",
+      "used": "Shape of Sanibel Lighthouse"
+    }
+  ],
+  "measured": "2026-12-27",
+  "heights": "Measured by the 2019 laser scan where possible, otherwise from OpenStreetMap or estimated",
+  "landmarks": [
+    {"id":"n1729001655","name":"Sanibel Lighthouse","wikidata":"Q7418266","names":{"fr":"Phare de Sanibel Island"}},
+    {"id":"w286371822","name":"Bailey-Matthews National Shell Museum & Aquarium","wikidata":"Q4848325","names":{"zh":"Bailey-Matthews国家贝壳博物馆","fr":"Bailey-Matthews National Shell Museum"}},
+    {"id":"w48258652","name":"Ding Darling Visitor and Education Center"},
+    {"id":"w551173560","name":"Sanibel-Captiva Conservation Foundation","wikidata":"Q43895491","names":{}},
+    {"id":"w551173567","name":"Sanibel Public Library","wikidata":"Q69471080","names":{}}
+  ],
+  "view": {
+    "at": [
+      26.45295,
+      -82.01423
+    ],
+    "facing": 295,
+    "distance": 340,
+    "rise": 0.24
+  },
+  "walk": {
+    "at": [
+      26.45245,
+      -82.01465
+    ],
+    "facing": 35,
+    "rise": -0.15
+  }
+}

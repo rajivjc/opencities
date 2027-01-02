@@ -1,0 +1,38 @@
+{
+  "about": "White, cream and gray concrete under flat and sheet-metal roofs, among green pasture, coastal woods, red earth and pitted gray coral limestone.",
+  "front": {
+    "bay": 3.7,
+    "inset": 0.2,
+    "sill": 0.33,
+    "frame": -0.24,
+    "brick": 1.95
+  },
+  "walls": [
+    "#e4dfd4",
+    "#d6ccba",
+    "#c4c1ba",
+    "#ece7dd",
+    "#c9b09b",
+    "#d2c6b0"
+  ],
+  "roofs": [
+    "#aba8a1",
+    "#928f8a",
+    "#c0bbb1"
+  ],
+  "ground": "#8f9668",
+  "road": "#626467",
+  "green": "#587f40",
+  "tiles": [
+    "#5f7f6c",
+    "#5f7a90",
+    "#94604c",
+    "#8d9190",
+    "#a5633f"
+  ],
+  "wild": "#4a6e38",
+  "rock": "#8d8375",
+  "clear": 26000,
+  "glass": 0.2,
+  "photo": 1
+}

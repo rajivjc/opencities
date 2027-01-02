@@ -1,0 +1,141 @@
+{
+  "id": "th/phang-nga",
+  "name": "Phang Nga",
+  "region": "Phang-nga Province",
+  "country": "Thailand",
+  "names": {
+    "zh": {
+      "name": "攀牙市",
+      "region": "攀牙府"
+    },
+    "fr": {
+      "name": "Phang-nga",
+      "region": "Phang Nga"
+    },
+    "ja": {
+      "name": "パンガー",
+      "region": "パンガー県"
+    },
+    "ko": {
+      "name": "팡응아",
+      "region": "팡응아 주"
+    },
+    "th": {
+      "name": "พังงา",
+      "region": "จังหวัดพังงา"
+    }
+  },
+  "kind": "city",
+  "center": [
+    8.365,
+    98.51
+  ],
+  "reach": 13000,
+  "population": 9559,
+  "populationSource": "https://www.openstreetmap.org/node/984029824",
+  "qualifies": "Phang Nga has about 9,559 people.",
+  "osm": "node/984029824",
+  "wikidata": "Q204587",
+  "style": "honolulu",
+  "maintainers": [
+    "MrBigleg"
+  ],
+  "photos": null,
+  "photoSpots": {
+    "near": [
+      8.2746,
+      98.5009
+    ],
+    "mid": [
+      8.3358,
+      98.5029
+    ]
+  },
+  "counts": {
+    "mapped": 5988,
+    "drawn": 24832,
+    "recorded": 17109,
+    "floors": 0,
+    "guessed": 7723,
+    "sections": 10,
+    "bridges": 11,
+    "trees": 90001,
+    "mappedTrees": 1
+  },
+  "relief": 389,
+  "built": "2026-12-26",
+  "added": "2026-12-26",
+  "view": {
+    "at": [
+      8.27543,
+      98.50059
+    ],
+    "facing": 200,
+    "distance": 110,
+    "rise": 0.12,
+    "lookUp": 12
+  },
+  "walk": {
+    "at": [
+      8.27475,
+      98.50085
+    ],
+    "facing": 340,
+    "rise": -0.05
+  },
+  "landmarks": [
+    {"id":"r20967815","name":"James Bond Island","wikidata":"Q1195730","names":{"zh":"007岛","es":"Ko Tapu","fr":"Khao Phing Kan","ja":"ピンカン島","de":"Khao Phing Kan","pt":"Khao Phing Kan","it":"Khao Phing Kan","ko":"코 타푸","hi":"खाओ फिनग कन्","ru":"Тапу","he":"קו טאפו","fi":"Khow-Ping-Kan","ar":"كو تابو","tr":"Khao Phing Kan","vi":"Đảo James Bond","th":"เขาพิงกัน"}},
+    {"id":"w37840025","name":"Ko Panyi","wikidata":"Q35666803","names":{"th":"เกาะปันหยี"}},
+    {"id":"n14376680662","name":"Wat Suwan Khuha","wikidata":"Q50418332","shape":[{"ends":[[8.4287,98.472],[8.4292,98.4725]],"width":40,"low":5,"high":45}],"names":{"de":"Wat Suwan Khuha","th":"วัดสุวรรณคูหา"}},
+    {"id":"n1641043444","name":"Phung Chang Cave","shape":[{"ends":[[8.4429,98.5155],[8.4429,98.516]],"width":50,"low":20,"high":75}]},
+    {"id":"w1561656796","name":"Phang Nga Museum"}
+  ],
+  "private": ["w665172253"],
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights"
+    },
+    {
+      "name": "Overture Maps Foundation, from Microsoft Global ML Building Footprints and Google Open Buildings",
+      "license": "ODbL-1.0 (Microsoft); CC BY 4.0, also offered under ODbL-1.0 (Google)",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "used": "Houses that OpenStreetMap doesn't have"
+    },
+    {
+      "name": "ESA WorldCover project / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium, edited by OpenCities",
+      "license": "CC BY 4.0",
+      "url": "https://esa-worldcover.org/en/data-access",
+      "used": "Forest and mangroves that OpenStreetMap doesn't have"
+    },
+    {
+      "name": "MrBigleg",
+      "license": "ODbL-1.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Isla_Tapu,_Phuket,_Tailandia,_2013-08-20,_DD_27.JPG",
+      "used": "Shape of Ko Tapu"
+    },
+    {
+      "name": "MrBigleg",
+      "license": "ODbL-1.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Panyee_Darussalam_Mosque_-_54556072485.jpg",
+      "used": "Shape of Panyee Darussalam Mosque"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal (2023)",
+      "license": "CC BY 4.0, also offered under ODbL-1.0",
+      "url": "https://sites.research.google/gr/open-buildings/temporal/",
+      "used": "Heights that nobody recorded"
+    }
+  ],
+  "hillsInWater": [
+    { "at": [8.3335, 98.487], "radius": 2200, "why": "OpenStreetMap's coastline leaves out this shore with its mangroves and two limestone hills" }
+  ]
+}

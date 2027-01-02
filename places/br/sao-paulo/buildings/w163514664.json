@@ -1,0 +1,25 @@
+{
+  "id": "w163514664",
+  "name": "Acesso à Estação Hebraica-Rebouças",
+  "by": "Iucarassi",
+  "shapeSources": [
+    "https://www.openstreetmap.org/way/163514664",
+    "https://www.openstreetmap.org/way/163514670",
+    "https://www.openstreetmap.org/way/228077550",
+    "https://commons.wikimedia.org/wiki/File:Marginal_Pinheiros_vista_da_Esta%C3%A7%C3%A3o_Hebraica-Rebou%C3%A7as.jpg",
+    "https://commons.wikimedia.org/wiki/File:Passarela_Esta%C3%A7%C3%A3o_Hebraica-Rebou%C3%A7as.jpg",
+    "https://commons.wikimedia.org/wiki/File:Plataforma_Esta%C3%A7%C3%A3o_Hebraica-Rebou%C3%A7as_(2).jpg",
+    "https://commons.wikimedia.org/wiki/File:Inaugura%C3%A7%C3%A3o_da_esta%C3%A7%C3%A3o_CPTM_Vila_Ol%C3%ADmpia_Sustent%C3%A1vel_(51218092611).jpg",
+    "https://commons.wikimedia.org/wiki/File:Entrada_Esta%C3%A7%C3%A3o_Vila_Ol%C3%ADmpia.jpg"
+  ],
+  "notes": "The passage enters one end of the street building at Hebraica-Rebouças. Dimensions, heights and colors are estimates from the mapped outline and photographs.",
+  "sections": [
+    {"outline":[[-23.5732666,-46.6981632],[-23.5729701,-46.6979167],[-23.5728863,-46.6980368],[-23.5731828,-46.6982832]],"base":8.69,"top":9,"wall":"#c7c4b8","roofColor":"#c7c4b8","windows":"none"},
+    {"outline":[[-23.5732635,-46.6981645],[-23.57326,-46.6981616],[-23.5732575,-46.6981652],[-23.573261,-46.6981681]],"top":8.75,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.5729732,-46.6979233],[-23.5729698,-46.6979204],[-23.5729673,-46.697924],[-23.5729707,-46.6979268]],"top":8.75,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.5732622,-46.6981648],[-23.5729699,-46.6979219],[-23.5729686,-46.6979237],[-23.5732608,-46.6981666]],"base":2.92,"top":8.69,"wall":"#4c636a","roofColor":"#4c636a","windows":"glass"},
+    {"outline":[[-23.5731856,-46.698276],[-23.5731822,-46.6982731],[-23.5731797,-46.6982767],[-23.5731831,-46.6982796]],"top":8.75,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.5728954,-46.6980347],[-23.5728919,-46.6980319],[-23.5728894,-46.6980355],[-23.5728929,-46.6980383]],"top":8.75,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.5731843,-46.6982762],[-23.572892,-46.6980333],[-23.5728907,-46.6980352],[-23.573183,-46.6982781]],"base":2.92,"top":8.69,"wall":"#4c636a","roofColor":"#4c636a","windows":"glass"}
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "w207535244",
+  "name": "Edison and Ford Winter Estates Museum",
+  "by": "unbowedgod",
+  "facts": {
+    "height": {
+      "value": 6.54,
+      "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_A_2018_LAS_2019/ept-data/11-1113-1211-1021.laz",
+      "checked": "2026-12-26"
+    }
+  },
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/way/207535244/full.json",
+    "https://www.fisheries.noaa.gov/inport/item/59066",
+    "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_A_2018_LAS_2019/ept.json",
+    "https://www.edisonfordwinterestates.org/go/site-map.pdf",
+    "https://www.edisonfordwinterestates.org/edison-ford-museum-past-present-and-future/"
+  ],
+  "notes": "The estate map puts the museum and ticket office across McGregor Boulevard from the main house. The OSM outline spans two survey footprints with roofs at 4.84 and 4.06 m. Four small raised boxes follow the 2018 USGS returns. The highest reads 9.65 m above datum minus 3.11 m ground. The side roof pitch, box sizes and neutral colors are estimates. The nearby tree canopy is excluded. Ground is the median of classified ground points within 7 m outside the OSM footprint.",
+  "sections": [
+    {"outline": [[26.63419463, -81.8791641], [26.63441374, -81.878986], [26.63453745, -81.87917649], [26.63431834, -81.87935459]], "top": 4.52, "wall": "#d4cab4", "windows": "none", "roofColor": "#b6b1a6"},
+    {"outline": [[26.63419301, -81.87916417], [26.6344143, -81.8789843], [26.63453923, -81.87917666], [26.63431794, -81.87935653]], "base": 4.52, "top": 4.84, "wall": "#e2dac8", "windows": "none", "roofColor": "#b6b1a6"},
+    {"outline": [[26.63420238, -81.87927605], [26.63424489, -81.8792415], [26.63431575, -81.8793506], [26.63427324, -81.87938516]], "top": 3.44, "wall": "#d4cab4", "windows": "glass", "roofColor": "#b6b1a6"},
+    {"outline": [[26.63431834, -81.87935459], [26.63440395, -81.879285], [26.63443072, -81.87932622], [26.63434511, -81.87939581]], "top": 3.39, "wall": "#d4cab4", "windows": "glass", "roofColor": "#b6b1a6"},
+    {"outline": [[26.63414331, -81.87932307], [26.63420196, -81.8792754], [26.63432741, -81.87946858], [26.63426876, -81.87951625]], "top": 5.09, "wall": "#d4cab4", "windows": "separate", "roofColor": "#b6b1a6", "roof": "gable", "roofHeight": 1.68},
+    {"outline": [[26.63428777, -81.87917485], [26.63429853, -81.8791661], [26.63430951, -81.87918301], [26.63429875, -81.87919176]], "base": 4.84, "top": 6.54, "wall": "#aaa79f", "windows": "none", "roofColor": "#969691"},
+    {"outline": [[26.63437104, -81.87906369], [26.63438179, -81.87905495], [26.63439277, -81.87907186], [26.63438202, -81.8790806]], "base": 4.84, "top": 6.34, "wall": "#aaa79f", "windows": "none", "roofColor": "#969691"},
+    {"outline": [[26.63434849, -81.87926834], [26.63435925, -81.8792596], [26.63437023, -81.87927651], [26.63435948, -81.87928525]], "base": 4.84, "top": 6.31, "wall": "#aaa79f", "windows": "none", "roofColor": "#969691"},
+    {"outline": [[26.63445024, -81.87918565], [26.63446099, -81.8791769], [26.63447198, -81.87919381], [26.63446122, -81.87920256]], "base": 4.84, "top": 6.43, "wall": "#aaa79f", "windows": "none", "roofColor": "#969691"}
+  ]
+}

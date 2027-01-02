@@ -1,0 +1,17 @@
+{
+  "id": "gateway-arch-north-leg",
+  "name": "Gateway Arch, north leg",
+  "building": "w1419494409",
+  "by": "trxphxle",
+  "at": [
+    38.624605,
+    -90.18497
+  ],
+  "source": "https://github.com/william-wei-zhu/opencities/blob/main/site/scripts/art/gateway-arch.mjs",
+  "license": "ODbL-1.0",
+  "near": true,
+  "replaces": [],
+  "notes": "The lowest part of the north leg, just inside the steel of the Gateway Arch, so people can't walk through it.",
+  "corners": [373,-43,895,-156,0,50,-4,158,-25,150,0,-48,-111,-178,-86,-6,157,-18],
+  "faces": [["#c3c7ca","plain",0,1,2,0,2,3,1,4,5,1,5,2,4,0,3,4,3,5,5,3,2,1,0,4]]
+}

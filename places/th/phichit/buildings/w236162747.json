@@ -1,0 +1,54 @@
+{
+  "id": "w236162747",
+  "name": "Bueng Si Fai Aquarium",
+  "by": "MrBigleg",
+  "facts": {},
+  "shapeSources": [
+    "https://www.openstreetmap.org/way/236162747"
+  ],
+  "notes": "A plain block on OpenStreetMap's outline, because I found no open photo of it. The height of 7 m, the roof and the colors are estimated. The name is short for the Chaloem Phra Kiat Aquarium at Bueng Si Fai.",
+  "sections": [
+    {
+      "outline": [
+        [
+          16.4238717,
+          100.3412021
+        ],
+        [
+          16.4238515,
+          100.3411487
+        ],
+        [
+          16.4238009,
+          100.3411259
+        ],
+        [
+          16.4237497,
+          100.3411471
+        ],
+        [
+          16.4237279,
+          100.3411998
+        ],
+        [
+          16.4237482,
+          100.3412531
+        ],
+        [
+          16.4237987,
+          100.3412759
+        ],
+        [
+          16.4238499,
+          100.3412548
+        ]
+      ],
+      "top": 7,
+      "roof": "pointed",
+      "roofHeight": 2.5,
+      "wall": "#e4e1da",
+      "roofColor": "#a8593f",
+      "windows": "auto"
+    }
+  ]
+}

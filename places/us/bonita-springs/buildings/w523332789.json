@@ -1,0 +1,38 @@
+{
+  "id": "w523332789",
+  "name": "Outbuilding",
+  "by": "unbowedgod",
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/way/523332789/full.json",
+    "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_B_2018_LAS_2019/ept.json"
+  ],
+  "notes": "Survey B recorded a 3.8 m interior roof median beside 19.5 m overhanging trees on this 95 square meter building. Single-story height and colors estimated. Checked 2026-12-27.",
+  "sections": [
+    {
+      "outline": [
+        [
+          26.3344644,
+          -81.7862881
+        ],
+        [
+          26.334546,
+          -81.7862911
+        ],
+        [
+          26.334549,
+          -81.7861878
+        ],
+        [
+          26.3344674,
+          -81.7861848
+        ]
+      ],
+      "top": 4,
+      "wall": "#d5cfc2",
+      "roofColor": "#9b9d99",
+      "windows": "none",
+      "roof": "gable",
+      "roofHeight": 0.7
+    }
+  ]
+}

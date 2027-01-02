@@ -1,0 +1,165 @@
+{
+  "id": "gb/bognor-regis",
+  "name": "Bognor Regis",
+  "region": "England",
+  "country": "United Kingdom",
+  "names": {
+    "zh": {
+      "name": "Bognor Regis",
+      "region": "英格兰"
+    },
+    "es": {
+      "name": "Bognor Regis",
+      "region": "Inglaterra"
+    },
+    "fr": {
+      "name": "Bognor Regis",
+      "region": "Angleterre"
+    },
+    "ja": {
+      "name": "Bognor Regis",
+      "region": "イングランド"
+    },
+    "de": {
+      "name": "Bognor Regis",
+      "region": "England"
+    },
+    "pt": {
+      "name": "Bognor Regis",
+      "region": "Inglaterra"
+    },
+    "it": {
+      "name": "Bognor Regis",
+      "region": "Inghilterra"
+    },
+    "ko": {
+      "name": "보그너레지스",
+      "region": "잉글랜드"
+    },
+    "hi": {
+      "name": "Bognor Regis",
+      "region": "England"
+    },
+    "pl": {
+      "name": "Bognor Regis",
+      "region": "Anglia"
+    },
+    "ru": {
+      "name": "Bognor Regis",
+      "region": "Англия"
+    },
+    "he": {
+      "name": "Bognor Regis",
+      "region": "אנגליה"
+    },
+    "fi": {
+      "name": "Bognor Regis",
+      "region": "Englanti"
+    },
+    "ar": {
+      "name": "Bognor Regis",
+      "region": "إنجلترا"
+    },
+    "id": {
+      "name": "Bognor Regis",
+      "region": "England"
+    },
+    "tr": {
+      "name": "Bognor Regis",
+      "region": "İngiltere"
+    },
+    "vi": {
+      "name": "Bognor Regis",
+      "region": "Anh"
+    },
+    "ne": {
+      "name": "Bognor Regis",
+      "region": "England"
+    }
+  },
+  "kind": "city",
+  "center": [
+    50.7835,
+    -0.67308
+  ],
+  "reach": 3500,
+  "population": 24064,
+  "populationSource": "https://www.openstreetmap.org/relation/2960701",
+  "qualifies": "Bognor Regis has about 24,064 people.",
+  "osm": "relation/2960701",
+  "wikidata": "Q890621",
+  "style": "london",
+  "maintainers": [
+    "maldoteth"
+  ],
+  "photos": [
+    700,
+    1610,
+    3675
+  ],
+  "counts": {
+    "mapped": 19405,
+    "drawn": 20570,
+    "sections": 48419,
+    "bridges": 1,
+    "trees": 60966,
+    "mappedTrees": 875,
+    "measured": 19808,
+    "notMeasured": 822,
+    "scanned": 1164,
+    "chimneys": 20040,
+    "guessed": 822
+  },
+  "relief": 12,
+  "built": "2026-12-26",
+  "added": "2026-12-26",
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Environment Agency, National LIDAR Programme",
+      "license": "OGL-UK-3.0",
+      "url": "https://www.data.gov.uk/dataset/f0db0249-f17b-4036-9e65-309148c97ce4/national-lidar-programme",
+      "used": "Heights of the ground, roofs, chimneys and trees. Contains public sector information licensed under the Open Government Licence v3.0"
+    },
+    {
+      "name": "Copernicus Sentinel-2",
+      "license": "Copernicus Sentinel data terms",
+      "url": "https://dataspace.copernicus.eu",
+      "used": "Colors of the ground. Contains modified Copernicus Sentinel data 2022 and 2023"
+    },
+    {
+      "name": "maldoteth",
+      "license": "MIT",
+      "url": "https://github.com/maldoteth/world-walk/blob/main/tools/england/bognor_norfolk_hotel.py",
+      "used": "Shape of Royal Norfolk Hotel"
+    }
+  ],
+  "landmarks": [
+    {"id":"w137197985","name":"The Royal Norfolk Hotel","names":{},"wikidata":"Q26636666"},
+    {"id":"w215561794","name":"Picturedrome Cinema","names":{"es":"Picturedrome","fr":"Picturedrome","de":"Picturedrome"},"wikidata":"Q26672550"},
+    {"id":"w430954028","name":"Hotham Park House","names":{"ja":"ホサム・パーク・ハウス"},"wikidata":"Q15225903"},
+    {"id":"w505630746","name":"Regis Centre","names":{},"wikidata":"Q31144475"},
+    {"id":"w171470109","name":"Bognor Regis Town Hall","wikidata":"Q26633550","names":{}}
+  ],
+  "view": {
+    "at": [
+      50.780852,
+      -0.679977
+    ],
+    "facing": 342,
+    "distance": 175,
+    "rise": 0.2
+  },
+  "walk": {
+    "at": [
+      50.7845,
+      -0.6737
+    ],
+    "facing": 144
+  }
+}

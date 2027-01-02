@@ -1,0 +1,166 @@
+{
+ "id": "w458258686",
+ "name": "Blue Temple (Wat Rong Suea Ten)",
+ "by": "MrBigleg",
+ "shapeSources": [
+  "https://www.openstreetmap.org/way/458258686",
+  "https://commons.wikimedia.org/wiki/File:Chiang_Rai_Blue_Temple_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B9%80%E0%B8%95%E0%B9%89%E0%B8%99.jpg",
+  "https://commons.wikimedia.org/wiki/File:Wat_Rong_Suea_Ten_(Blue_Temple%2C_Chiang_Rai)_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B9%80%E0%B8%95%E0%B9%89%E0%B8%99_(October_2021)_-_img_05.jpg"
+ ],
+ "notes": "The height of about 16.5 m is estimated from the width on the map and a photo of the front. The temple is a modern work of art, so it is only a plain shape, without its nagas, carvings and painted patterns.",
+ "sections": [
+  {
+   "outline": [
+    [
+     19.9232502,
+     99.8416256
+    ],
+    [
+     19.9233327,
+     99.8419255
+    ],
+    [
+     19.9234638,
+     99.8418848
+    ],
+    [
+     19.9233813,
+     99.8415849
+    ]
+   ],
+   "top": 1.6,
+   "windows": "none",
+   "wall": "#dcdfe0",
+   "roofColor": "#dcdfe0"
+  },
+  {
+   "outline": [
+    [
+     19.9232731,
+     99.8416413
+    ],
+    [
+     19.923344,
+     99.8418992
+    ],
+    [
+     19.9234409,
+     99.8418691
+    ],
+    [
+     19.92337,
+     99.8416112
+    ]
+   ],
+   "base": 1.6,
+   "top": 8.25,
+   "windows": "none",
+   "wall": "#1f4f9f",
+   "roofColor": "#1f4f9f"
+  },
+  {
+   "outline": [
+    [
+     19.9232544,
+     99.8416406
+    ],
+    [
+     19.9233286,
+     99.8419105
+    ],
+    [
+     19.9234596,
+     99.8418698
+    ],
+    [
+     19.9233854,
+     99.8415999
+    ]
+   ],
+   "base": 4.95,
+   "top": 10.23,
+   "windows": "none",
+   "wall": "#1f4f9f",
+   "roofColor": "#1b3a73",
+   "roof": "gable",
+   "roofHeight": 4.95,
+   "ridge": "long"
+  },
+  {
+   "outline": [
+    [
+     19.9232711,
+     99.8416289
+    ],
+    [
+     19.9233486,
+     99.8419108
+    ],
+    [
+     19.9234429,
+     99.8418815
+    ],
+    [
+     19.9233654,
+     99.8415996
+    ]
+   ],
+   "base": 7.92,
+   "top": 16.5,
+   "windows": "none",
+   "wall": "#1f4f9f",
+   "roofColor": "#1b3a73",
+   "roof": "gable",
+   "roofHeight": 7.92,
+   "ridge": "long"
+  },
+  {
+   "outline": [
+    [
+     19.9233636,
+     99.8419154
+    ],
+    [
+     19.9233669,
+     99.8419273
+    ],
+    [
+     19.9234359,
+     99.8419059
+    ],
+    [
+     19.9234326,
+     99.841894
+    ]
+   ],
+   "top": 1.1,
+   "windows": "none",
+   "wall": "#dcdfe0",
+   "roofColor": "#dcdfe0"
+  },
+  {
+   "outline": [
+    [
+     19.9233669,
+     99.8419273
+    ],
+    [
+     19.9233702,
+     99.8419393
+    ],
+    [
+     19.9234391,
+     99.8419178
+    ],
+    [
+     19.9234359,
+     99.8419059
+    ]
+   ],
+   "top": 0.5,
+   "windows": "none",
+   "wall": "#dcdfe0",
+   "roofColor": "#dcdfe0"
+  }
+ ]
+}

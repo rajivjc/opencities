@@ -1,0 +1,186 @@
+{
+  "w48200226": {
+    "name": "Island Cinemas",
+    "use": "cinema",
+    "wikidata": "Q42422808"
+  },
+  "w48200787": {
+    "name": "400 Rabbits",
+    "use": "restaurant"
+  },
+  "w48201936": {
+    "name": "Sanibel Recreation Center"
+  },
+  "w48258652": {
+    "name": "J.N. \"Ding\" Darling Visitor and Education Center",
+    "use": "information",
+    "website": "https://www.fws.gov/refuge/jn-ding-darling/visit-us"
+  },
+  "w48258653": {
+    "name": "Edith C. Stokes Administrative Building",
+    "use": "government"
+  },
+  "w95919243": {
+    "name": "Sanibel Harbour Marriott Resort & Spa Captiva Tower"
+  },
+  "w95919247": {
+    "name": "Sanibel Harbour Yacht Club"
+  },
+  "w160930831": {
+    "name": "Jerry's Market"
+  },
+  "w160931120": {
+    "name": "Billy's Bikes",
+    "use": "bicycle_rental"
+  },
+  "w177791407": {
+    "name": "Sanibel Harbour Marriott Resort & Spa Conference Center"
+  },
+  "w177791408": {
+    "name": "Harbour Tower Condominiums"
+  },
+  "w177791409": {
+    "name": "Bay View Tower Condominiums"
+  },
+  "w177791410": {
+    "name": "Courtside Steakhouse at Sanibel Harbour Marriott Beach Resort and Spa",
+    "use": "restaurant"
+  },
+  "w177791418": {
+    "name": "The Spa at Sanibel Harbour"
+  },
+  "w177795004": {
+    "name": "Resort Welcome Center"
+  },
+  "w286371822": {
+    "name": "The Bailey-Matthews Shell Museum",
+    "use": "museum",
+    "website": "https://www.shellmuseum.org/",
+    "wikidata": "Q4848325"
+  },
+  "w286371826": {
+    "name": "Bank of America",
+    "use": "bank"
+  },
+  "w286371828": {
+    "name": "CVS Pharmacy",
+    "use": "retail",
+    "website": "https://www.cvs.com/store-locator/sanibel-fl-pharmacies/2331-palm-ridge-rd-sanibel-fl-33957/storeid=3441"
+  },
+  "w286371835": {
+    "name": "Dairy Queen",
+    "use": "commercial"
+  },
+  "w286371836": {
+    "name": "Lazy Flamingo",
+    "use": "restaurant",
+    "website": "https://www.lazyflamingo.com/"
+  },
+  "w286371838": {
+    "name": "Chevron",
+    "use": "fuel"
+  },
+  "w383623135": {
+    "name": "Visitor Information",
+    "use": "information"
+  },
+  "w500001847": {
+    "name": "Premier Sotheby's International Realty",
+    "use": "estate_agent"
+  },
+  "w550779724": {
+    "name": "Casa Ybel Resort"
+  },
+  "w550779726": {
+    "name": "Thistle Lodge",
+    "use": "restaurant",
+    "website": "https://www.opentable.com/thistle-lodge-restaurant"
+  },
+  "w551168230": {
+    "name": "Sanibel Congregational United Church of Christ",
+    "height": 7.4,
+    "use": "place_of_worship"
+  },
+  "w551168237": {
+    "name": "Sanibel Community Church",
+    "use": "place_of_worship"
+  },
+  "w551169799": {
+    "name": "Sanibel Bean",
+    "use": "cafe"
+  },
+  "w551169804": {
+    "name": "Saint Michael and All Angels Episcopal Church",
+    "use": "place_of_worship"
+  },
+  "w551169806": {
+    "name": "The Ark Thrift Shop"
+  },
+  "w551169824": {
+    "name": "Wells Fargo",
+    "use": "bank"
+  },
+  "w551169842": {
+    "name": "Tarpon Bay Explorers",
+    "use": "commercial"
+  },
+  "w551173560": {
+    "name": "Sanibel-Captiva Conservation Foundation",
+    "use": "information"
+  },
+  "w551173567": {
+    "name": "Sanibel Public Library",
+    "use": "library",
+    "website": "https://sanlib.org/"
+  },
+  "w575662598": {
+    "name": "Seashells of Sanibel",
+    "height": 7.4
+  },
+  "w576112497": {
+    "name": "Sanibel Siesta Office",
+    "height": 4,
+    "use": "commercial"
+  },
+  "w659779798": {
+    "name": "Lacy McClary Studio and Gallery",
+    "use": "gallery"
+  },
+  "w766782904": {
+    "name": "She Sells Sea Shells"
+  },
+  "w918170405": {
+    "name": "Sanibel Moorings",
+    "use": "hotel"
+  },
+  "w924391026": {
+    "name": "Gazebo"
+  },
+  "w1001189943": {
+    "name": "The Dunes Golf & Tennis Club",
+    "use": "commercial",
+    "website": "https://theinnsofsanibel.com/golf"
+  },
+  "w1099764329": {
+    "name": "Matzaluna Pizza and Pasta",
+    "use": "commercial",
+    "website": "http://www.matzaluna.net"
+  },
+  "w1137637940": {
+    "name": "Electrical Service"
+  },
+  "w1228230004": {
+    "name": "Shalimar Cottages & Motel",
+    "use": "hotel"
+  },
+  "r3574296": {
+    "name": "Loggerhead Cay",
+    "height": 14.2,
+    "use": "apartments"
+  },
+  "n1729001655": {
+    "name": "Sanibel Lighthouse",
+    "wikidata": "Q7418266",
+    "height": 31.4
+  }
+}

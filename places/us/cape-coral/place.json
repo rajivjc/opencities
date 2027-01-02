@@ -1,0 +1,179 @@
+{
+  "id": "us/cape-coral",
+  "name": "Cape Coral",
+  "region": "Florida",
+  "country": "United States",
+  "names": {
+    "zh": {
+      "name": "Cape Coral",
+      "region": "佛罗里达州"
+    },
+    "es": {
+      "name": "Cabo Coral",
+      "region": "Florida"
+    },
+    "fr": {
+      "name": "Cape Coral",
+      "region": "Floride"
+    },
+    "ja": {
+      "name": "Cape Coral",
+      "region": "フロリダ州"
+    },
+    "de": {
+      "name": "Cape Coral",
+      "region": "Florida"
+    },
+    "pt": {
+      "name": "Cape Coral",
+      "region": "Flórida"
+    },
+    "it": {
+      "name": "Cape Coral",
+      "region": "Florida"
+    },
+    "ko": {
+      "name": "Cape Coral",
+      "region": "플로리다"
+    },
+    "hi": {
+      "name": "Cape Coral",
+      "region": "फ़्लोरिडा"
+    },
+    "pl": {
+      "name": "Cape Coral",
+      "region": "Floryda"
+    },
+    "ru": {
+      "name": "Кейп-Корал",
+      "region": "Флорида"
+    },
+    "he": {
+      "name": "Cape Coral",
+      "region": "פלורידה"
+    },
+    "fi": {
+      "name": "Cape Coral",
+      "region": "Florida"
+    },
+    "ar": {
+      "name": "Cape Coral",
+      "region": "فلوريدا"
+    },
+    "id": {
+      "name": "Cape Coral",
+      "region": "Florida"
+    },
+    "tr": {
+      "name": "Cape Coral",
+      "region": "Florida"
+    },
+    "vi": {
+      "name": "Cape Coral",
+      "region": "Florida"
+    },
+    "ne": {
+      "name": "Cape Coral",
+      "region": "फ्लोरिडा"
+    },
+    "th": {
+      "name": "Cape Coral",
+      "region": "รัฐฟลอริดา"
+    }
+  },
+  "kind": "city",
+  "center": [
+    26.578,
+    -81.929
+  ],
+  "reach": 3800,
+  "population": 154305,
+  "populationSource": "https://www.openstreetmap.org/node/154286316",
+  "qualifies": "Cape Coral has about 154,305 people.",
+  "osm": "node/154286316",
+  "wikidata": "Q462789",
+  "style": "florida",
+  "maintainers": [
+    "unbowedgod"
+  ],
+  "photos": [
+    760,
+    1748,
+    3990
+  ],
+  "counts": {
+    "mapped": 20447,
+    "drawn": 20447,
+    "recorded": 9,
+    "floors": 2758,
+    "guessed": 17680,
+    "sections": 117,
+    "bridges": 27,
+    "trees": 12109,
+    "mappedTrees": 303,
+    "canopy": 11806,
+    "measured": 20294,
+    "notMeasured": 163
+  },
+  "relief": 6,
+  "built": "2026-12-27",
+  "added": "2026-12-27",
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights"
+    },
+    {
+      "name": "USDA NAIP through USGS",
+      "license": "Public domain",
+      "url": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip",
+      "used": "Aerial photos, and where trees stand in parks"
+    },
+    {
+      "name": "US Geological Survey 3DEP",
+      "license": "Public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "used": "Building heights and ground heights from the 2019 laser scan"
+    }
+  ],
+  "measured": "2026-12-27",
+  "heights": "Measured by the 2019 laser scan where possible, otherwise from OpenStreetMap or estimated",
+  "view": {
+    "at": [
+      26.5612,
+      -81.9302
+    ],
+    "facing": 255,
+    "distance": 1200,
+    "rise": 0.34
+  },
+  "walk": {
+    "at": [
+      26.5615,
+      -81.9615
+    ],
+    "facing": 80
+  },
+  "landmarks": [
+    {"id":"r9860454","name":"Cape Coral Bridge","wikidata":"Q5034730","shape":[{"ends":[[26.56165397,-81.930363],[26.5611349,-81.92896288]],"width":27,"low":10.6,"high":14.9},{"ends":[[26.56249507,-81.93280627],[26.56240197,-81.93239568]],"width":11,"low":0.15,"high":4.5},{"ends":[[26.56236687,-81.93251398],[26.56223631,-81.93201498]],"width":32,"low":0.15,"high":8.4},{"ends":[[26.56225845,-81.9320914],[26.56209998,-81.93159383]],"width":30,"low":4.1,"high":9.8},{"ends":[[26.56212539,-81.93166897],[26.56185404,-81.93091135]],"width":27,"low":6.6,"high":12.2},{"ends":[[26.56188097,-81.93098585],[26.56162664,-81.93028868]],"width":27,"low":9.6,"high":14.9},{"ends":[[26.56116258,-81.92903704],[26.56053121,-81.92735583]],"width":27,"low":10.9,"high":14.9},{"ends":[[26.56055906,-81.9274299],[26.56003938,-81.92605005]],"width":27,"low":4.5,"high":13.2},{"ends":[[26.56006717,-81.92612415],[26.55936445,-81.92424198]],"width":28,"low":3.6,"high":10.8},{"ends":[[26.55939184,-81.92431627],[26.558895,-81.922995]],"width":28,"low":1.7,"high":7.8}],"names":{"zh":"开普科勒尔大桥"}},
+    {"id":"r9891081","name":"Midpoint Memorial Bridge","wikidata":"Q6842958","shape":[{"ends":[[26.60489345,-81.90643153],[26.60047645,-81.90003988]],"width":24,"low":4.1,"high":6.4},{"ends":[[26.60799123,-81.91246616],[26.60785242,-81.91148278]],"width":28,"low":4.1,"high":6.4},{"ends":[[26.6078698,-81.91156042],[26.60753443,-81.91048005]],"width":29,"low":4.1,"high":6.4},{"ends":[[26.60756271,-81.91055371],[26.6072745,-81.90992986]],"width":28,"low":4.1,"high":6.4},{"ends":[[26.60731127,-81.90999873],[26.60693292,-81.90937994]],"width":28,"low":4.1,"high":6.4},{"ends":[[26.60697517,-81.90944491],[26.60484951,-81.90636794]],"width":24,"low":4.1,"high":6.4},{"ends":[[26.60052039,-81.90010346],[26.59754804,-81.89580107]],"width":24,"low":4.1,"high":6.4},{"ends":[[26.59758954,-81.89586659],[26.59712594,-81.89506588]],"width":27,"low":4.1,"high":6.4},{"ends":[[26.59715988,-81.89513642],[26.59683216,-81.89429942]],"width":27,"low":4.1,"high":6.4},{"ends":[[26.60489869,-81.90653097],[26.60380999,-81.90495411]],"width":11,"low":4.1,"high":8.9},{"ends":[[26.60383195,-81.90498592],[26.60274324,-81.90340906]],"width":11,"low":7.4,"high":12.2},{"ends":[[26.6027652,-81.90344086],[26.6016765,-81.90186401]],"width":11,"low":10.8,"high":15.6},{"ends":[[26.60169846,-81.90189581],[26.60060975,-81.90031895]],"width":11,"low":14.1,"high":18.9},{"ends":[[26.60063183,-81.90035065],[26.60041201,-81.90003768]],"width":11,"low":17.4,"high":18.9},{"ends":[[26.60043408,-81.90006938],[26.59944944,-81.89864242]],"width":11,"low":13.2,"high":18.8},{"ends":[[26.59947139,-81.89867423],[26.59848675,-81.89724727]],"width":11,"low":9,"high":14.7},{"ends":[[26.5985087,-81.89727908],[26.59752406,-81.89585211]],"width":11,"low":4.9,"high":10.5}],"names":{"zh":"中点纪念桥"}},
+    {"id":"w551745406","name":"Cape Coral Art Center","also":["w551745405"]},
+    {"id":"w551745816","name":"Four Freedoms Recreation Center"},
+    {"id":"w682494139","name":"Dolphin Key Resort","also":["w836226233","w836226232","w682494077"]}
+  ],
+  "private": [
+    "n5536522857",
+    "w381152851",
+    "w417117998",
+    "w417118005",
+    "w875599873"
+  ]
+}

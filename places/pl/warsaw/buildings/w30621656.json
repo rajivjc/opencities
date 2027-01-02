@@ -1,0 +1,18 @@
+{
+  "id": "w30621656",
+  "name": "Warsaw Financial Center",
+  "by": "pablo-mano",
+  "facts": {
+    "height": {
+      "value": 166,
+      "source": "https://www.skyscrapercenter.com/building/warsaw-financial-center/2996",
+      "checked": "2026-12-25"
+    }
+  },
+  "shapeSources": [
+    "https://www.openstreetmap.org/way/30621656",
+    "https://commons.wikimedia.org/wiki/File:2022_Warszawa_widok_z_PKiN_na_Warsaw_Financial_Center%2C_wierzcho%C5%82ek%2C_1.jpg",
+    "https://commons.wikimedia.org/wiki/File:2025_Warszawa_widok_z_Varso_na_wierzcho%C5%82ek_Warsaw_Financial_Center%2C_1.jpg"
+  ],
+  "notes": "166 m includes the mast. The roof is at 143.9 m on the same page. Another list gives 165 m. The mast's place was worked out from two photos."
+}

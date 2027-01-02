@@ -1,0 +1,145 @@
+{
+ "id": "w365911489",
+ "name": "Sacred Heart Cathedral",
+ "by": "dickinsonre",
+ "facts": {},
+ "shapeSources": [
+  "https://www.openstreetmap.org/way/365911489",
+  "https://commons.wikimedia.org/wiki/File:Sacred_Heart_Cathedral_Ho_Bankoe.jpg"
+ ],
+ "notes": "Plain blocks on purpose, because we found no date or architect that shows the design is out of copyright. The outline is from OpenStreetMap. No source for a height was found, so the heights, the spot of the tower and the colors are estimated from an open photo.",
+ "sections": [
+  {
+   "outline": [
+    [
+     6.6120482,
+     0.469397
+    ],
+    [
+     6.612098,
+     0.469487
+    ],
+    [
+     6.6120113,
+     0.4695356
+    ],
+    [
+     6.6120927,
+     0.4696827
+    ],
+    [
+     6.6120045,
+     0.4697321
+    ],
+    [
+     6.6119222,
+     0.4695834
+    ],
+    [
+     6.6118396,
+     0.4696297
+    ],
+    [
+     6.6117898,
+     0.4695399
+    ],
+    [
+     6.6118702,
+     0.4694948
+    ],
+    [
+     6.6118528,
+     0.4694634
+    ],
+    [
+     6.6119458,
+     0.4694112
+    ],
+    [
+     6.6119641,
+     0.4694442
+    ]
+   ],
+   "top": 6.4,
+   "wall": "#dc9f7d",
+   "windows": "none"
+  },
+  {
+   "outline": [
+    [
+     6.6117883,
+     0.4695394
+    ],
+    [
+     6.611841,
+     0.4696343
+    ],
+    [
+     6.6121006,
+     0.4694885
+    ],
+    [
+     6.6120479,
+     0.4693936
+    ]
+   ],
+   "top": 12,
+   "wall": "#a39d8c",
+   "windows": "none",
+   "base": 6.4,
+   "roof": "gable",
+   "roofHeight": 5.5,
+   "roofColor": "#a39d8c"
+  },
+  {
+   "outline": [
+    [
+     6.6118792,
+     0.4695122
+    ],
+    [
+     6.6120021,
+     0.4697332
+    ],
+    [
+     6.612095,
+     0.469681
+    ],
+    [
+     6.6119721,
+     0.46946
+    ]
+   ],
+   "top": 11.4,
+   "wall": "#a39d8c",
+   "windows": "none",
+   "base": 6.4,
+   "roof": "gable",
+   "roofHeight": 4.9,
+   "roofColor": "#a39d8c"
+  },
+  {
+   "outline": [
+    [
+     6.6120107,
+     0.4696817
+    ],
+    [
+     6.6120309,
+     0.469718
+    ],
+    [
+     6.612067,
+     0.4696977
+    ],
+    [
+     6.6120468,
+     0.4696614
+    ]
+   ],
+   "top": 18.5,
+   "wall": "#97958d",
+   "windows": "none"
+  }
+ ]
+}

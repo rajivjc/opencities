@@ -1,0 +1,354 @@
+{
+  "id": "cn/chengdu",
+  "name": "Chengdu",
+  "region": "Sichuan",
+  "country": "China",
+  "names": {
+    "zh": {
+      "name": "成都市",
+      "region": "四川省"
+    },
+    "es": {
+      "name": "Chengdú",
+      "region": "Sichuan"
+    },
+    "fr": {
+      "name": "Chengdu",
+      "region": "Sichuan"
+    },
+    "ja": {
+      "name": "成都市",
+      "region": "四川省"
+    },
+    "de": {
+      "name": "Chengdu",
+      "region": "Sichuan"
+    },
+    "pt": {
+      "name": "Chengdu",
+      "region": "Sujuão"
+    },
+    "it": {
+      "name": "Chengdu",
+      "region": "Sichuan"
+    },
+    "ko": {
+      "name": "청두시",
+      "region": "쓰촨성"
+    },
+    "hi": {
+      "name": "चॆंग्डु",
+      "region": "सिचुआन"
+    },
+    "pl": {
+      "name": "Chengdu",
+      "region": "Syczuan"
+    },
+    "ru": {
+      "name": "Чэнду",
+      "region": "Сычуань"
+    },
+    "he": {
+      "name": "צ'נגדו",
+      "region": "סצ'ואן"
+    },
+    "fi": {
+      "name": "Chengdu",
+      "region": "Sichuan"
+    },
+    "ar": {
+      "name": "تشنغدو",
+      "region": "سيتشوان"
+    },
+    "id": {
+      "name": "Chengdu",
+      "region": "Sichuan"
+    },
+    "tr": {
+      "name": "Çengdu",
+      "region": "Siçuan"
+    },
+    "vi": {
+      "name": "Thành Đô",
+      "region": "Tứ Xuyên"
+    },
+    "ne": {
+      "name": "चेङ्दु",
+      "region": "सिचुआन"
+    },
+    "th": {
+      "name": "เฉิงตู",
+      "region": "มณฑลเสฉวน"
+    }
+  },
+  "kind": "city",
+  "center": [
+    30.6573,
+    104.0659
+  ],
+  "reach": 6000,
+  "elevation": 499.3,
+  "population": 20937757,
+  "populationSource": "https://www.openstreetmap.org/relation/2110264",
+  "qualifies": "Chengdu has about 20,937,757 people.",
+  "osm": "relation/2110264",
+  "wikidata": "Q30002",
+  "style": "chengdu",
+  "maintainers": [
+    "tongtongflyaway"
+  ],
+  "photos": null,
+  "most": 44200,
+  "counts": {
+    "mapped": 39394,
+    "drawn": 39394,
+    "recorded": 337,
+    "floors": 1275,
+    "guessed": 37782,
+    "sections": 940,
+    "bridges": 1777,
+    "trees": 60116,
+    "mappedTrees": 116,
+    "canopy": 239697
+  },
+  "relief": 26,
+  "built": "2026-12-27",
+  "added": "2026-12-27",
+  "view": {
+    "at": [
+      30.6646,
+      104.0922
+    ],
+    "facing": 335,
+    "distance": 1050,
+    "rise": 0.22
+  },
+  "landmarks": [
+    {
+      "id": "w653532215",
+      "name": "Wuhou Shrine",
+      "wikidata": "Q1069942",
+      "also": [
+        "w1101626614",
+        "w1203841488",
+        "w1203841489",
+        "w1203841490",
+        "w1203841496",
+        "w1203841497",
+        "w1203841498",
+        "w1203841499",
+        "w1203841500",
+        "w1203841501",
+        "w1203841502",
+        "w1203841503",
+        "w1203841522",
+        "w1203841533",
+        "w1203841534",
+        "w1203841535",
+        "w1203841536",
+        "w1203841537",
+        "w1203841538",
+        "w1203841539",
+        "w1203841540",
+        "w1203841542",
+        "w1203841543",
+        "w1203841544",
+        "w1203841545",
+        "w1203841546",
+        "w1203841547",
+        "w1203841548",
+        "w1203841549",
+        "w1203841550",
+        "w1203841551",
+        "w1203841552",
+        "w1203841553",
+        "w1348418690",
+        "w1348418691",
+        "w653532183",
+        "w653532184",
+        "w653532185",
+        "w653532186",
+        "w653532187",
+        "w653532188",
+        "w653532189",
+        "w653532190",
+        "w653532191",
+        "w653532195",
+        "w653532196",
+        "w653532197",
+        "w653532198",
+        "w653532200",
+        "w653532212",
+        "w653532214",
+        "w653532216",
+        "w653532217",
+        "w653532218",
+        "w653532219",
+        "w653532220",
+        "w653532221"
+      ],
+      "names": {
+        "zh": "成都武侯祠",
+        "fr": "Temple du marquis de Wu",
+        "ja": "成都武侯祠",
+        "de": "Tempel des Markgrafen von Wu",
+        "ko": "무후사",
+        "ru": "Ухоуцы"
+      }
+    },
+    {
+      "id": "w486569631",
+      "name": "Du Fu Thatched Cottage",
+      "also": [
+        "w486068053",
+        "w486069117",
+        "w486070907",
+        "w486535606",
+        "w486536181",
+        "w486536534",
+        "w486536701",
+        "w486536890",
+        "w486538627",
+        "w486538736",
+        "w486540193",
+        "w486540561",
+        "w486540769",
+        "w486542599",
+        "w486542690",
+        "w486544169",
+        "w486570095",
+        "w486570449",
+        "w486572606",
+        "w486573143",
+        "w486574317",
+        "w486575714",
+        "w486575808",
+        "w486575966",
+        "w486576165",
+        "w486576763",
+        "w486684428"
+      ],
+      "wikidata": "Q4390891",
+      "names": {
+        "zh": "杜甫草堂",
+        "es": "Cabaña de Du Fu",
+        "fr": "Chaumière de Du Fu",
+        "ja": "杜甫草堂博物館",
+        "de": "Du Fu Cao Tang",
+        "ko": "두보초당",
+        "pl": "Dom Du Fu",
+        "ru": "Тростниковая хижина Ду Фу",
+        "id": "Pondok Jerami Du Fu"
+      }
+    },
+    {
+      "id": "w1275912243",
+      "name": "Kuanzhai Alley",
+      "also": [
+        "w1275912209",
+        "w1275912210",
+        "w1275912211",
+        "w1275912212",
+        "w1275912213",
+        "w1275912214",
+        "w1275912215",
+        "w1275912216",
+        "w1275912217",
+        "w1275912218",
+        "w1275912219",
+        "w1275912220",
+        "w1275912221",
+        "w1275912222",
+        "w1275912223",
+        "w1275912226",
+        "w1275912227",
+        "w1275912228",
+        "w1275912229",
+        "w1275912230",
+        "w1275912231",
+        "w1275912232",
+        "w1275912233",
+        "w1275912234",
+        "w1275912235",
+        "w1275912236",
+        "w1275912237",
+        "w1275912238",
+        "w1275912239",
+        "w1275912240",
+        "w1275912241",
+        "w1275912242",
+        "w1275912244",
+        "w1275912245",
+        "w1275912246",
+        "w1275912247",
+        "w1275912248",
+        "w1275912249",
+        "w1275912250",
+        "w1275912251",
+        "w1275912252",
+        "w1275912253",
+        "w1275912254",
+        "w1275912255",
+        "w1275912256",
+        "w1275912257",
+        "w1275912258",
+        "w1275912259",
+        "w1275912260",
+        "w1275912261",
+        "w1275912262"
+      ],
+      "wikidata": "Q10951691",
+      "names": {
+        "zh": "宽窄巷子"
+      }
+    },
+    {
+      "id": "w653498824",
+      "name": "Chengdu IFS",
+      "also": [
+        "w653498825",
+        "w653498823",
+        "w653498822",
+        "w430060724"
+      ]
+    },
+    {
+      "id": "w1346091164",
+      "name": "West Pearl Tower",
+      "wikidata": "Q2118734",
+      "names": {
+        "zh": "天府熊猫塔",
+        "es": "Torre Perla Occidental",
+        "fr": "West Pearl Tower",
+        "de": "West Pearl Tower",
+        "pt": "West Pearl Tower",
+        "pl": "West Pearl Tower",
+        "ru": "Западная жемчужина"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights"
+    },
+    {
+      "name": "ESA WorldCover project 2021, contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium",
+      "license": "CC BY 4.0",
+      "url": "https://esa-worldcover.org/en/data-access",
+      "used": "Where there is farmland and where there are trees"
+    }
+  ],
+  "famousTrees": [
+    {"species": "Ginkgo biloba", "streets": ["银杏路"], "between": [[30.664, 104.0345], [30.684, 104.0365]], "rows": true, "count": 100, "tall": 12, "source": "https://cbgc.scol.com.cn/news/8211739", "checked": "2026-12-30"},
+    {"species": "Ginkgo biloba", "parks": [[30.659, 104.0545]], "share": 0.2, "source": "https://cbgc.scol.com.cn/news/8211739", "checked": "2026-12-30"}
+  ]
+}

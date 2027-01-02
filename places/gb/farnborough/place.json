@@ -1,0 +1,171 @@
+{
+  "id": "gb/farnborough",
+  "name": "Farnborough",
+  "region": "England",
+  "country": "United Kingdom",
+  "names": {
+    "zh": {
+      "name": "法恩伯勒",
+      "region": "英格兰"
+    },
+    "es": {
+      "name": "Farnborough",
+      "region": "Inglaterra"
+    },
+    "fr": {
+      "name": "Farnborough",
+      "region": "Angleterre"
+    },
+    "ja": {
+      "name": "Farnborough",
+      "region": "イングランド"
+    },
+    "de": {
+      "name": "Farnborough",
+      "region": "England"
+    },
+    "pt": {
+      "name": "Farnborough",
+      "region": "Inglaterra"
+    },
+    "it": {
+      "name": "Farnborough",
+      "region": "Inghilterra"
+    },
+    "ko": {
+      "name": "Farnborough",
+      "region": "잉글랜드"
+    },
+    "hi": {
+      "name": "Farnborough",
+      "region": "England"
+    },
+    "pl": {
+      "name": "Farnborough",
+      "region": "Anglia"
+    },
+    "ru": {
+      "name": "Фарнборо",
+      "region": "Англия"
+    },
+    "he": {
+      "name": "פארנבורו",
+      "region": "אנגליה"
+    },
+    "fi": {
+      "name": "Farnborough",
+      "region": "Englanti"
+    },
+    "ar": {
+      "name": "فارنبوروغ",
+      "region": "إنجلترا"
+    },
+    "id": {
+      "name": "Farnborough",
+      "region": "England"
+    },
+    "tr": {
+      "name": "Farnborough",
+      "region": "İngiltere"
+    },
+    "vi": {
+      "name": "Farnborough",
+      "region": "Anh"
+    },
+    "ne": {
+      "name": "Farnborough",
+      "region": "England"
+    }
+  },
+  "kind": "city",
+  "center": [
+    51.29187,
+    -0.75398
+  ],
+  "reach": 3500,
+  "population": 65034,
+  "populationSource": "https://www.wikidata.org/wiki/Q547071",
+  "qualifies": "Farnborough has about 65,034 people.",
+  "osm": "node/26424302",
+  "wikidata": "Q547071",
+  "style": "london",
+  "maintainers": [
+    "maldoteth"
+  ],
+  "photos": [
+    700,
+    1610,
+    3675
+  ],
+  "counts": {
+    "mapped": 12806,
+    "drawn": 24200,
+    "sections": 50027,
+    "bridges": 179,
+    "trees": 90000,
+    "mappedTrees": 703,
+    "measured": 24181,
+    "notMeasured": 123,
+    "scanned": 11394,
+    "chimneys": 17864,
+    "guessed": 123
+  },
+  "relief": 51,
+  "built": "2026-12-26",
+  "added": "2026-12-26",
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Environment Agency, National LIDAR Programme",
+      "license": "OGL-UK-3.0",
+      "url": "https://www.data.gov.uk/dataset/f0db0249-f17b-4036-9e65-309148c97ce4/national-lidar-programme",
+      "used": "Heights of the ground, roofs, chimneys and trees. Contains public sector information licensed under the Open Government Licence v3.0"
+    },
+    {
+      "name": "Hampshire County Council, aerial photography 2013",
+      "license": "OGL-UK-3.0",
+      "url": "http://hampshire.geodata.soton.ac.uk/",
+      "used": "Photos of the ground and roof colors"
+    },
+    {
+      "name": "Surrey County Council, Surrey Air Survey",
+      "license": "ODbL-1.0",
+      "url": "https://wiki.openstreetmap.org/wiki/Surrey_Air_Survey",
+      "used": "Photos of the ground and roof colors"
+    },
+    {
+      "name": "maldoteth",
+      "license": "MIT",
+      "url": "https://github.com/maldoteth/world-walk/blob/main/tools/england/farnborough_abbey.py",
+      "used": "Shape of Saint Michael's Abbey"
+    }
+  ],
+  "landmarks": [
+    {"id":"w512065892","name":"St Michael's Abbey Church","names":{},"wikidata":"Q17528492"},
+    {"id":"w713922729","name":"QinetiQ Wind Tunnel"},
+    {"id":"w68714531","name":"Farnborough Hill"},
+    {"id":"w554749712","name":"St Mark's Church"},
+    {"id":"w82068667","name":"Kingsmead Shopping Centre"}
+  ],
+  "view": {
+    "at": [
+      51.2972,
+      -0.7499
+    ],
+    "facing": 330,
+    "distance": 380,
+    "rise": 0.42
+  },
+  "walk": {
+    "at": [
+      51.29108,
+      -0.75544
+    ],
+    "facing": 327
+  }
+}

@@ -1,0 +1,109 @@
+{
+ "id": "w204897472",
+ "name": "The bridge at the White Temple",
+ "by": "MrBigleg",
+ "shapeSources": [
+  "https://www.openstreetmap.org/way/204897472",
+  "https://www.openstreetmap.org/way/908536788",
+  "https://commons.wikimedia.org/wiki/File:20171107_White_Temple_Chiang_Rai_0196_DxO.jpg"
+ ],
+ "notes": "The heights are estimated from photos. Only the end of the bridge nearest the temple is drawn, because a drawing has to stay close to its outline. It is a modern work of art, so it is only a plain shape, without its spires and figures.",
+ "sections": [
+  {
+   "outline": [
+    [
+     19.824265,
+     99.7630644
+    ],
+    [
+     19.8242906,
+     99.7630631
+    ],
+    [
+     19.8243137,
+     99.7630515
+    ],
+    [
+     19.8243309,
+     99.7630314
+    ],
+    [
+     19.8243396,
+     99.7630058
+    ],
+    [
+     19.8243383,
+     99.7629786
+    ],
+    [
+     19.8243274,
+     99.762954
+    ],
+    [
+     19.8243085,
+     99.7629357
+    ],
+    [
+     19.8242844,
+     99.7629266
+    ],
+    [
+     19.8242588,
+     99.7629279
+    ],
+    [
+     19.8242357,
+     99.7629395
+    ],
+    [
+     19.8242185,
+     99.7629596
+    ],
+    [
+     19.8242098,
+     99.7629852
+    ],
+    [
+     19.8242111,
+     99.7630124
+    ],
+    [
+     19.824222,
+     99.763037
+    ],
+    [
+     19.8242409,
+     99.7630553
+    ]
+   ],
+   "top": 1.6,
+   "windows": "none",
+   "wall": "#f3f3f0",
+   "roofColor": "#f3f3f0"
+  },
+  {
+   "outline": [
+    [
+     19.8242875,
+     99.7627948
+    ],
+    [
+     19.8242682,
+     99.7629317
+    ],
+    [
+     19.8242984,
+     99.7629365
+    ],
+    [
+     19.8243177,
+     99.7627996
+    ]
+   ],
+   "top": 1.9,
+   "windows": "none",
+   "wall": "#f3f3f0",
+   "roofColor": "#f3f3f0"
+  }
+ ]
+}

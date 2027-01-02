@@ -1,0 +1,311 @@
+{
+  "id": "kr/seoul",
+  "name": "Seoul",
+  "region": null,
+  "country": "South Korea",
+  "names": {
+    "zh": {
+      "name": "首尔特别市",
+      "region": null
+    },
+    "es": {
+      "name": "Seúl",
+      "region": null
+    },
+    "fr": {
+      "name": "Séoul",
+      "region": null
+    },
+    "ja": {
+      "name": "ソウル特別市",
+      "region": null
+    },
+    "de": {
+      "name": "Seoul",
+      "region": null
+    },
+    "pt": {
+      "name": "Seul",
+      "region": null
+    },
+    "it": {
+      "name": "Seul",
+      "region": null
+    },
+    "ko": {
+      "name": "서울특별시",
+      "region": null
+    },
+    "hi": {
+      "name": "सियोल",
+      "region": null
+    },
+    "pl": {
+      "name": "Seul",
+      "region": null
+    },
+    "ru": {
+      "name": "Сеул",
+      "region": null
+    },
+    "he": {
+      "name": "סיאול",
+      "region": null
+    },
+    "fi": {
+      "name": "Soul",
+      "region": null
+    },
+    "ar": {
+      "name": "سول",
+      "region": null
+    },
+    "id": {
+      "name": "Seoul",
+      "region": null
+    },
+    "tr": {
+      "name": "Seul",
+      "region": null
+    },
+    "vi": {
+      "name": "Seoul",
+      "region": null
+    },
+    "ne": {
+      "name": "सियोल",
+      "region": null
+    },
+    "th": {
+      "name": "โซล",
+      "region": null
+    }
+  },
+  "kind": "city",
+  "center": [
+    37.5745,
+    126.987
+  ],
+  "reach": 2500,
+  "population": 9509458,
+  "populationSource": "https://www.openstreetmap.org/relation/2297418",
+  "qualifies": "Seoul has about 9,509,458 people.",
+  "osm": "relation/2297418",
+  "wikidata": "Q8684",
+  "style": "tokyo",
+  "maintainers": [
+    "andyszy"
+  ],
+  "photos": null,
+  "counts": {
+    "mapped": 17871,
+    "drawn": 17871,
+    "recorded": 1114,
+    "floors": 825,
+    "guessed": 15932,
+    "sections": 1376,
+    "bridges": 95,
+    "trees": 48126,
+    "mappedTrees": 1970
+  },
+  "relief": 204,
+  "built": "2026-12-27",
+  "added": "2026-12-27",
+  "view": {
+    "at": [
+      37.5768,
+      126.97685
+    ],
+    "facing": 2,
+    "distance": 770,
+    "rise": 0.34
+  },
+  "walk": {
+    "at": [
+      37.57518,
+      126.97682
+    ],
+    "facing": 2,
+    "rise": -0.08
+  },
+  "woods": [{"mix": {"Quercus mongolica": 0.58, "Pinus densiflora": 0.32, "Robinia pseudoacacia": 0.1}, "ridges": "Pinus densiflora", "above": 70, "bare": true, "source": "https://koreascience.kr/article/CFKO200827642575293.pdf", "checked": "2026-12-30"}],
+  "rock": {"kind": "domes", "color": "#cbc1b2", "source": "https://en.wikipedia.org/wiki/Bukhansan", "checked": "2026-12-30"},
+  "private": ["n6594481453", "n6612459287"],
+  "landmarks": [
+    {"id":"w170199428","name":"Gyeongbokgung","wikidata":"Q482485","also":["w170199440","w279958876","w170199469"],"names":{"zh":"景福宫","ja":"景福宮","ko":"경복궁","ru":"Кёнбоккун","he":"ארמון גיונגבוקגונג","fi":"Gyeongbok","ar":"قصر غيونغبوك","id":"Istana Gyeongbok","th":"พระราชวังคย็องบก"}},
+    {"id":"w380863259","name":"Changdeokgung","wikidata":"Q477157","also":["w170199455"],"names":{"zh":"昌德宫","es":"Changdeokgung","fr":"Changdeokgung","ja":"昌徳宮","de":"Changdeokgung","pt":"Complexo de Palácios de Ch'angdokkgung","it":"Changdeokgung","ko":"창덕궁","pl":"Changdeokgung","ru":"Чхандоккун","he":"ארמון צ'אנגדאוקגונג","fi":"Changdokkung","ar":"قصر تشانغدوك","id":"Istana Changdeok","tr":"Changdeokgung","vi":"Xương Đức cung","ne":"चाँगदेओकगुङ","th":"พระราชวังชังด็อก"}},
+    {"id":"w170403802","name":"Jongmyo Shrine","wikidata":"Q490497","names":{"zh":"宗庙","es":"Santuario de Chongmyo","fr":"Sanctuaire de Jongmyo","ja":"宗廟","de":"Jongmyo","pt":"Santuário de Chongmyo","it":"Jongmyo","ko":"종묘","pl":"Jongmyo","ru":"Чонмё","he":"ג'ונגמיו","fi":"Chongmyo","ar":"ضريح جونغميو","id":"Jongmyo","tr":"Jongmyo","vi":"Jongmyo","ne":"जोङ्गम्यो","th":"ศาลเจ้าชงมโย"}},
+    {"id":"r11504980","name":"Tapgol Park","wikidata":"Q483357","names":{"zh":"塔洞公园","ja":"タプコル公園","it":"Tapgol Park","ko":"탑골공원","hi":"टैपगोल पार्क","vi":"Công viên Tapgol"}},
+    {"id":"w210335697","name":"Myeongdong Cathedral","wikidata":"Q487036","names":{"zh":"明洞圣堂","es":"Catedral de la Inmaculada Concepción de la Virgen María","fr":"Cathédrale de Myeong-Dong","ja":"明洞聖堂","pt":"Catedral de Myeong-dong","it":"Cattedrale di Myeong-dong","ko":"명동성당","ru":"Собор Мёндон","ar":"كاتدرائية ميونغ دونغ","id":"Katedral Myeongdong","tr":"Myeongdong Katedrali"}}
+  ],
+  "sources": [
+    {
+      "name": "Contains modified Copernicus Sentinel data 2026",
+      "license": "Copernicus Sentinel data terms (free, full and open)",
+      "url": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "used": "Colors of the country beyond the map"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights along the water"
+    },
+    {
+      "name": "OpenGeoHub, GEDTM30 v1.2, edited by OpenCities",
+      "license": "CC BY 4.0",
+      "url": "https://zenodo.org/records/18887460",
+      "used": "Ground heights"
+    },
+    {
+      "name": "Jetpack City",
+      "license": "MIT",
+      "url": "https://github.com/andyszy/jetpack-city/tree/opencities-seoul-models",
+      "used": "Tapgol Park"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/way/170199440",
+      "used": "Shape of Gwanghwamun Gate"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/way/170199428",
+      "used": "Shape of Geunjeongjeon Hall"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/way/210335697",
+      "used": "Shape of Myeongdong Cathedral"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/way/380883710",
+      "used": "Shape of Statue of King Sejong"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/node/1555198917",
+      "used": "Shape of Jonggak Station Exit 5"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/node/1553878333",
+      "used": "Shape of Jonggak Station Exit 6"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/node/3403195783",
+      "used": "Shape of Jongno 3-ga Station Exit 10"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/node/3403195784",
+      "used": "Shape of Jongno 3-ga Station Exit 11"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/way/170199469",
+      "used": "Shape of Gyeonghoeru Pavilion"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/way/279958876",
+      "used": "Shape of Geunjeongmun Gate"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/way/1583598361",
+      "used": "Shape of Heungnyemun Gate"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/way/1136100460",
+      "used": "Shape of G1 Seoul"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/way/1206228046",
+      "used": "Shape of 종로타워"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/way/1214925482",
+      "used": "Shape of Orakai Insadong Suites"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/way/239346929",
+      "used": "Shape of Nakwon Arcade"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/way/380863259",
+      "used": "Shape of Injeongjeon Hall"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/way/380863260",
+      "used": "Shape of Myeongjeongjeon"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/way/181574577",
+      "used": "Shape of Junghwajeon"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/way/196072052",
+      "used": "Shape of Sungjeongjeon"
+    },
+    {
+      "name": "andyszy",
+      "license": "MIT",
+      "url": "https://github.com/william-wei-zhu/opencities/blob/main/site/scripts/art/seoul-youth-sign.mjs",
+      "used": "Shape of Avenue of Youth"
+    },
+    {
+      "name": "andyszy",
+      "license": "MIT",
+      "url": "https://github.com/william-wei-zhu/opencities/blob/main/site/scripts/art/seoul-supyo-paving.mjs",
+      "used": "Shape of Supyo-ro"
+    },
+    {
+      "name": "andyszy",
+      "license": "MIT",
+      "url": "https://github.com/william-wei-zhu/opencities/blob/main/site/scripts/art/seoul-mmca.mjs",
+      "used": "Shape of National Museum of Modern and Contemporary Art, Seoul"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/way/446766413",
+      "used": "Shape of Amisan Garden Terraces"
+    }
+  ]
+}

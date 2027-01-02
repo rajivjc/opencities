@@ -1,0 +1,103 @@
+{
+  "id": "us/hanover",
+  "name": "Hanover",
+  "region": "New Hampshire",
+  "country": "United States",
+  "names": {
+    "zh": {"name": "汉诺威", "region": "新罕布什尔州"},
+    "es": {"name": "Hanover", "region": "Nuevo Hampshire"},
+    "fr": {"name": "Hanover", "region": "New Hampshire"},
+    "ja": {"name": "ハノーバー", "region": "ニューハンプシャー州"},
+    "de": {"name": "Hanover", "region": "New Hampshire"},
+    "pt": {"name": "Hanover", "region": "New Hampshire"},
+    "it": {"name": "Hanover", "region": "New Hampshire"},
+    "ko": {"name": "해노버", "region": "뉴햄프셔주"},
+    "hi": {"name": "हैनोवर", "region": "न्यू हैम्पशायर"},
+    "pl": {"name": "Hanover", "region": "New Hampshire"},
+    "ru": {"name": "Hanover", "region": "Нью-Гэмпшир"},
+    "he": {"name": "Hanover", "region": "ניו המפשייר"},
+    "fi": {"name": "Hanover", "region": "New Hampshire"},
+    "ar": {"name": "Hanover", "region": "نيوهامشير"},
+    "id": {"name": "Hanover", "region": "New Hampshire"},
+    "tr": {"name": "Hanover", "region": "New Hampshire"},
+    "vi": {"name": "Hanover", "region": "New Hampshire"},
+    "ne": {"name": "Hanover", "region": "New Hampshire"},
+    "th": {"name": "แฮโนเวอร์", "region": "รัฐนิวแฮมป์เชียร์"}
+  },
+  "kind": "city",
+  "center": [
+    43.70235,
+    -72.28922
+  ],
+  "reach": 1900,
+  "population": 11260,
+  "populationSource": "https://www.openstreetmap.org/relation/2027183",
+  "qualifies": "Hanover has about 11,260 people.",
+  "osm": "relation/2027183",
+  "wikidata": "Q131908",
+  "style": "newengland",
+  "maintainers": [
+    "william-wei-zhu"
+  ],
+  "photos": [
+    380,
+    874,
+    1995
+  ],
+  "counts": {
+    "mapped": 1437,
+    "drawn": 1437,
+    "recorded": 1,
+    "floors": 34,
+    "guessed": 1402,
+    "sections": 10,
+    "trees": 26763,
+    "mappedTrees": 45
+  },
+  "relief": 125,
+  "built": "2026-12-24",
+  "landmarks": [
+    {"id":"w295888783","name":"Baker Memorial Library","wikidata":"Q4849183","names":{"ru":"Библиотека Бейкера-Берри","ar":"مكتبة بيكر بيري"}},
+    {"id":"w48784540","name":"Dartmouth Hall","wikidata":"Q105669850","names":{}},
+    {"id":"w262924499","name":"Hopkins Center for the Arts","names":{"fr":"Hopkins Center for the Arts","hi":"हॉपकिन्स सेंटर फ़ॉर द आर्ट्स"}},
+    {"id":"w837183231","name":"Hood Museum of Art","names":{"es":"Museo de arte Hood","fr":"Hood Museum of Art","ja":"フッド美術館","pt":"Museu de Arte Hood","he":"מוזיאון האמנות הוד"}},
+    {"id":"w48465838","name":"Rollins Chapel","wikidata":"Q105718771","names":{}}
+  ],
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights"
+    },
+    {
+      "name": "USDA NAIP through USGS",
+      "license": "Public domain",
+      "url": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip",
+      "used": "Aerial photos"
+    }
+  ],
+  "view": {
+    "at": [
+      43.7038,
+      -72.2885
+    ],
+    "facing": 0,
+    "distance": 750,
+    "rise": 0.38,
+    "lookUp": 20
+  },
+  "walk": {
+    "at": [
+      43.7038,
+      -72.2882
+    ],
+    "facing": 345
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "id": "ca/vancouver",
+  "name": "Vancouver",
+  "region": "British Columbia",
+  "country": "Canada",
+  "names": {
+    "zh": {"name": "温哥华", "region": "不列颠哥伦比亚省"},
+    "es": {"name": "Vancouver", "region": "Columbia Británica"},
+    "fr": {"name": "Vancouver", "region": "Colombie-Britannique"},
+    "ja": {"name": "バンクーバー", "region": "ブリティッシュコロンビア州"},
+    "de": {"name": "Vancouver", "region": "Britisch-Kolumbien"},
+    "pt": {"name": "Vancouver", "region": "Colúmbia Britânica"},
+    "it": {"name": "Vancouver", "region": "Columbia Britannica"},
+    "ko": {"name": "밴쿠버", "region": "브리티시컬럼비아주"},
+    "hi": {"name": "वैंकूवर", "region": "ब्रिटिश कोलंबिया"},
+    "pl": {"name": "Vancouver", "region": "Kolumbia Brytyjska"},
+    "ru": {"name": "Ванкувер", "region": "Британская Колумбия"},
+    "he": {"name": "ונקובר", "region": "קולומביה הבריטית"},
+    "fi": {"name": "Vancouver", "region": "Brittiläinen Kolumbia"},
+    "ar": {"name": "فانكوفر", "region": "كولومبيا البريطانية"},
+    "id": {"name": "Vancouver", "region": "British Columbia"},
+    "tr": {"name": "Vancouver", "region": "Britanya Kolumbiyası"},
+    "vi": {"name": "Vancouver", "region": "British Columbia"},
+    "ne": {"name": "भ्यानकुभर", "region": "British Columbia"},
+    "th": {"name": "แวนคูเวอร์", "region": "รัฐบริติชโคลัมเบีย"}
+  },
+  "kind": "city",
+  "added": "2026-12-23",
+  "center": [
+    49.283,
+    -123.119
+  ],
+  "reach": 5300,
+  "elevation": 0,
+  "population": 662248,
+  "populationSource": "City of Vancouver, 2021 Census, https://vancouver.ca/news-calendar/our-city.aspx (checked 2026-12-24)",
+  "osm": "relation/1852574",
+  "wikidata": "Q24639",
+  "style": "vancouver",
+  "maintainers": [
+    "gdilla"
+  ],
+  "photos": null,
+  "counts": {
+    "mapped": 54425,
+    "drawn": 26000,
+    "recorded": 2344,
+    "floors": 1800,
+    "guessed": 6038,
+    "sections": 4566,
+    "trees": 90913,
+    "mappedTrees": 39903,
+    "lidar": 15818,
+    "models": 4,
+    "joined": 61763,
+    "blocks": 37699
+  },
+  "relief": 187,
+  "view": {
+    "at": [
+      49.28835,
+      -123.1126
+    ],
+    "facing": 210,
+    "distance": 1580,
+    "rise": 0.345,
+    "lookUp": 42
+  },
+  "walk": {
+    "at": [
+      49.29825,
+      -123.1187
+    ],
+    "facing": 190
+  },
+  "heights": "OpenStreetMap, 2025 LidarBC roof estimates and City of Vancouver survey sections. Other heights are estimated from floor counts and nearby buildings. Bridge approaches, roof details, decorations and colours are approximate.",
+  "landmarks": [
+    {"id":"w223635729","name":"Canada Place","names":{"zh":"加拿大广场","fr":"Canada Place","ja":"カナダプレース","de":"Canada Place","pt":"Canada Place","it":"Canada Place","ko":"캐나다 플레이스"}},
+    {"id":"w37084312","name":"Science World","names":{"zh":"科学世界","es":"Science World","fr":"Science World","ja":"サイエンスワールド","de":"Science World","pt":"Science World"}},
+    {"id":"w24705904","name":"BC Place","names":{"zh":"卑诗体育馆","es":"Estadio BC Place","fr":"BC Place Stadium","ja":"BCプレイス・スタジアム","de":"BC Place Stadium","pt":"Estádio BC Place","it":"BC Place","ko":"BC 플레이스 스타디움","hi":"बीसी प्लेस","pl":"BC Place Stadium","ru":"Би-Си Плэйс","he":"בי סי פלייס","fi":"BC Place","ar":"بي سي بليس","id":"BC Place","tr":"BC Place Stadyumu","vi":"BC Place","th":"บีซีเพลซ"}},
+    {"id":"w125579375","name":"Marine Building","names":{"zh":"海运大厦","fr":"Marine Building","de":"Marine Building","pt":"Marine Building"}},
+    {"id":"w37111640","name":"Central Library","names":{}}
+  ],
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Building outlines, roads, bridges, shoreline, parks, piers and names"
+    },
+    {
+      "name": "City of Vancouver",
+      "license": "Open Government Licence – Vancouver",
+      "url": "https://opendata.vancouver.ca/pages/licence/",
+      "used": "Contains information licensed under the Open Government Licence – Vancouver. Public trees, parks, shoreline (2002), building footprints (2015) and building parts (2009)."
+    },
+    {
+      "name": "LidarBC",
+      "license": "Open Government License – British Columbia",
+      "url": "https://pub.data.gov.bc.ca/license/OGL-vbc2.0.pdf",
+      "used": "Contains information licensed under the Open Government License – British Columbia. Terrain, bridge profiles and roof estimates from the 2025 LidarBC grids at https://lidar.gov.bc.ca/."
+    },
+    {"name":"andyszy","license":"MIT","url":"https://github.com/william-wei-zhu/opencities/blob/main/site/scripts/art/vancouver-water-street.mjs","used":"Brick sidewalks, posts and chains of Water Street, and the brick of Maple Tree Square"}
+  ],
+  "blossoms": {"from": "03-25", "to": "05-10", "source": "https://www.japan-guide.com/sakura/vancouver/guide.html", "checked": "2026-12-30"},
+  "famousTrees": [
+    {"species": "Prunus serrulata", "streets": ["West 22nd Avenue"], "between": [[49.252596, -123.153044], [49.252824, -123.172897]], "rows": true, "apart": 10, "tall": 8, "source": "https://www.destinationvancouver.com/inspirations/city/20-best-places-to-see-cherry-blossoms-around-vancouver", "checked": "2026-12-30"},
+    {"species": "Prunus serrulata", "streets": ["East 10th Avenue"], "between": [[49.261533, -123.089152], [49.261436, -123.077575]], "rows": true, "apart": 10, "tall": 8, "source": "https://www.destinationvancouver.com/inspirations/city/20-best-places-to-see-cherry-blossoms-around-vancouver", "checked": "2026-12-30"},
+    {"species": "Prunus serrulata", "streets": ["West 7th Avenue"], "between": [[49.265317, -123.136053], [49.26505, -123.119877]], "rows": true, "apart": 10, "tall": 8, "source": "https://www.destinationvancouver.com/inspirations/city/20-best-places-to-see-cherry-blossoms-around-vancouver", "checked": "2026-12-30"},
+    {"species": "Prunus 'Kanzan'", "streets": ["Yew Street"], "between": [[49.272583, -123.154992], [49.263871, -123.155317]], "rows": true, "apart": 10, "tall": 8, "source": "https://japan-guide.com/sakura/vancouver/species.html", "checked": "2026-12-30"},
+    {"species": "Prunus 'Taihaku'", "streets": ["Burrard Street"], "between": [[49.270662, -123.145493], [49.272433, -123.145204]], "rows": true, "apart": 10, "tall": 8, "source": "https://japan-guide.com/sakura/vancouver/species.html", "checked": "2026-12-30"},
+    {"species": "Prunus 'Takasago'", "streets": ["Beach Avenue"], "between": [[49.28315, -123.141826], [49.282382, -123.140689]], "rows": true, "apart": 10, "tall": 8, "source": "https://japan-guide.com/sakura/vancouver/species.html", "checked": "2026-12-30"},
+    {"species": "Prunus x yedoensis 'Akebono'", "parks": [[49.2727, -123.1235]], "count": 100, "source": "https://www.destinationvancouver.com/inspirations/city/20-best-places-to-see-cherry-blossoms-around-vancouver", "checked": "2026-12-30"}
+  ]
+}

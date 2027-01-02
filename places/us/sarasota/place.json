@@ -1,0 +1,297 @@
+{
+  "id": "us/sarasota",
+  "name": "Sarasota",
+  "region": "Florida",
+  "country": "United States",
+  "names": {
+    "zh": {
+      "name": "Sarasota",
+      "region": "佛罗里达州"
+    },
+    "es": {
+      "name": "Sarasota",
+      "region": "Florida"
+    },
+    "fr": {
+      "name": "Sarasota",
+      "region": "Floride"
+    },
+    "ja": {
+      "name": "Sarasota",
+      "region": "フロリダ州"
+    },
+    "de": {
+      "name": "Sarasota",
+      "region": "Florida"
+    },
+    "pt": {
+      "name": "Sarasota",
+      "region": "Flórida"
+    },
+    "it": {
+      "name": "Sarasota",
+      "region": "Florida"
+    },
+    "ko": {
+      "name": "Sarasota",
+      "region": "플로리다"
+    },
+    "hi": {
+      "name": "Sarasota",
+      "region": "फ़्लोरिडा"
+    },
+    "pl": {
+      "name": "Sarasota",
+      "region": "Floryda"
+    },
+    "ru": {
+      "name": "Сарасота",
+      "region": "Флорида"
+    },
+    "he": {
+      "name": "Sarasota",
+      "region": "פלורידה"
+    },
+    "fi": {
+      "name": "Sarasota",
+      "region": "Florida"
+    },
+    "ar": {
+      "name": "Sarasota",
+      "region": "فلوريدا"
+    },
+    "id": {
+      "name": "Sarasota",
+      "region": "Florida"
+    },
+    "tr": {
+      "name": "Sarasota",
+      "region": "Florida"
+    },
+    "vi": {
+      "name": "Sarasota",
+      "region": "Florida"
+    },
+    "ne": {
+      "name": "Sarasota",
+      "region": "फ्लोरिडा"
+    },
+    "th": {
+      "name": "Sarasota",
+      "region": "รัฐฟลอริดา"
+    }
+  },
+  "kind": "city",
+  "center": [
+    27.345,
+    -82.549
+  ],
+  "reach": 4600,
+  "population": 52942,
+  "populationSource": "https://www.openstreetmap.org/relation/117981",
+  "qualifies": "Sarasota has about 52,942 people.",
+  "osm": "relation/117981",
+  "wikidata": "Q491540",
+  "style": "florida",
+  "maintainers": [
+    "unbowedgod"
+  ],
+  "photos": [
+    920,
+    2116,
+    4830
+  ],
+  "counts": {
+    "mapped": 15256,
+    "drawn": 15256,
+    "recorded": 88,
+    "floors": 209,
+    "guessed": 14959,
+    "sections": 367,
+    "bridges": 23,
+    "trees": 13491,
+    "mappedTrees": 1119,
+    "canopy": 12372,
+    "measured": 14609,
+    "notMeasured": 643
+  },
+  "relief": 11,
+  "built": "2026-12-27",
+  "added": "2026-12-27",
+  "landmarks": [
+    {
+      "id": "w32451731",
+      "name": "Ca' d'Zan",
+      "wikidata": "Q5202299",
+      "names": {
+        "zh": "卡德贊住宅",
+        "it": "Ca' d'Zan"
+      }
+    },
+    {
+      "id": "w32451494",
+      "name": "John and Mable Ringling Museum of Art",
+      "wikidata": "Q612530",
+      "names": {
+        "zh": "約翰與及梅波·瑞霖藝術博物館",
+        "es": "Museo Ringling",
+        "fr": "Musée d'Art John-et-Mable-Ringling",
+        "ja": "ジョン&マベル・リングリング美術館",
+        "de": "The John and Mable Ringling Museum of Art",
+        "pt": "Museu de Arte de John e Mable Ringling",
+        "it": "John and Mable Ringling Museum of Art",
+        "pl": "John and Mable Ringling Museum of Art",
+        "ru": "Музей Ринглинг",
+        "ar": "متحف جون ومابيل رينغلينغ للفنون"
+      }
+    },
+    {
+      "id": "w142122724",
+      "name": "Sarasota Opera House",
+      "wikidata": "Q5820035",
+      "names": {
+        "es": "Edwards Theater",
+        "it": "Sarasota Opera House",
+        "ru": "Оперный театр Сарасоты"
+      }
+    },
+    {
+      "id": "w172229068",
+      "name": "Van Wezel Performing Arts Hall",
+      "wikidata": "Q7913767",
+      "names": {
+        "de": "Van Wezel Performing Arts Hall"
+      }
+    },
+    {
+      "id": "w172230234",
+      "name": "Sarasota Municipal Auditorium",
+      "wikidata": "Q14686251",
+      "names": {}
+    }
+  ],
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights"
+    },
+    {
+      "name": "USDA NAIP through USGS",
+      "license": "Public domain",
+      "url": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip",
+      "used": "Aerial photos, and where trees stand in parks"
+    },
+    {
+      "name": "US Geological Survey 3DEP",
+      "license": "Public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "used": "Building heights and ground heights from the 2018 laser scan"
+    }
+  ],
+  "measured": "2026-12-27",
+  "heights": "Measured by the 2018 laser scan where possible, otherwise from OpenStreetMap or estimated",
+  "view": {
+    "at": [
+      27.34232303,
+      -82.55025404
+    ],
+    "facing": 191,
+    "distance": 515,
+    "rise": 0.42
+  },
+  "walk": {
+    "at": [
+      27.34243981,
+      -82.54969781
+    ],
+    "facing": 301,
+    "rise": -0.17
+  },
+  "private": [
+    "w1017031546",
+    "w1017031547",
+    "w1017031548",
+    "w1017031549",
+    "w1041681307",
+    "w1087767336",
+    "w1157100553",
+    "w1157100959",
+    "w1157301173",
+    "w1158273176",
+    "w1239542293",
+    "w1239542309",
+    "w1239542323",
+    "w1239542337",
+    "w1239542359",
+    "w1239542366",
+    "w1239542371",
+    "w1239542444",
+    "w1239542459",
+    "w40144881",
+    "w458344979",
+    "w458345392",
+    "w843798381",
+    "w843798382",
+    "w843798383",
+    "w843798384",
+    "w843798385",
+    "w843798386",
+    "w860182157",
+    "w860182158",
+    "w860182159",
+    "w860182160",
+    "w860182161",
+    "w860182162",
+    "w860182163",
+    "w891686087",
+    "w891686088",
+    "w891686089",
+    "w891686090",
+    "w891686091",
+    "w891686093",
+    "w891686094",
+    "w891686097",
+    "w891686098",
+    "w891686099",
+    "w958539144",
+    "w958539145",
+    "w958539146",
+    "w958539147",
+    "w958539148",
+    "w958539149",
+    "w958539150",
+    "w958539151",
+    "w958539152",
+    "w958539153",
+    "w958539154",
+    "w958539155",
+    "w958539156",
+    "w958539157",
+    "w958539158",
+    "w958539159",
+    "w958539160",
+    "w958539161",
+    "w958539162",
+    "w958539163",
+    "w958539164",
+    "w958539165",
+    "w958539166",
+    "w958539167",
+    "w984572486",
+    "w984572487",
+    "w991812816",
+    "w991812818",
+    "w991812820",
+    "w991812841",
+    "w991812845",
+    "w991812855"
+  ]
+}

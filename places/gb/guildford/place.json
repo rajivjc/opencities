@@ -1,0 +1,207 @@
+{
+  "id": "gb/guildford",
+  "name": "Guildford",
+  "region": "England",
+  "country": "United Kingdom",
+  "names": {
+    "zh": {
+      "name": "Guildford",
+      "region": "英格兰"
+    },
+    "es": {
+      "name": "Guildford",
+      "region": "Inglaterra"
+    },
+    "fr": {
+      "name": "Guildford",
+      "region": "Angleterre"
+    },
+    "ja": {
+      "name": "Guildford",
+      "region": "イングランド"
+    },
+    "de": {
+      "name": "Guildford",
+      "region": "England"
+    },
+    "pt": {
+      "name": "Guildford",
+      "region": "Inglaterra"
+    },
+    "it": {
+      "name": "Guildford",
+      "region": "Inghilterra"
+    },
+    "ko": {
+      "name": "Guildford",
+      "region": "잉글랜드"
+    },
+    "hi": {
+      "name": "Guildford",
+      "region": "England"
+    },
+    "pl": {
+      "name": "Guildford",
+      "region": "Anglia"
+    },
+    "ru": {
+      "name": "Guildford",
+      "region": "Англия"
+    },
+    "he": {
+      "name": "Guildford",
+      "region": "אנגליה"
+    },
+    "fi": {
+      "name": "Guildford",
+      "region": "Englanti"
+    },
+    "ar": {
+      "name": "غلدفورد",
+      "region": "إنجلترا"
+    },
+    "id": {
+      "name": "Guildford",
+      "region": "England"
+    },
+    "tr": {
+      "name": "Guildford",
+      "region": "İngiltere"
+    },
+    "vi": {
+      "name": "Guildford",
+      "region": "Anh"
+    },
+    "ne": {
+      "name": "Guildford",
+      "region": "England"
+    }
+  },
+  "kind": "city",
+  "center": [
+    51.23562,
+    -0.57322
+  ],
+  "reach": 3500,
+  "population": 66773,
+  "populationSource": "https://www.openstreetmap.org/node/1688821544",
+  "qualifies": "Guildford has about 66,773 people.",
+  "osm": "node/1688821544",
+  "wikidata": "Q213465",
+  "style": "london",
+  "maintainers": [
+    "maldoteth"
+  ],
+  "photos": [
+    700,
+    1610,
+    3675
+  ],
+  "counts": {
+    "mapped": 21080,
+    "drawn": 23688,
+    "sections": 68836,
+    "bridges": 57,
+    "trees": 90000,
+    "mappedTrees": 641,
+    "measured": 23590,
+    "notMeasured": 250,
+    "scanned": 2609,
+    "chimneys": 31260,
+    "guessed": 250
+  },
+  "relief": 106,
+  "built": "2026-12-26",
+  "added": "2026-12-26",
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Environment Agency, National LIDAR Programme",
+      "license": "OGL-UK-3.0",
+      "url": "https://www.data.gov.uk/dataset/f0db0249-f17b-4036-9e65-309148c97ce4/national-lidar-programme",
+      "used": "Heights of the ground, roofs, chimneys and trees. Contains public sector information licensed under the Open Government Licence v3.0"
+    },
+    {
+      "name": "Surrey County Council, Surrey Air Survey",
+      "license": "ODbL-1.0",
+      "url": "https://wiki.openstreetmap.org/wiki/Surrey_Air_Survey",
+      "used": "Photos of the ground and roof colors"
+    },
+    {
+      "name": "maldoteth",
+      "license": "MIT",
+      "url": "https://github.com/maldoteth/world-walk/blob/main/tools/england/guildford_castle.py",
+      "used": "Shape of Guildford Castle"
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w25219142",
+      "name": "Guildford Cathedral",
+      "names": {
+        "zh": "吉爾福德座堂",
+        "fr": "Cathédrale de Guildford",
+        "ja": "ギルフォード大聖堂",
+        "de": "Kathedrale von Guildford",
+        "pt": "Catedral de Guildford",
+        "it": "Cattedrale di Guildford",
+        "pl": "Katedra w Guildford",
+        "ru": "Гилфордский собор",
+        "fi": "Guildfordin katedraali",
+        "th": "มหาวิหารกิลด์ฟอร์ด"
+      }
+    },
+    {
+      "id": "w35954768",
+      "name": "Guildford Castle",
+      "names": {
+        "fr": "Château de Guildford",
+        "ja": "ギルフォード城",
+        "de": "Guildford Castle",
+        "pt": "Castelo de Guildford",
+        "pl": "Zamek Guildford",
+        "tr": "Guildford Kalesi"
+      }
+    },
+    {
+      "id": "w56324472",
+      "name": "Yvonne Arnaud Theatre",
+      "names": {
+        "zh": "伊馮·阿諾劇院"
+      }
+    },
+    {
+      "id": "w25801519",
+      "name": "G Live",
+      "names": {}
+    },
+    {
+      "id": "w23216854",
+      "name": "Guildford Spectrum",
+      "names": {
+        "fi": "Guildford Spectrum"
+      }
+    }
+  ],
+  "view": {
+    "at": [
+      51.2411,
+      -0.5905
+    ],
+    "facing": 300,
+    "distance": 450,
+    "rise": 0.32
+  },
+  "walk": {
+    "at": [
+      51.2354,
+      -0.574
+    ],
+    "facing": 67
+  }
+}

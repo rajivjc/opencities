@@ -1,0 +1,192 @@
+{
+  "id": "us/st-louis",
+  "name": "St. Louis",
+  "region": "Missouri",
+  "country": "United States",
+  "names": {
+    "zh": {
+      "name": "圣路易斯",
+      "region": "密苏里州"
+    },
+    "es": {
+      "name": "San Luis",
+      "region": "Misuri"
+    },
+    "fr": {
+      "name": "Saint-Louis",
+      "region": "Missouri"
+    },
+    "ja": {
+      "name": "セントルイス",
+      "region": "ミズーリ州"
+    },
+    "de": {
+      "name": "St. Louis",
+      "region": "Missouri"
+    },
+    "pt": {
+      "name": "St. Louis",
+      "region": "Missouri"
+    },
+    "it": {
+      "name": "St. Louis",
+      "region": "Missouri"
+    },
+    "ko": {
+      "name": "세인트루이스",
+      "region": "미주리"
+    },
+    "hi": {
+      "name": "सेंट लुईस",
+      "region": "Missouri"
+    },
+    "pl": {
+      "name": "St. Louis",
+      "region": "Missouri"
+    },
+    "ru": {
+      "name": "Сент-Луис",
+      "region": "Миссури"
+    },
+    "he": {
+      "name": "סנט לואיס",
+      "region": "מיזורי"
+    },
+    "fi": {
+      "name": "St. Louis",
+      "region": "Missouri"
+    },
+    "ar": {
+      "name": "سانت لويس",
+      "region": "ميزوري"
+    },
+    "id": {
+      "name": "St. Louis",
+      "region": "Missouri"
+    },
+    "tr": {
+      "name": "St. Louis",
+      "region": "Missouri"
+    },
+    "vi": {
+      "name": "St. Louis",
+      "region": "Missouri"
+    },
+    "ne": {
+      "name": "St. Louis",
+      "region": "Missouri"
+    },
+    "th": {
+      "name": "เซนต์หลุยส์",
+      "region": "รัฐมิสซูรี"
+    }
+  },
+  "kind": "city",
+  "center": [
+    38.632,
+    -90.222
+  ],
+  "reach": 7000,
+  "population": 301578,
+  "populationSource": "https://www.openstreetmap.org/relation/1180533",
+  "qualifies": "St. Louis has about 301,578 people.",
+  "osm": "relation/1180533",
+  "wikidata": "Q38022",
+  "style": "st-louis",
+  "maintainers": [
+    "trxphxle"
+  ],
+  "photos": [
+    1400,
+    3220,
+    7350
+  ],
+  "photoSpots": {
+    "near": [
+      38.625,
+      -90.188
+    ],
+    "mid": [
+      38.6385,
+      -90.27
+    ]
+  },
+  "most": 44200,
+  "counts": {
+    "mapped": 51214,
+    "drawn": 44200,
+    "recorded": 146,
+    "floors": 3267,
+    "guessed": 40787,
+    "sections": 2818,
+    "bridges": 1203,
+    "trees": 99989,
+    "mappedTrees": 61696,
+    "canopy": 155748,
+    "measured": 42609,
+    "notMeasured": 1608,
+    "joined": 6933,
+    "blocks": 4902
+  },
+  "relief": 59,
+  "built": "2026-12-27",
+  "added": "2026-12-27",
+  "view": {
+    "at": [
+      38.625,
+      -90.1866
+    ],
+    "facing": 287,
+    "distance": 1150,
+    "rise": 0.06
+  },
+  "walk": {
+    "at": [
+      38.62426,
+      -90.18354
+    ],
+    "facing": 287,
+    "rise": -0.35
+  },
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights"
+    },
+    {
+      "name": "USDA NAIP through USGS",
+      "license": "Public domain",
+      "url": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-aerial-photography-national-agriculture-imagery-program-naip",
+      "used": "Aerial photos, and where trees stand in parks"
+    },
+    {
+      "name": "US Geological Survey 3DEP",
+      "license": "Public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program",
+      "used": "Building heights and ground heights from the 2023 and 2019 and 2018 laser scans"
+    },
+    {
+      "name": "OpenCities, from the National Park Service's equation",
+      "license": "ODbL-1.0",
+      "url": "https://github.com/william-wei-zhu/opencities/blob/main/site/scripts/art/gateway-arch.mjs",
+      "used": "Shape of Gateway Arch"
+    }
+  ],
+  "measured": "2026-12-27",
+  "heights": "Measured by the 2023 and 2019 and 2018 laser scans where possible, otherwise from OpenStreetMap or estimated",
+  "landmarks": [
+    {"id":"r12813920","name":"Gateway Arch","also":["w1419494407","w1419494409"],"wikidata":"Q2027162","names":{"zh":"西部之门","es":"Arco Gateway","fr":"Gateway Arch","ja":"ゲートウェイ・アーチ","de":"Gateway Arch","pt":"Gateway Arch","it":"Gateway Arch","ko":"게이트웨이 아치","hi":"गेटवे आर्च","pl":"Gateway Arch","ru":"«Арка-врата»","he":"קשת השער","fi":"Gateway Arch","ar":"قوس جيت واي","tr":"Gateway Arch","vi":"Gateway Arch"}},
+    {"id":"w42341614","name":"Old Courthouse","names":{"zh":"聖路易舊法院","fr":"Old Courthouse","ja":"旧裁判所"}},
+    {"id":"w481462775","name":"St. Louis Union Station","also":["w481462774"],"wikidata":"Q2320348","names":{"zh":"圣路易斯联合车站","es":"Union station","fr":"St. Louis Union","ja":"ユニオン駅","de":"St. Louis Union Station","it":"Stazione di Saint Louis Union","hi":"यूनियन स्टेशन"}},
+    {"id":"w477985197","name":"Cathedral Basilica of Saint Louis","names":{"zh":"聖路易聖殿主教座堂","es":"Catedral Basílica de San Luis","fr":"Cathédrale Saint-Louis de Saint-Louis","de":"Kathedralbasilika St. Louis","pt":"Catedral Basílica de St. Louis","it":"Cattedrale di Saint Louis","he":"קתדרלת סנט לואיס","id":"Katedral Basilika Santo Louis"}},
+    {"id":"r20743888","name":"Saint Louis Art Museum","wikidata":"Q1760539","names":{"zh":"圣路易斯艺术博物馆","es":"Museo de Arte de San Luis","fr":"Musée d'Art de Saint-Louis","ja":"セントルイス美術館","de":"Saint Louis Art Museum","pt":"Museu de Arte de Saint Louis","it":"Saint Louis Art Museum","ko":"세인트루이스 미술관","pl":"Saint Louis Art Museum","ru":"Сент-Луисский художественный музей","he":"מוזיאון האמנות של סנט לואיס","ar":"متحف سانت لويس للفنون","tr":"Saint Louis Art Museum","vi":"Bảo tàng Nghệ thuật Saint Louis"}}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "w425691891",
+  "name": "Edifício São João — ala oeste",
+  "by": "Iucarassi",
+  "shapeSources": [
+    "https://www.openstreetmap.org/way/425691891",
+    "https://gestaourbana.prefeitura.sp.gov.br/wp-content/uploads/2022/11/Web_Ficha-dos-Edif%C3%ADcios-REV2022.pdf#page=548",
+    "https://commons.wikimedia.org/wiki/File:At_S%C3%A3o_Paulo_2018_202_cropped.jpg"
+  ],
+  "notes": "One of five adjoining footprints of the former Banco do Brasil headquarters. The outline and 115.09 m height come from OpenStreetMap. Colors are approximate.",
+  "sections": [
+    {"outline":[[-23.5449196,-46.6350701],[-23.5449535,-46.6349976],[-23.5449726,-46.6350111],[-23.5449568,-46.6350425],[-23.5449463,-46.6350643],[-23.5450805,-46.6351553],[-23.5450569,-46.6351974],[-23.5449127,-46.6351023],[-23.5449278,-46.6350755]],"top":115.09,"wall":"#ddcdae","roofColor":"#9c9383","windows":"separate"}
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "source": "OpenStreetMap contributors",
+  "license": "ODbL",
+  "read": "2026-12-27",
+  "timeZone": "America/New_York",
+  "raised": {},
+  "buried": [],
+  "shops": [
+    {
+      "id": "n11581706139",
+      "name": "Publix",
+      "kind": "supermarket",
+      "at": [
+        26.60946,
+        -81.65087
+      ],
+      "address": "1324 Homestead Road North",
+      "website": "https://www.publix.com/locations/1443",
+      "hours": "Mo-Su 07:00-22:00"
+    },
+    {
+      "id": "n12853605002",
+      "name": "Chipotle",
+      "kind": "fast_food",
+      "at": [
+        26.6168,
+        -81.66877
+      ],
+      "cuisine": "mexican",
+      "address": "2722 4th Street West"
+    },
+    {
+      "id": "n12853605003",
+      "name": "Starbucks",
+      "kind": "cafe",
+      "at": [
+        26.61678,
+        -81.67011
+      ],
+      "cuisine": "coffee_shop",
+      "address": "350 Hanna Avenue North"
+    },
+    {
+      "id": "n13901868034",
+      "name": "Varce Jewelry",
+      "kind": "jewelry",
+      "at": [
+        26.61757,
+        -81.71395
+      ],
+      "address": "4316 Lee Boulevard",
+      "hours": "Mo-Sa 09:00-18:00",
+      "checked": "2026-06-01"
+    },
+    {
+      "id": "n3291888445",
+      "name": "Subway",
+      "kind": "fast_food",
+      "at": [
+        26.61756,
+        -81.71357
+      ],
+      "cuisine": "sandwich"
+    },
+    {
+      "id": "n3291888487",
+      "name": "Subway",
+      "kind": "fast_food",
+      "at": [
+        26.61788,
+        -81.67084
+      ],
+      "cuisine": "sandwich",
+      "address": "2802 Lee Boulevard",
+      "website": "https://restaurants.subway.com/united-states/fl/lehigh/2802-lee-blvd",
+      "hours": "Mo-Fr 07:00-22:00; Sa-Su 08:00-22:00"
+    },
+    {
+      "id": "n3291888665",
+      "name": "Papa John's",
+      "kind": "fast_food",
+      "at": [
+        26.61489,
+        -81.65537
+      ],
+      "cuisine": "pizza",
+      "address": "1416-1418 Lee Boulevard",
+      "website": "https://locations.papajohns.com/united-states/fl/33936/lehigh-acres/1416-1418-lee-boulevard",
+      "hours": "Mo-Th 09:30-24:00; Fr-Sa 09:30-01:00; Su 09:30-24:00"
+    },
+    {
+      "id": "n3389948125",
+      "name": "CAJUOL",
+      "kind": "restaurant",
+      "at": [
+        26.60913,
+        -81.65324
+      ],
+      "cuisine": "american",
+      "address": "1315 Homestead Road North",
+      "hours": "Su-Mo 01:00-19:00, Tu-Fr 10:00-16:00"
+    },
+    {
+      "id": "n4683540110",
+      "name": "ALDI",
+      "kind": "supermarket",
+      "at": [
+        26.61674,
+        -81.67121
+      ],
+      "address": "2803 Lee Boulevard",
+      "website": "https://stores.aldi.us/fl/lehigh-acres/2803-lee-blvd",
+      "hours": "Mo-Sa 09:00-21:00, Su 10:00-20:00"
+    },
+    {
+      "id": "n8400932439",
+      "name": "Family Dollar",
+      "kind": "variety_store",
+      "at": [
+        26.61661,
+        -81.69149
+      ]
+    },
+    {
+      "id": "n8855656074",
+      "name": "Speedway",
+      "kind": "convenience",
+      "at": [
+        26.6095,
+        -81.65368
+      ],
+      "address": "1351 Homestead Road North"
+    },
+    {
+      "id": "w1155354028",
+      "name": "McDonald's",
+      "kind": "fast_food",
+      "at": [
+        26.60684,
+        -81.65052
+      ],
+      "cuisine": "burger",
+      "address": "1245 Homestead Road North",
+      "website": "https://www.mcdonalds.com/us/en-us/location/6303.html",
+      "hours": "24/7",
+      "checked": "2024-02-01"
+    },
+    {
+      "id": "w322421609",
+      "name": "Advance Auto Parts",
+      "kind": "car_parts",
+      "at": [
+        26.61664,
+        -81.68264
+      ],
+      "website": "https://stores.advanceautoparts.com/fl/lehigh-acres/403-sunshine-blvd"
+    },
+    {
+      "id": "w322421614",
+      "name": "AutoZone",
+      "kind": "car_parts",
+      "at": [
+        26.61672,
+        -81.67354
+      ],
+      "website": "https://www.autozone.com/locations/fl/lehigh-acres/2903-lee-blvd.html"
+    },
+    {
+      "id": "w322421616",
+      "name": "Taco Bell",
+      "kind": "fast_food",
+      "at": [
+        26.61774,
+        -81.66947
+      ],
+      "cuisine": "tex-mex",
+      "address": "2714 Lee Boulevard",
+      "website": "https://locations.tacobell.com/fl/lehigh-acres/2714-lee-blvd.html",
+      "hours": "Mo-We 07:00-03:00; Th 07:00-04:00; Fr-Sa 07:00-05:00; Su 07:00-03:00"
+    },
+    {
+      "id": "w322421617",
+      "name": "Popeyes",
+      "kind": "fast_food",
+      "at": [
+        26.61775,
+        -81.66892
+      ],
+      "cuisine": "chicken",
+      "address": "2710 Lee Boulevard",
+      "website": "https://www.popeyes.com/store-locator/store/restaurant_82514",
+      "hours": "10:30-22:00"
+    },
+    {
+      "id": "w322421618",
+      "name": "Dunkin'",
+      "kind": "fast_food",
+      "at": [
+        26.61768,
+        -81.66833
+      ],
+      "cuisine": "donut;coffee_shop",
+      "address": "2706 Lee Boulevard",
+      "website": "https://locations.dunkindonuts.com/en/fl/lehigh-acres/2706-lee-blvd/342150",
+      "hours": "04:00-21:00"
+    },
+    {
+      "id": "w322421619",
+      "name": "Perkins",
+      "kind": "restaurant",
+      "at": [
+        26.6176,
+        -81.66769
+      ],
+      "cuisine": "american"
+    },
+    {
+      "id": "w322421632",
+      "name": "Wendy's",
+      "kind": "fast_food",
+      "at": [
+        26.61402,
+        -81.66354
+      ],
+      "cuisine": "burger",
+      "address": "2501 Lee Boulevard",
+      "website": "https://locations.wendys.com/united-states/fl/lehigh-acres/2501-lee-boulevard",
+      "hours": "08:00-00:00"
+    },
+    {
+      "id": "w322421651",
+      "name": "Walmart Supercenter",
+      "kind": "supermarket",
+      "at": [
+        26.61483,
+        -81.66707
+      ],
+      "address": "2523 Lee Boulevard",
+      "website": "https://www.walmart.com/store/2237-lehigh-acres-fl",
+      "hours": "Mo-Su 06:00-24:00"
+    },
+    {
+      "id": "w322421655",
+      "name": "CVS Pharmacy",
+      "kind": "pharmacy",
+      "at": [
+        26.61502,
+        -81.65381
+      ],
+      "website": "https://www.cvs.com/store-locator/lehigh-acres-fl-pharmacies/1350-lee-blvd-lehigh-acres-fl-33936/storeid=1807"
+    },
+    {
+      "id": "w629541768",
+      "name": "Culver's",
+      "kind": "fast_food",
+      "at": [
+        26.61442,
+        -81.6642
+      ],
+      "cuisine": "burger",
+      "address": "2511 Lee Boulevard",
+      "website": "https://www.culvers.com/restaurants/lehigh-acres-fl-lee-blvd",
+      "hours": "Mo-Su 10:00-24:00",
+      "checked": "2024-06-09"
+    }
+  ]
+}

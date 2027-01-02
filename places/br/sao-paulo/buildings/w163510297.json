@@ -1,0 +1,22 @@
+{
+  "id": "w163510297",
+  "name": "Acesso à Estação Vila Olímpia",
+  "by": "Iucarassi",
+  "shapeSources": [
+    "https://www.openstreetmap.org/way/163510297",
+    "https://www.openstreetmap.org/way/974106487",
+    "https://www.openstreetmap.org/way/228075926",
+    "https://commons.wikimedia.org/wiki/File:Inaugura%C3%A7%C3%A3o_da_esta%C3%A7%C3%A3o_CPTM_Vila_Ol%C3%ADmpia_Sustent%C3%A1vel_(51218092611).jpg",
+    "https://commons.wikimedia.org/wiki/File:Entrada_Esta%C3%A7%C3%A3o_Vila_Ol%C3%ADmpia.jpg"
+  ],
+  "notes": "The upper screen and roof leave the lower level open. Bicycle parking below has its own footprint. Dimensions, heights and colors are estimates from the mapped outline and photographs.",
+  "sections": [
+    {"outline":[[-23.5938758,-46.6919722],[-23.5934904,-46.6919435],[-23.5934808,-46.6920966],[-23.5938662,-46.6921252]],"base":9.49,"top":9.8,"wall":"#c7c4b8","roofColor":"#c7c4b8","windows":"none"},
+    {"outline":[[-23.5938738,-46.6919752],[-23.5938695,-46.6919749],[-23.5938692,-46.6919794],[-23.5938735,-46.6919797]],"top":9.55,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.5934963,-46.6919471],[-23.593492,-46.6919468],[-23.5934917,-46.6919513],[-23.593496,-46.6919516]],"top":9.55,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.5938728,-46.6919762],[-23.5934928,-46.6919479],[-23.5934927,-46.6919503],[-23.5938727,-46.6919786]],"base":2.92,"top":9.49,"wall":"#4c636a","roofColor":"#4c636a","windows":"glass"},
+    {"outline":[[-23.5938649,-46.6921175],[-23.5938606,-46.6921171],[-23.5938603,-46.6921216],[-23.5938646,-46.692122]],"top":9.55,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.5934874,-46.6920894],[-23.5934831,-46.6920891],[-23.5934828,-46.6920936],[-23.5934871,-46.6920939]],"top":9.55,"wall":"#949ba1","roofColor":"#949ba1","windows":"none"},
+    {"outline":[[-23.5938639,-46.6921185],[-23.5934839,-46.6920902],[-23.5934838,-46.6920926],[-23.5938638,-46.6921208]],"base":2.92,"top":9.49,"wall":"#4c636a","roofColor":"#4c636a","windows":"glass"}
+  ]
+}

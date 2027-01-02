@@ -1,0 +1,14 @@
+{
+  "id": "w904339156",
+  "name": "Building",
+  "by": "unbowedgod",
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/way/904339156/full.json",
+    "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_A_2018_LAS_2019/ept.json",
+    "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPPlus/ImageServer/exportImage?bbox=-81.7120799,26.6283009,-81.7115574,26.628768&bboxSR=4326&imageSR=4326&size=480,480&adjustAspectRatio=false&format=jpg&compressionQuality=95&interpolation=RSP_BilinearInterpolation&f=image"
+  ],
+  "notes": "Survey A canopy correction from 15 m. The 2018 cloud extends from ground through foliage to 18 m. The aerial shows a low L-shaped pitched roof in that location. The replacement height, roof form and colors are estimates. The mapped outline is retained.",
+  "sections": [
+    {"outline": [[26.6286173, -81.7118914], [26.6284714, -81.7118874], [26.6284686, -81.7117317], [26.6285658, -81.7117328], [26.6285652, -81.7118085], [26.6286195, -81.7118086]], "base": 0, "top": 5.25, "roof": "gable", "wall": "#dcd6c9", "roofColor": "#9a958d", "windows": "separate", "roofHeight": 1.85}
+  ]
+}

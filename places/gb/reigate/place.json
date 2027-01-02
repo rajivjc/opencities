@@ -1,0 +1,177 @@
+{
+  "id": "gb/reigate",
+  "name": "Reigate",
+  "region": "England",
+  "country": "United Kingdom",
+  "names": {
+    "zh": {
+      "name": "Reigate",
+      "region": "英格兰"
+    },
+    "es": {
+      "name": "Reigate",
+      "region": "Inglaterra"
+    },
+    "fr": {
+      "name": "Reigate",
+      "region": "Angleterre"
+    },
+    "ja": {
+      "name": "Reigate",
+      "region": "イングランド"
+    },
+    "de": {
+      "name": "Reigate",
+      "region": "England"
+    },
+    "pt": {
+      "name": "Reigate",
+      "region": "Inglaterra"
+    },
+    "it": {
+      "name": "Reigate",
+      "region": "Inghilterra"
+    },
+    "ko": {
+      "name": "라이게이트",
+      "region": "잉글랜드"
+    },
+    "hi": {
+      "name": "Reigate",
+      "region": "England"
+    },
+    "pl": {
+      "name": "Reigate",
+      "region": "Anglia"
+    },
+    "ru": {
+      "name": "Reigate",
+      "region": "Англия"
+    },
+    "he": {
+      "name": "Reigate",
+      "region": "אנגליה"
+    },
+    "fi": {
+      "name": "Reigate",
+      "region": "Englanti"
+    },
+    "ar": {
+      "name": "Reigate",
+      "region": "إنجلترا"
+    },
+    "id": {
+      "name": "Reigate",
+      "region": "England"
+    },
+    "tr": {
+      "name": "Reigate",
+      "region": "İngiltere"
+    },
+    "vi": {
+      "name": "Reigate",
+      "region": "Anh"
+    },
+    "ne": {
+      "name": "Reigate",
+      "region": "England"
+    }
+  },
+  "kind": "city",
+  "center": [
+    51.23766,
+    -0.20569
+  ],
+  "reach": 3500,
+  "population": 22123,
+  "populationSource": "https://www.openstreetmap.org/node/1692549353",
+  "qualifies": "Reigate has about 22,123 people.",
+  "osm": "node/1692549353",
+  "wikidata": "Q1018418",
+  "style": "london",
+  "maintainers": [
+    "maldoteth"
+  ],
+  "photos": [
+    700,
+    1610,
+    3675
+  ],
+  "counts": {
+    "mapped": 14024,
+    "drawn": 15673,
+    "sections": 43804,
+    "bridges": 18,
+    "trees": 90000,
+    "mappedTrees": 472,
+    "measured": 15562,
+    "notMeasured": 223,
+    "scanned": 1649,
+    "chimneys": 18519,
+    "guessed": 223
+  },
+  "relief": 162,
+  "built": "2026-12-26",
+  "added": "2026-12-26",
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Environment Agency, National LIDAR Programme",
+      "license": "OGL-UK-3.0",
+      "url": "https://www.data.gov.uk/dataset/f0db0249-f17b-4036-9e65-309148c97ce4/national-lidar-programme",
+      "used": "Heights of the ground, roofs, chimneys and trees. Contains public sector information licensed under the Open Government Licence v3.0"
+    },
+    {
+      "name": "Surrey County Council, Surrey Air Survey",
+      "license": "ODbL-1.0",
+      "url": "https://wiki.openstreetmap.org/wiki/Surrey_Air_Survey",
+      "used": "Photos of the ground and roof colors"
+    },
+    {
+      "name": "maldoteth",
+      "license": "MIT",
+      "url": "https://github.com/maldoteth/world-walk/blob/main/tools/england/reigate_priory.py",
+      "used": "Shape of Reigate Priory"
+    },
+    {
+      "name": "maldoteth",
+      "license": "MIT",
+      "url": "https://github.com/maldoteth/world-walk/blob/main/tools/england/reigate_heath_mill.py",
+      "used": "Shape of Reigate Heath Windmill"
+    }
+  ],
+  "landmarks": [
+    {"id":"w49286547","name":"Reigate Priory","names":{},"wikidata":"Q17527632"},
+    {"id":"w550011949","name":"St Mary Magdalene","names":{},"wikidata":"Q17547872"},
+    {"id":"w372602350","name":"Reigate Town Hall","wikidata":"Q26551495","names":{}},
+    {"id":"w549992529","name":"Reigate Heath Windmill","wikidata":"Q7310080","names":{}},
+    {"id":"w40991100","name":"Gatton Hall","wikidata":"Q26658380","names":{}}
+  ],
+  "view": {
+    "at": [
+      51.23477,
+      -0.206337
+    ],
+    "facing": 2,
+    "distance": 175,
+    "rise": 0.2
+  },
+  "walk": {
+    "at": [
+      51.238005,
+      -0.209755
+    ],
+    "facing": 121
+  },
+  "photoSpots": {
+    "near": [
+      51.238005,
+      -0.209755
+    ]
+  }
+}

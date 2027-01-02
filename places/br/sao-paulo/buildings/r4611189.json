@@ -1,0 +1,29 @@
+{
+  "id": "r4611189",
+  "name": "Mosteiro de São Bento",
+  "by": "Iucarassi",
+  "shapeSources": [
+    "https://www.openstreetmap.org/relation/4611189",
+    "https://www.openstreetmap.org/way/340291912",
+    "https://sites.usp.br/patrimoniohistorico/largo-de-sao-bento/",
+    "https://commons.wikimedia.org/wiki/File:D%C3%A9cada_de_2000_Mosteiro_Sao_Bento.png",
+    "https://commons.wikimedia.org/wiki/File:2018-11-15_-_Mosteiro_de_S%C3%A3o_Bento_(S%C3%A3o_Paulo)_-_027.jpg",
+    "https://commons.wikimedia.org/wiki/File:Mosteiro_de_Sao_Bento,_Sao_Paulo.jpg",
+    "https://commons.wikimedia.org/wiki/File:Mosteiro_S%C3%A3o_Bento_-_panoramio.jpg"
+  ],
+  "notes": "Two courtyards remain open between the school and the cloister. The map gives the approximate height of the complex. The stepped wings, turret, wall and colors are estimated from the site plan and open photographs.",
+  "sections": [
+    {"outline":[[-23.5436445,-46.6344698],[-23.5436999,-46.6343555],[-23.5435892,-46.6342916],[-23.5435338,-46.634406]],"top":21.53,"wall":"#bd8161","roofColor":"#995e45","windows":"separate","roof":"gable","roofHeight":4.72},
+    {"outline":[[-23.5436999,-46.6343555],[-23.5438541,-46.634037],[-23.5437434,-46.6339732],[-23.5435892,-46.6342916]],"top":21.64,"wall":"#d6ad7d","roofColor":"#995e45","windows":"separate","roof":"gable","roofHeight":3.76},
+    {"outline":[[-23.5435338,-46.634406],[-23.5435936,-46.6342825],[-23.5433653,-46.634151],[-23.5433055,-46.6342744]],"top":20.46,"wall":"#d6ad7d","roofColor":"#995e45","windows":"separate","roof":"gable","roofHeight":3.73},
+    {"outline":[[-23.5433186,-46.6342473],[-23.5433865,-46.6341071],[-23.5431212,-46.6339542],[-23.5430533,-46.6340944]],"top":18.95,"wall":"#d6ad7d","roofColor":"#995e45","windows":"separate","roof":"gable","roofHeight":3.72},
+    {"outline":[[-23.5430381,-46.6341256],[-23.5430748,-46.6340498],[-23.5429482,-46.6339769],[-23.5429115,-46.6340527]],"top":17.27,"wall":"#d6ad7d","roofColor":"#995e45","windows":"separate","roof":"gable","roofHeight":3.31},
+    {"outline":[[-23.5430748,-46.6340498],[-23.5431933,-46.6338052],[-23.5430986,-46.6337506],[-23.5429802,-46.6339953]],"top":17.59,"wall":"#d6ad7d","roofColor":"#995e45","windows":"separate","roof":"gable","roofHeight":3.63},
+    {"outline":[[-23.5434683,-46.6342103],[-23.5436213,-46.6338944],[-23.5434807,-46.6338133],[-23.5433276,-46.6341293]],"top":21.13,"wall":"#d6ad7d","roofColor":"#995e45","windows":"separate","roof":"gable","roofHeight":5.01},
+    {"outline":[[-23.5435936,-46.6342825],[-23.5436636,-46.6341378],[-23.5435384,-46.6340656],[-23.5434683,-46.6342103]],"top":11.34,"wall":"#d6ad7d","roofColor":"#756c5e","windows":"separate","roof":"gable","roofHeight":2.15},
+    {"outline":[[-23.5437307,-46.6339995],[-23.5437467,-46.6339664],[-23.5436214,-46.6338942],[-23.5436054,-46.6339273]],"top":20.03,"wall":"#d6ad7d","roofColor":"#995e45","windows":"separate","roof":"gable","roofHeight":3.44},
+    {"outline":[[-23.5434218,-46.6339367],[-23.5434249,-46.6339302],[-23.5431962,-46.6337984],[-23.5431931,-46.6338049]],"top":6.42,"wall":"#d6ad7d","roofColor":"#774e3e","windows":"none"},
+    {"outline":[[-23.5438003,-46.6341555],[-23.5438176,-46.6341197],[-23.5437838,-46.6341002],[-23.5437665,-46.634136]],"top":18.56,"wall":"#b9b1a0","roofColor":"#d6ccba","windows":"separate"},
+    {"outline":[[-23.5437906,-46.6341425],[-23.5438024,-46.6341183],[-23.5437801,-46.6341054],[-23.5437684,-46.6341297]],"top":27.9,"wall":"#b9b1a0","roofColor":"#d6ccba","windows":"none","base":18.56,"roof":"pointed","roofHeight":3.18}
+  ]
+}

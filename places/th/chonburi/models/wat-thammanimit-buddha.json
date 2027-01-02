@@ -1,0 +1,17 @@
+{
+  "id": "wat-thammanimit-buddha",
+  "name": "Golden Buddha of Wat Thammanimit",
+  "building": "w1278476046",
+  "by": "MrBigleg",
+  "at": [
+    13.37723,
+    101.00121
+  ],
+  "source": "https://www.openstreetmap.org/way/1278476046",
+  "license": "ODbL-1.0",
+  "near": true,
+  "replaces": [],
+  "notes": "Only the plain base is drawn, about 5 m high, as wide as the outline on the map. Its height and colors are estimated from https://commons.wikimedia.org/wiki/File:Wat_Tham_Nimit_Chonburi_Thailand.JPG and https://commons.wikimedia.org/wiki/File:พระพุทธมงคลนิมิตต์.jpg. The golden Buddha on it was rebuilt from 1971 (https://mgronline.com/local/detail/9660000055257). It is a modern statue, so it is left out.",
+  "corners": [45,-10,90,-131,0,-50,0,34,0,131,0,50,-82,-34,-177,0,34,0,130,-34,50,0,34,0,-49,0,142,-140,0,-54,0,28,0,140,0,54,-81,-28,-207,0,28,0,140,-28,54,0,28,0],
+  "faces": [["#e6e4dc","plain",0,1,2,0,2,3,1,4,5,1,5,2,4,6,7,4,7,5,6,0,3,6,3,7,3,2,5,3,5,7,1,6,4,1,0,6],["#d3c7a6","plain",8,9,10,8,10,11,9,12,13,9,13,10,12,14,15,12,15,13,14,8,11,14,11,15,11,10,13,11,13,15,12,9,8,12,8,14]]
+}

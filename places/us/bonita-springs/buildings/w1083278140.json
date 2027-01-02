@@ -1,0 +1,66 @@
+{
+  "id": "w1083278140",
+  "name": "House",
+  "by": "unbowedgod",
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/way/1083278140/full.json",
+    "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPPlus/ImageServer/exportImage?bbox=-81.78337407,26.34824998,-81.78247203,26.34905846&bboxSR=4326&imageSR=4326&size=640,640&adjustAspectRatio=false&format=jpg&compressionQuality=95&interpolation=RSP_BilinearInterpolation&f=image",
+    "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_B_2018_LAS_2019/ept.json"
+  ],
+  "notes": "Survey B recorded high canopy across the footprint and beyond it. The later NAIP image shows a low roof in line with its neighbors. Ridge height, pitch and colors estimated from nearby low buildings. Checked 2026-12-27.",
+  "sections": [
+    {
+      "outline": [
+        [
+          26.34860438,
+          -81.78294063
+        ],
+        [
+          26.34860438,
+          -81.78288049
+        ],
+        [
+          26.34871667,
+          -81.78288049
+        ],
+        [
+          26.34871667,
+          -81.78294063
+        ]
+      ],
+      "top": 4.1,
+      "wall": "#d4ccbe",
+      "roofColor": "#a5a5a1",
+      "windows": "separate",
+      "roof": "gable",
+      "roofHeight": 1.05
+    },
+    {
+      "outline": [
+        [
+          26.34860169,
+          -81.78297421
+        ],
+        [
+          26.34860169,
+          -81.78294063
+        ],
+        [
+          26.34867625,
+          -81.78294063
+        ],
+        [
+          26.34867625,
+          -81.78297421
+        ]
+      ],
+      "top": 3.3,
+      "wall": "#d4ccbe",
+      "roofColor": "#b4b4af",
+      "windows": "separate",
+      "roof": "slope",
+      "roofHeight": 0.45,
+      "slopeToward": 270
+    }
+  ]
+}

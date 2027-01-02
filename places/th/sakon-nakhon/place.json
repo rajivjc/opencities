@@ -1,0 +1,129 @@
+{
+  "id": "th/sakon-nakhon",
+  "name": "Sakon Nakhon",
+  "region": "Sakon Nakhon Province",
+  "country": "Thailand",
+  "names": {
+    "zh": {
+      "name": "色军",
+      "region": "沙功那空府"
+    },
+    "fr": {
+      "name": "Sakon Nakhon",
+      "region": "Sakon Nakhon"
+    },
+    "ja": {
+      "name": "サコンナコーン",
+      "region": "サコンナコーン県"
+    },
+    "ru": {
+      "name": "Сакон Накхон",
+      "region": "Саконнакхон"
+    },
+    "th": {
+      "name": "สกลนคร",
+      "region": "จังหวัดสกลนคร"
+    },
+    "de": {
+      "name": "Sakon Nakhon",
+      "region": "Sakon Nakhon"
+    }
+  },
+  "kind": "city",
+  "center": [
+    17.158,
+    104.15
+  ],
+  "reach": 2500,
+  "elevation": 160.3,
+  "population": 53100,
+  "populationSource": "https://www.openstreetmap.org/relation/18156178",
+  "qualifies": "Sakon Nakhon has about 53,100 people.",
+  "osm": "relation/18156178",
+  "wikidata": "Q1012639",
+  "style": "isan",
+  "maintainers": [
+    "MrBigleg"
+  ],
+  "photos": null,
+  "counts": {
+    "mapped": 261,
+    "drawn": 16736,
+    "recorded": 12817,
+    "floors": 6,
+    "guessed": 3913,
+    "sections": 71,
+    "bridges": 0,
+    "trees": 53922,
+    "mappedTrees": 0,
+    "canopy": 53922
+  },
+  "relief": 20,
+  "built": "2026-12-27",
+  "added": "2026-12-27",
+  "view": {
+    "at": [
+      17.16446,
+      104.1528
+    ],
+    "facing": 70,
+    "distance": 190,
+    "rise": 0.25
+  },
+  "walk": {
+    "at": [
+      17.16467,
+      104.15265
+    ],
+    "facing": 120,
+    "rise": -0.35
+  },
+  "landmarks": [
+    {"id":"w1451636580","name":"Phra That Choeng Chum","wikidata":"Q2484362","names":{"de":"Wat Phra That Choeng Chum","th":"พระธาตุเชิงชุม"}},
+    {"id":"n5744746389","name":"Sakon Nakhon City Gate","names":{"th":"ประตูเมืองสกลนคร"}},
+    {"id":"w1450972271","name":"Phra That Dum","names":{"th":"พระธาตุดุม"}},
+    {"id":"w1443908528","name":"Achan Man Phurithatto Museum","names":{"th":"พิพิธภัณฑ์อาจารย์มั่น ภูริทัตโต"}},
+    {"id":"w1443908529","name":"Phu Phan Museum","names":{"th":"พิพิธภัณฑ์ภูพาน"}}
+  ],
+  "private": [
+    "n6841621260"
+  ],
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights along the water"
+    },
+    {
+      "name": "OpenGeoHub, GEDTM30 v1.2, edited by OpenCities",
+      "license": "CC BY 4.0",
+      "url": "https://zenodo.org/records/18887460",
+      "used": "Ground heights"
+    },
+    {
+      "name": "Overture Maps Foundation, from Microsoft Global ML Building Footprints and Google Open Buildings",
+      "license": "ODbL-1.0 (Microsoft); CC BY 4.0, also offered under ODbL-1.0 (Google)",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "used": "Houses that OpenStreetMap doesn't have"
+    },
+    {
+      "name": "ESA WorldCover project 2021, contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium",
+      "license": "CC BY 4.0",
+      "url": "https://esa-worldcover.org/en/data-access",
+      "used": "Where there is farmland, and where wild trees stand"
+    },
+    {
+      "name": "Google Research, Open Buildings 2.5D Temporal (2023)",
+      "license": "CC BY 4.0, also offered under ODbL-1.0",
+      "url": "https://sites.research.google/gr/open-buildings/temporal/",
+      "used": "Heights that nobody recorded"
+    }
+  ]
+}

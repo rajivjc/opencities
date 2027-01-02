@@ -1,0 +1,90 @@
+{
+  "id": "w98735260",
+  "name": "Building in Arroios",
+  "by": "ee02217",
+  "shapeSources": [
+    "https://dados.gov.pt/pt/datasets/ortofotos-25-cm-portugal-continental-2025/",
+    "https://www.openstreetmap.org/way/98735260"
+  ],
+  "notes": "The heights and the slopes of the roof are measured in the national laser scan of 2024 (height models of 50 cm), and the colors are from the official aerial photo of 2025. The outline is OpenStreetMap's. The corner is rounded as in that photo.",
+  "sections": [
+    {
+      "outline": [
+        [
+          38.7329072,
+          -9.1355677
+        ],
+        [
+          38.7328713,
+          -9.1355717
+        ],
+        [
+          38.7328636,
+          -9.135471
+        ],
+        [
+          38.7328996,
+          -9.1354658
+        ]
+      ],
+      "top": 20.5,
+      "roof": "slope",
+      "roofHeight": 2.0,
+      "slopeToward": 3,
+      "roofColor": "#96604d"
+    },
+    {
+      "outline": [
+        [
+          38.7328812,
+          -9.1357093
+        ],
+        [
+          38.7328713,
+          -9.1355717
+        ],
+        [
+          38.7329072,
+          -9.1355677
+        ],
+        [
+          38.7329135,
+          -9.1356558
+        ],
+        [
+          38.7329135,
+          -9.1356627
+        ],
+        [
+          38.7329126,
+          -9.1356702
+        ],
+        [
+          38.7329108,
+          -9.1356771
+        ],
+        [
+          38.7329081,
+          -9.135684
+        ],
+        [
+          38.7329045,
+          -9.1356897
+        ],
+        [
+          38.7329005,
+          -9.1356949
+        ],
+        [
+          38.732896,
+          -9.1356989
+        ]
+      ],
+      "top": 20.5,
+      "roof": "slope",
+      "roofHeight": 2.0,
+      "slopeToward": 3,
+      "roofColor": "#77564b"
+    }
+  ]
+}

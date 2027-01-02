@@ -1,0 +1,96 @@
+{
+  "id": "w396770476",
+  "name": "Building on Rua António Pedro",
+  "by": "ee02217",
+  "shapeSources": [
+    "https://dados.gov.pt/pt/datasets/ortofotos-25-cm-portugal-continental-2025/",
+    "https://github.com/ee02217/opencities/blob/pr-pictures/lisbon-clay-roofs-ee02217-cc-by-4.0.jpg",
+    "https://www.openstreetmap.org/way/396770476"
+  ],
+  "notes": "The heights and the slopes of the roof are measured in the national laser scan of 2024 (height models of 50 cm), and the colors are from the official aerial photo of 2025. The outline is OpenStreetMap's.",
+  "sections": [
+    {
+      "outline": [
+        [
+          38.7293813,
+          -9.135715
+        ],
+        [
+          38.7291918,
+          -9.1357323
+        ],
+        [
+          38.7291895,
+          -9.1356903
+        ],
+        [
+          38.7293786,
+          -9.135673
+        ]
+      ],
+      "top": 22.5,
+      "roof": "slope",
+      "roofHeight": 5.0,
+      "slopeToward": 288,
+      "roofColor": "#ce947b"
+    },
+    {
+      "outline": [
+        [
+          38.729194,
+          -9.1357709
+        ],
+        [
+          38.7291918,
+          -9.1357323
+        ],
+        [
+          38.7293813,
+          -9.135715
+        ],
+        [
+          38.7293827,
+          -9.1357421
+        ],
+        [
+          38.7293602,
+          -9.1357421
+        ],
+        [
+          38.7293602,
+          -9.1357536
+        ]
+      ],
+      "top": 20.5,
+      "roof": "slope",
+      "roofHeight": 4.5,
+      "slopeToward": 288,
+      "roofColor": "#ce947b"
+    },
+    {
+      "outline": [
+        [
+          38.7293786,
+          -9.135673
+        ],
+        [
+          38.7291895,
+          -9.1356903
+        ],
+        [
+          38.7291851,
+          -9.135604
+        ],
+        [
+          38.7293737,
+          -9.1355867
+        ]
+      ],
+      "top": 21.5,
+      "roof": "slope",
+      "roofHeight": 4.5,
+      "slopeToward": 95,
+      "roofColor": "#ce947b"
+    }
+  ]
+}

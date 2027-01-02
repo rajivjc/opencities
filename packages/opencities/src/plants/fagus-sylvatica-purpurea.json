@@ -1,0 +1,9 @@
+{
+  "id": "fagus-sylvatica-purpurea",
+  "name": "Copper beech",
+  "scientific": "Fagus sylvatica 'Purpurea'",
+  "parent": "fagus",
+  "shape": "round",
+  "leaves": "red",
+  "alsoCalled": ["Fagus purpurea", "Fagus sylvatica 'Atropurpurea'", "Fagus sylvatica 'Atropunicea'"]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "w682494139",
+  "name": "Dolphin Key Resort",
+  "by": "unbowedgod",
+  "facts": {
+    "height": {
+      "value": 7.1,
+      "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_A_2018_LAS_2019/ept-data/10-467-493-510.laz",
+      "checked": "2026-12-26"
+    }
+  },
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/way/682494139/full.json",
+    "https://www.fisheries.noaa.gov/inport/item/59066",
+    "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_A_2018_LAS_2019/ept-data/10-466-493-510.laz",
+    "https://dolphinkeyresort.com/",
+    "https://dolphinkeyresort.com/wp-content/uploads/2024/06/dolphin-key-courtyard-550x824.jpg"
+  ],
+  "notes": "The two long wings of this OSM way have shallow gabled roofs with ridges near 8.4 m above datum and local ground near 1.3 m. The northwest corner has a lower flat roof. Wing junctions and eaves are approximate. Colors and windows are estimated from the resort courtyard photo. The restaurant, service building and detached hotel wing retain their own map outlines.",
+  "sections": [
+    {
+      "outline": [
+        [26.5605761, -81.9454474],
+        [26.5606414, -81.9454469],
+        [26.560641, -81.9453749],
+        [26.5606404, -81.9452874],
+        [26.5606279, -81.9452875],
+        [26.5606277, -81.9452623],
+        [26.56053953, -81.94526315],
+        [26.56054042, -81.94544696]
+      ],
+      "top": 4.8,
+      "roof": "flat",
+      "wall": "#f0eada",
+      "roofColor": "#c4c0b7",
+      "windows": "separate"
+    },
+    {
+      "outline": [
+        [26.56054042, -81.94544696],
+        [26.56053953, -81.94526315],
+        [26.5604827, -81.9452649],
+        [26.56048383, -81.94544998]
+      ],
+      "top": 5.8,
+      "roof": "flat",
+      "wall": "#f0eada",
+      "roofColor": "#b5b2aa",
+      "windows": "separate"
+    },
+    {
+      "outline": [
+        [26.5598996, -81.945455],
+        [26.56048383, -81.94544998],
+        [26.5604827, -81.9452649],
+        [26.5602826, -81.9452665],
+        [26.5600486, -81.9452685],
+        [26.5599065, -81.9452696],
+        [26.5598984, -81.9452697],
+        [26.5598984, -81.9452744]
+      ],
+      "top": 7.1,
+      "roof": "gable",
+      "roofHeight": 1.55,
+      "wall": "#f0eada",
+      "roofColor": "#a4a199",
+      "windows": "separate"
+    },
+    {
+      "outline": [
+        [26.5606277, -81.9452623],
+        [26.5606381, -81.9452622],
+        [26.5606378, -81.9452188],
+        [26.5606493, -81.9452187],
+        [26.5606458, -81.9446879],
+        [26.5606457, -81.944679],
+        [26.5606065, -81.9446793],
+        [26.5605416, -81.9446798],
+        [26.5604788, -81.9446803],
+        [26.5604794, -81.9447684],
+        [26.5604823, -81.9451989],
+        [26.5604827, -81.9452649],
+        [26.56053953, -81.94526315]
+      ],
+      "top": 7.1,
+      "roof": "gable",
+      "roofHeight": 1.55,
+      "wall": "#f0eada",
+      "roofColor": "#a4a199",
+      "windows": "separate"
+    },
+    {
+      "outline": [
+        [26.5606065, -81.9446793],
+        [26.5606064, -81.9446617],
+        [26.5605414, -81.9446622],
+        [26.5605416, -81.9446798]
+      ],
+      "top": 5.65,
+      "roof": "flat",
+      "wall": "#f0eada",
+      "roofColor": "#bdb8ac",
+      "windows": "none"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+# What we learned building Gdańsk
+
+## Heights
+
+- **Look for a map's reach as a circle.** `reach` is a distance from the center, not half of a square. In Gdańsk, Westerplatte is north-east of the old town and Oliwa is north-west, so a center in the old town lost Oliwa's cathedral. Moving the center 2 km north-west kept both.
+
+## Shapes
+
+- **Flat faces can be fitted, even when they lean.** The tower of the Museum of the Second World War in Gdańsk is a leaning block with eight corners. A plane fitted to each face in the surface model, and the points where three planes meet, gave its corners, with the tip within 0.3 m of the published height. The side that leans outward can't be seen from above, so it joins the measured corners. `site/scripts/art/gdansk-museum.mjs` draws it.
+- **Look at the grid before you call a height wrong.** In Gdańsk, 13 heights disagreed with the survey office's one number per building. The 0.5 m grid showed that the map was right about the height of four of them, because one middle number reads low for a tower with low wings and high for a small building beside a tall one. `measured` in `site/scripts/art/gdansk.mjs` corrects the rest, wing by wing.
+- **Read a gable's ledges from the scan before you trust a photo.** At the Green Gate in Gdańsk, a guess from photos put the eaves 3.7 m too high. In the 0.5 m grid, every ledge is a flat step, at 13.7, 17.5, 21.1 and 23.5 m, and a straight-on photo then fits them all with one scale. `site/scripts/art/gdansk-green-gate.mjs` draws it.
+- **Set a sloping street against the map's ground, not the real one.** The map's ground is a 32 m grid, so Mariacka Street falls about 7 m on it and 2 m in reality. Each house and terrace takes its height from the map's ground in front of it, and walls go on down below the street. `site/scripts/art/gdansk-mariacka.mjs` draws the houses, and `gdansk-mariacka-terraces.mjs` the terraces.
+- **Make outdoor steps low instead of making a model `open`.** People climb anything up to 0.6 m high, so real steps work in a solid model, and they can stand on the terraces. In an `open` model they fall through the floor.
+- **Stand a row of houses on the map's ground at the foot of each front.** Długie Pobrzeże is a flat quay, but the map's ground falls 1 m in every 3 there. Taken 5 m in front of the houses, the ground hid their whole ground floor. Taken 0.6 m in front, doors and shop windows show. A gate between two such levels takes the height in the middle, and its passage is measured from there. `site/scripts/art/gdansk-waterfront.mjs` and `gdansk-water-gates.mjs` draw them.
+- **Match fronts to ridges, not to house numbers.** OpenStreetMap's outlines on Długie Pobrzeże don't follow the fronts. In the scan, each gable has its own ridge running back from it, and that showed which front stands where.
+- **The abbey beside Oliwa Cathedral was one office block of glass.** A landmark drawn well makes a plain neighbor stand out, so look at what touches it too. `site/scripts/art/gdansk-oliwa.mjs` draws the church and the four wings around its cloister from the same scan.
+- **The browser keeps the old close-up of a model** after you draw it again, because its address stays the same. Before judging a change, reload that `near/*.bin` file past the cache.
+- **Look at the dates of street photos.** On Długa Street, five fronts were painted new colors between a 2017 and a 2025 photo. Sort the photos by date, take colors from the newest, and use the older ones only for shapes.
+- **Take a gate's piers below the street when the map's ground slopes.** Under the Green Gate the map falls 3 m from the square to the river, so piers that ended at the real street hung in the air on the river side. They now go 3.4 m further down. Each arch has its own way through in `gates`, and we walked all four both ways, close to the side walls. `site/scripts/art/gdansk-green-gate.mjs` draws it.

@@ -1,0 +1,70 @@
+{
+  "id": "w1119714797",
+  "name": "House",
+  "by": "unbowedgod",
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/way/1119714797/full.json",
+    "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_B_2018_LAS_2019/ept.json"
+  ],
+  "notes": "Survey B preceded this single-story suburban house west of Wonder Gardens and recorded 15 to 19 m trees across the south half of the lot. Single-story height and neutral colors estimated. Checked 2026-12-27.",
+  "sections": [
+    {
+      "outline": [
+        [
+          26.344146,
+          -81.7826032
+        ],
+        [
+          26.3441067,
+          -81.7826027
+        ],
+        [
+          26.3441069,
+          -81.7825811
+        ],
+        [
+          26.3440771,
+          -81.7825808
+        ],
+        [
+          26.3440774,
+          -81.7825549
+        ],
+        [
+          26.3439996,
+          -81.782554
+        ],
+        [
+          26.3439981,
+          -81.7827185
+        ],
+        [
+          26.3440561,
+          -81.7827192
+        ],
+        [
+          26.3440559,
+          -81.7827456
+        ],
+        [
+          26.3441094,
+          -81.7827462
+        ],
+        [
+          26.3441098,
+          -81.7827104
+        ],
+        [
+          26.344145,
+          -81.7827108
+        ]
+      ],
+      "top": 4.5,
+      "wall": "#d5cfc2",
+      "roofColor": "#9b9d99",
+      "windows": "none",
+      "roof": "gable",
+      "roofHeight": 0.9
+    }
+  ]
+}

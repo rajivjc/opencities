@@ -1,0 +1,81 @@
+{
+  "id": "w98735322",
+  "name": "Building on Rua António Pedro",
+  "by": "ee02217",
+  "shapeSources": [
+    "https://dados.gov.pt/pt/datasets/ortofotos-25-cm-portugal-continental-2025/",
+    "https://github.com/ee02217/opencities/blob/pr-pictures/lisbon-clay-roofs-ee02217-cc-by-4.0.jpg",
+    "https://www.openstreetmap.org/way/98735322"
+  ],
+  "notes": "The heights and the slopes of the roof are measured in the national laser scan of 2024 (height models of 50 cm), and the colors are from the official aerial photo of 2025. The outline is OpenStreetMap's. The corner is rounded as in that photo.",
+  "sections": [
+    {
+      "outline": [
+        [
+          38.7330352,
+          -9.1352615
+        ],
+        [
+          38.7330357,
+          -9.135254
+        ],
+        [
+          38.7330366,
+          -9.1352465
+        ],
+        [
+          38.7330388,
+          -9.1352402
+        ],
+        [
+          38.733042,
+          -9.1352338
+        ],
+        [
+          38.733046,
+          -9.1352287
+        ],
+        [
+          38.7330505,
+          -9.1352241
+        ],
+        [
+          38.7330554,
+          -9.1352212
+        ],
+        [
+          38.7330608,
+          -9.1352189
+        ],
+        [
+          38.7330667,
+          -9.1352183
+        ],
+        [
+          38.7330747,
+          -9.1352183
+        ],
+        [
+          38.7330882,
+          -9.1352126
+        ],
+        [
+          38.7331017,
+          -9.1352126
+        ],
+        [
+          38.7331107,
+          -9.1353795
+        ],
+        [
+          38.7330433,
+          -9.1354198
+        ]
+      ],
+      "top": 15.5,
+      "roof": "gable",
+      "roofHeight": 1.5,
+      "roofColor": "#b17a63"
+    }
+  ]
+}

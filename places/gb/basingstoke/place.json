@@ -1,0 +1,185 @@
+{
+  "id": "gb/basingstoke",
+  "name": "Basingstoke",
+  "region": "England",
+  "country": "United Kingdom",
+  "names": {
+    "zh": {
+      "name": "Basingstoke",
+      "region": "英格兰"
+    },
+    "es": {
+      "name": "Basingstoke",
+      "region": "Inglaterra"
+    },
+    "fr": {
+      "name": "Basingstoke",
+      "region": "Angleterre"
+    },
+    "ja": {
+      "name": "Basingstoke",
+      "region": "イングランド"
+    },
+    "de": {
+      "name": "Basingstoke",
+      "region": "England"
+    },
+    "pt": {
+      "name": "Basingstoke",
+      "region": "Inglaterra"
+    },
+    "it": {
+      "name": "Basingstoke",
+      "region": "Inghilterra"
+    },
+    "ko": {
+      "name": "Basingstoke",
+      "region": "잉글랜드"
+    },
+    "hi": {
+      "name": "Basingstoke",
+      "region": "England"
+    },
+    "pl": {
+      "name": "Basingstoke",
+      "region": "Anglia"
+    },
+    "ru": {
+      "name": "Бейсингсток",
+      "region": "Англия"
+    },
+    "he": {
+      "name": "Basingstoke",
+      "region": "אנגליה"
+    },
+    "fi": {
+      "name": "Basingstoke",
+      "region": "Englanti"
+    },
+    "ar": {
+      "name": "باسينجستوك",
+      "region": "إنجلترا"
+    },
+    "id": {
+      "name": "Basingstoke",
+      "region": "England"
+    },
+    "tr": {
+      "name": "Basingstoke",
+      "region": "İngiltere"
+    },
+    "vi": {
+      "name": "Basingstoke",
+      "region": "Anh"
+    },
+    "ne": {
+      "name": "Basingstoke",
+      "region": "England"
+    }
+  },
+  "kind": "city",
+  "center": [
+    51.26283,
+    -1.08619
+  ],
+  "reach": 4000,
+  "population": 107355,
+  "populationSource": "https://www.openstreetmap.org/way/21349688",
+  "qualifies": "Basingstoke has about 107,355 people.",
+  "osm": "way/21349688",
+  "wikidata": "Q810196",
+  "style": "london",
+  "maintainers": [
+    "maldoteth"
+  ],
+  "photos": [
+    800,
+    1840,
+    4200
+  ],
+  "counts": {
+    "mapped": 20514,
+    "drawn": 26085,
+    "sections": 63372,
+    "bridges": 121,
+    "trees": 90000,
+    "mappedTrees": 922,
+    "measured": 25470,
+    "notMeasured": 728,
+    "scanned": 5571,
+    "chimneys": 28957,
+    "guessed": 728
+  },
+  "relief": 99,
+  "built": "2026-12-26",
+  "added": "2026-12-26",
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Environment Agency, National LIDAR Programme",
+      "license": "OGL-UK-3.0",
+      "url": "https://www.data.gov.uk/dataset/f0db0249-f17b-4036-9e65-309148c97ce4/national-lidar-programme",
+      "used": "Heights of the ground, roofs, chimneys and trees. Contains public sector information licensed under the Open Government Licence v3.0"
+    },
+    {
+      "name": "Hampshire County Council, aerial photography 2013",
+      "license": "OGL-UK-3.0",
+      "url": "http://hampshire.geodata.soton.ac.uk/",
+      "used": "Photos of the ground and roof colors"
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w182543708",
+      "name": "The Anvil",
+      "names": {}
+    },
+    {
+      "id": "w28082741",
+      "name": "Milestones Museum",
+      "names": {}
+    },
+    {
+      "id": "r6187565",
+      "name": "Fanum House",
+      "names": {
+        "zh": "法納姆大廈"
+      }
+    },
+    {
+      "id": "w539694224",
+      "name": "Willis Museum",
+      "names": {
+        "ja": "ウィリス博物館"
+      }
+    },
+    {
+      "id": "w237671512",
+      "name": "St Michael's Church",
+      "names": {
+        "hi": "सेंट माइकल्स चर्च, बेसिंगस्टोक"
+      }
+    }
+  ],
+  "view": {
+    "at": [
+      51.2661,
+      -1.08912
+    ],
+    "facing": 325,
+    "distance": 190,
+    "rise": 0.33
+  },
+  "walk": {
+    "at": [
+      51.26237,
+      -1.08499
+    ],
+    "facing": 274
+  }
+}

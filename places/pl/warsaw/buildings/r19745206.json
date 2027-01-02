@@ -1,0 +1,18 @@
+{
+  "id": "r19745206",
+  "name": "Chałubińskiego 8",
+  "by": "pablo-mano",
+  "facts": {
+    "height": {
+      "value": 150,
+      "source": "https://www.skyscrapercenter.com/building/oxford-tower/4367",
+      "checked": "2026-12-25"
+    }
+  },
+  "shapeSources": [
+    "https://www.openstreetmap.org/relation/19745206",
+    "https://commons.wikimedia.org/wiki/File:Cha%C5%82ubi%C5%84skiego_8_w_Warszawie_2022.jpg",
+    "https://commons.wikimedia.org/wiki/File:Warszawa_-_Cha%C5%82ubi%C5%84skiego_8_-_23.09.2026_08-28-50.jpg"
+  ],
+  "notes": "150 m includes the mast. The roof is at 140 m on the map and at 139 m on the same page."
+}

@@ -1,0 +1,85 @@
+{
+ "id": "w211140528",
+ "name": "Cocoa House",
+ "by": "dickinsonre",
+ "facts": {},
+ "shapeSources": [
+  "https://www.openstreetmap.org/way/211140528",
+  "https://commons.wikimedia.org/wiki/File:Cocoa_House_in_Sunyani.jpg"
+ ],
+ "notes": "Plain blocks on purpose, because we found no date or architect that shows the design is out of copyright. The outline is from OpenStreetMap. No source for a height was found, so the height is estimated from its six floors on OpenStreetMap, and the color from an open photo.",
+ "sections": [
+  {
+   "outline": [
+    [
+     7.3333808,
+     -2.3282445
+    ],
+    [
+     7.3332794,
+     -2.3281151
+    ],
+    [
+     7.3332668,
+     -2.3281251
+    ],
+    [
+     7.3332444,
+     -2.3280966
+    ],
+    [
+     7.3332572,
+     -2.3280864
+    ],
+    [
+     7.3332304,
+     -2.3280522
+    ],
+    [
+     7.3334848,
+     -2.3278496
+    ],
+    [
+     7.3333868,
+     -2.3277245
+    ],
+    [
+     7.3334964,
+     -2.3276373
+    ],
+    [
+     7.3336481,
+     -2.3278309
+    ],
+    [
+     7.3335188,
+     -2.3279338
+    ],
+    [
+     7.3335499,
+     -2.3279735
+    ],
+    [
+     7.33344,
+     -2.328061
+    ],
+    [
+     7.3334488,
+     -2.3280721
+    ],
+    [
+     7.333431,
+     -2.3280863
+    ],
+    [
+     7.333488,
+     -2.3281591
+    ]
+   ],
+   "top": 21,
+   "wall": "#a98770",
+   "windows": "none",
+   "roofColor": "#a39a8c"
+  }
+ ]
+}

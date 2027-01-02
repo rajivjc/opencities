@@ -1,0 +1,58 @@
+{
+  "id": "w1083278142",
+  "name": "Outbuilding",
+  "by": "unbowedgod",
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/way/1083278142/full.json",
+    "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_B_2018_LAS_2019/ept.json"
+  ],
+  "notes": "Survey B recorded overhanging trees up to 16.7 m beside this single-story tan-roofed building north of downtown. Height and colors estimated. Checked 2026-12-27.",
+  "sections": [
+    {
+      "outline": [
+        [
+          26.3484066,
+          -81.7808675
+        ],
+        [
+          26.3483958,
+          -81.7808674
+        ],
+        [
+          26.3483963,
+          -81.7807677
+        ],
+        [
+          26.3483138,
+          -81.7807672
+        ],
+        [
+          26.348313,
+          -81.7809351
+        ],
+        [
+          26.3483955,
+          -81.7809356
+        ],
+        [
+          26.3483955,
+          -81.780931
+        ],
+        [
+          26.3484148,
+          -81.7809312
+        ],
+        [
+          26.348415,
+          -81.7808787
+        ]
+      ],
+      "top": 4,
+      "wall": "#d5cfc2",
+      "roofColor": "#9b9d99",
+      "windows": "none",
+      "roof": "gable",
+      "roofHeight": 0.7
+    }
+  ]
+}

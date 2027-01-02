@@ -1,0 +1,8 @@
+{
+  "id": "populus-nigra-italica",
+  "name": "Lombardy poplar",
+  "scientific": "Populus nigra 'Italica'",
+  "parent": "populus",
+  "shape": "column",
+  "alsoCalled": ["Populus italica", "Populus nigra pyramidalis"]
+}

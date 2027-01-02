@@ -1,0 +1,120 @@
+{
+ "id": "w603451493",
+ "name": "Amstel Tower",
+ "by": "trxphxle",
+ "facts": {
+  "height": {
+   "value": 103,
+   "source": "https://www.skyscrapercenter.com/city/amsterdam",
+   "checked": "2026-12-26"
+  }
+ },
+ "shapeSources": [
+  "https://www.openstreetmap.org/way/603451493",
+  "https://www.skyscrapercenter.com/city/amsterdam"
+ ],
+ "sections": [
+  {
+   "outline": [
+    [
+     52.345906,
+     4.919404
+    ],
+    [
+     52.345749,
+     4.918714
+    ],
+    [
+     52.34573,
+     4.918628
+    ],
+    [
+     52.345639,
+     4.918684
+    ],
+    [
+     52.345425,
+     4.918813
+    ],
+    [
+     52.345472,
+     4.919016
+    ],
+    [
+     52.345489,
+     4.919034
+    ],
+    [
+     52.345616,
+     4.919017
+    ],
+    [
+     52.345669,
+     4.919011
+    ],
+    [
+     52.345673,
+     4.919017
+    ],
+    [
+     52.34578,
+     4.919482
+    ]
+   ],
+   "top": 15,
+   "windows": "separate"
+  },
+  {
+   "outline": [
+    [
+     52.345489,
+     4.919034
+    ],
+    [
+     52.345616,
+     4.919017
+    ],
+    [
+     52.345665,
+     4.919011
+    ],
+    [
+     52.345792,
+     4.918995
+    ],
+    [
+     52.345801,
+     4.91898
+    ],
+    [
+     52.345802,
+     4.918947
+    ],
+    [
+     52.345749,
+     4.918714
+    ],
+    [
+     52.34573,
+     4.918699
+    ],
+    [
+     52.345547,
+     4.918739
+    ],
+    [
+     52.345425,
+     4.918813
+    ],
+    [
+     52.345472,
+     4.919016
+    ]
+   ],
+   "base": 15,
+   "top": 103,
+   "windows": "separate"
+  }
+ ],
+ "notes": "The map has 6 m for the base and 75 m for the tower, and 3DBAG has no record of it. The outlines are the map's, simplified."
+}

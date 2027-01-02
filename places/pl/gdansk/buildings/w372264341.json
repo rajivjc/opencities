@@ -1,0 +1,17 @@
+{
+  "id": "w372264341",
+  "name": "Baszta Narożna",
+  "by": "pablo-mano",
+  "facts": {
+    "height": {
+      "value": 24.4,
+      "source": "https://www.geoportal.gov.pl/pl/dane/numeryczny-model-pokrycia-terenu-nmpt/",
+      "checked": "2026-12-26"
+    }
+  },
+  "shapeSources": [
+    "https://www.openstreetmap.org/way/372264341",
+    "https://www.geoportal.gov.pl/pl/dane/numeryczny-model-pokrycia-terenu-nmpt/"
+  ],
+  "notes": "Measured from GUGiK's open surface model (0.5 m, flown in 2024), above the ground around it. The map said 1 m, which is only the low remains beside the tower. The eaves are at 17 m. The 3D model in models/corner-tower.json draws its shape."
+}

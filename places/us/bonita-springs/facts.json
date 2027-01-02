@@ -1,0 +1,287 @@
+{
+  "w185390960": {
+    "name": "Esperia at Bonita Bay"
+  },
+  "w185390965": {
+    "name": "Azure at Bonita Bay",
+    "height": 72
+  },
+  "w185392197": {
+    "name": "Bayview at Bonita Bay",
+    "height": 41.4,
+    "use": "residential"
+  },
+  "w185392203": {
+    "name": "Estancia at Bonita Bay",
+    "height": 85.6
+  },
+  "w185392219": {
+    "name": "Vistas at Bonita Bay",
+    "height": 78.8,
+    "use": "residential"
+  },
+  "w185392220": {
+    "name": "Bayview II at Bonita Bay",
+    "height": 41.4,
+    "use": "residential"
+  },
+  "w185392226": {
+    "name": "Tavira at Bonita Bay",
+    "height": 78.8,
+    "use": "residential"
+  },
+  "w202511715": {
+    "name": "Prado Theatres",
+    "use": "cinema",
+    "website": "https://www.pradostadium12.com/",
+    "wikidata": "Q42420319"
+  },
+  "w274994824": {
+    "name": "Spa"
+  },
+  "w274995517": {
+    "name": "Shangri-La Great House"
+  },
+  "w275001523": {
+    "name": "Guest House"
+  },
+  "w275004495": {
+    "name": "Long House"
+  },
+  "w275004496": {
+    "name": "Octagon"
+  },
+  "w304713642": {
+    "name": "Dollar General",
+    "use": "retail",
+    "website": "https://www.dollargeneral.com/store-directory/fl/bonita-springs/13927"
+  },
+  "w304807432": {
+    "name": "Dollar Store and More",
+    "use": "commercial"
+  },
+  "w427730129": {
+    "name": "American House Independant Living"
+  },
+  "w427730130": {
+    "name": "American House Memory Care"
+  },
+  "w427730131": {
+    "name": "American Care Assisted Living"
+  },
+  "w523127662": {
+    "name": "CoConut Jack's",
+    "use": "restaurant"
+  },
+  "w523253975": {
+    "name": "Old 41 Restaurant",
+    "height": 5
+  },
+  "w523291818": {
+    "name": "Spanish Wells Country Club",
+    "height": 7.4,
+    "use": "clubhouse"
+  },
+  "w523298329": {
+    "name": "Bonita Beach Resort Motel",
+    "use": "motel"
+  },
+  "w523446298": {
+    "name": "Hickory Bay East",
+    "use": "apartments"
+  },
+  "w523446303": {
+    "name": "Hickory Bay West",
+    "use": "apartments"
+  },
+  "w523541051": {
+    "name": "Pelican's Nest Golf Club",
+    "use": "clubhouse"
+  },
+  "w523756388": {
+    "name": "Midgard Self Srorage",
+    "use": "industrial"
+  },
+  "w523756393": {
+    "name": "Public Storage",
+    "use": "industrial"
+  },
+  "w523756407": {
+    "name": "Public Storage",
+    "use": "industrial"
+  },
+  "w523756435": {
+    "name": "Public Storage",
+    "use": "industrial"
+  },
+  "w523756447": {
+    "name": "Public Storage",
+    "use": "industrial"
+  },
+  "w523756458": {
+    "name": "Public Storage",
+    "use": "industrial"
+  },
+  "w523899042": {
+    "name": "Audubon Country Club",
+    "use": "clubhouse"
+  },
+  "w523916637": {
+    "name": "Doubletree Suites by Hilton Naples",
+    "use": "hotel",
+    "website": "https://www.hilton.com/en/hotels/apfgsdt-doubletree-suites-naples/"
+  },
+  "w524110118": {
+    "name": "Bonita Spring Historical Society"
+  },
+  "w524156149": {
+    "name": "Garden Cottage"
+  },
+  "w524156150": {
+    "name": "Sage Cottage"
+  },
+  "w524156151": {
+    "name": "Town Hall"
+  },
+  "w524156152": {
+    "name": "Lake Cottage"
+  },
+  "w524156153": {
+    "name": "Bay Cottage"
+  },
+  "w524216270": {
+    "use": "house"
+  },
+  "w524263581": {
+    "name": "The Club at Medittera",
+    "height": 7.4,
+    "use": "clubhouse"
+  },
+  "w524272893": {
+    "name": "Shuffleboard"
+  },
+  "w524374338": {
+    "name": "Baymont Bonita Springs Naples North",
+    "use": "hotel",
+    "website": "https://www.wyndhamhotels.com/baymont/bonita-springs-florida/baymont-by-wyndham-bonita-springs-naples-north/overview"
+  },
+  "w524458328": {
+    "name": "Bpnota Bay Club - West",
+    "use": "clubhouse"
+  },
+  "w524458329": {
+    "name": "Bonita Bay Club - West",
+    "use": "clubhouse"
+  },
+  "w524518547": {
+    "name": "Bonita Springs Post Office",
+    "use": "post_office"
+  },
+  "w524527802": {
+    "name": "Outback Steakhouse",
+    "use": "restaurant"
+  },
+  "w524527804": {
+    "name": "Carrabba's Italian Grill",
+    "use": "restaurant"
+  },
+  "w524527821": {
+    "name": "Homewood Suites by Hilton Bonita Springs, FL",
+    "use": "hotel"
+  },
+  "w524557381": {
+    "name": "Bonita Boat Center"
+  },
+  "w524557383": {
+    "name": "Chase",
+    "use": "bank",
+    "website": "https://locator.chase.com/fl/bonita-springs/27820-s-tamiami-trl"
+  },
+  "w524557384": {
+    "name": "AutoZone",
+    "website": "https://www.autozone.com/locations/fl/bonita-springs/27890-s-tamiami-trl.html"
+  },
+  "w524557385": {
+    "name": "CVS Pharmacy",
+    "website": "https://www.cvs.com/store-locator/bonita-springs-fl-pharmacies/27841-crown-lake-blvd-po-2327-bonita-springs-fl-34135/storeid=3552"
+  },
+  "w524557386": {
+    "name": "Darker Side Tattoo Studio"
+  },
+  "w524557387": {
+    "name": "Imperial Dental",
+    "use": "dentist"
+  },
+  "w524557388": {
+    "name": "Palm Casual",
+    "website": "https://palmcasual.com/locations/bonita-springs/"
+  },
+  "w524557389": {
+    "name": "Advance Auto Parts",
+    "website": "https://stores.advanceautoparts.com/fl/bonita-springs/27791-s-tamiami-trl"
+  },
+  "w524677334": {
+    "name": "LaPlaya Golf Club",
+    "height": 4,
+    "use": "clubhouse"
+  },
+  "w524727884": {
+    "name": "Palladio Trattoria",
+    "use": "retail"
+  },
+  "w524759399": {
+    "name": "Imperial Golf Club",
+    "use": "clubhouse"
+  },
+  "w524770804": {
+    "name": "Burger King",
+    "use": "fast_food",
+    "website": "https://www.bk.com/store-locator/store/restaurant_7663"
+  },
+  "w524770810": {
+    "name": "Trianon Bonita Bay",
+    "use": "hotel"
+  },
+  "w524834226": {
+    "name": "Hope Lutheran Church",
+    "use": "place_of_worship"
+  },
+  "w880270366": {
+    "name": "7-Eleven"
+  },
+  "w923989231": {
+    "name": "Bonita Bay Gate House"
+  },
+  "w924423969": {
+    "name": "Bonita Bay North Gate House"
+  },
+  "w974057219": {
+    "name": "Downtown Coffee and Wine Company",
+    "use": "bar;cafe"
+  },
+  "w1168171227": {
+    "name": "Bonita Springs Public Library",
+    "use": "library",
+    "website": "https://www.leegov.com/library/branches/bn"
+  },
+  "w1318132876": {
+    "name": "Inspired Living Bonita Springs",
+    "height": 4,
+    "use": "residential"
+  },
+  "w1552321726": {
+    "name": "The Friends of Barefoot Preserve Learning Center",
+    "use": "shelter"
+  },
+  "w1553983086": {
+    "name": "Collier's Reserve Country Club",
+    "height": 10.8,
+    "use": "clubhouse"
+  },
+  "w1168171231": {
+    "name": "Riverside Park"
+  },
+  "w524102607": {
+    "name": "Wonder Gardens"
+  }
+}

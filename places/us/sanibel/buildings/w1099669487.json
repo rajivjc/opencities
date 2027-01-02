@@ -1,0 +1,45 @@
+{
+  "id": "w1099669487",
+  "name": "Outbuilding",
+  "by": "unbowedgod",
+  "facts": {
+    "height": {
+      "value": 3.0,
+      "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_A_2018_LAS_2019/ept.json",
+      "checked": "2026-12-27"
+    }
+  },
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/way/1099669487/full.json",
+    "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_A_2018_LAS_2019/ept.json"
+  ],
+  "notes": "The 14 m block follows overhanging foliage. Within the OSM outline, USGS 2018 returns between 2.3 and 3.4 m above local ground form two planes meeting along a 3.0 m ridge. The eaves and colors are approximate.",
+  "sections": [
+    {
+      "outline": [
+        [
+          26.4514612,
+          -82.0226172
+        ],
+        [
+          26.4514715,
+          -82.0225635
+        ],
+        [
+          26.4513797,
+          -82.0225414
+        ],
+        [
+          26.4513693,
+          -82.0225951
+        ]
+      ],
+      "top": 3.0,
+      "roof": "gable",
+      "roofHeight": 0.56,
+      "wall": "#d6d1c0",
+      "roofColor": "#afb8b6",
+      "windows": "none"
+    }
+  ]
+}

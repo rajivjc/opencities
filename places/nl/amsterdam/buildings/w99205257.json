@@ -1,0 +1,13 @@
+{
+  "id": "w99205257",
+  "name": "Westerkerk",
+  "by": "trxphxle",
+  "facts": {
+    "height": {
+      "value": 85,
+      "source": "https://www.iamsterdam.com/uit/agenda/attracties-en-bezienswaardigheden/bezienswaardigheden/westerkerk-amsterdam",
+      "checked": "2026-12-26"
+    }
+  },
+  "notes": "This is its tower. The city's visitor site says \"ruim 85 meter\", a little over 85 m. The laser scan AHN4 reads 81.7 m, because it misses the thin cross. The ridge of the church is at 36 m."
+}

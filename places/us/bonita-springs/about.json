@@ -1,0 +1,171 @@
+{
+  "source": "OpenStreetMap contributors and Wikidata",
+  "license": "ODbL",
+  "read": "2026-12-27",
+  "buildings": {
+    "r4470334": {
+      "address": "5900 Bonita Beach Road Southwest"
+    },
+    "r4470335": {
+      "address": "5600 Bonita Beach Road Southwest"
+    },
+    "r4470336": {
+      "address": "5800 Bonita Beach Road Southwest"
+    },
+    "r4470337": {
+      "address": "5500 Bonita Beach Road Southwest"
+    },
+    "r4470338": {
+      "address": "5700 Bonita Beach Road Southwest"
+    },
+    "w1168171227": {
+      "address": "10560 Reynolds Street"
+    },
+    "w1318132876": {
+      "address": "27221 Bay Landing Drive"
+    },
+    "w184943422": {
+      "address": "28750 Trails Edge Blvd"
+    },
+    "w184943423": {
+      "address": "28700 Trails Edge Blvd"
+    },
+    "w185390960": {
+      "address": "4951 Bonita Bay Blvd"
+    },
+    "w185390965": {
+      "address": "4931 Bonita Bay Blvd"
+    },
+    "w185392197": {
+      "address": "4811 Island Pond Ct"
+    },
+    "w185392203": {
+      "address": "4801 Bonita Bay Blvd"
+    },
+    "w185392219": {
+      "address": "4751 Bonita Bay Blvd"
+    },
+    "w185392220": {
+      "address": "4801 Island Pond Ct"
+    },
+    "w185392226": {
+      "address": "4851 Bonita Bay Blvd"
+    },
+    "w202511715": {
+      "website": "http://www.pradostadium12.com/index.php"
+    },
+    "w274995517": {
+      "address": "27750 Old 41 Road"
+    },
+    "w425698216": {
+      "address": "8850 West Terry Street"
+    },
+    "w427730130": {
+      "address": "27300 Foster Lane"
+    },
+    "w436184789": {
+      "address": "27908 Hickory Boulevard"
+    },
+    "w444987837": {
+      "address": "3401A Bonita Beach Road Southwest"
+    },
+    "w467368825": {
+      "address": "26225 Hickory Boulevard"
+    },
+    "w467368826": {
+      "address": "26235 Hickory Boulevard"
+    },
+    "w523253975": {
+      "address": "25091 Bernwood Drive"
+    },
+    "w523446298": {
+      "address": "4835 Bonita Beach Road Southwest"
+    },
+    "w523446303": {
+      "address": "4895 Bonita Beach Road Southwest"
+    },
+    "w523449624": {
+      "address": "4975 Bonita Beach Road Southwest"
+    },
+    "w523465530": {
+      "address": "226 3rd Street West"
+    },
+    "w523476271": {
+      "address": "14240 Tamiami Trail North"
+    },
+    "w523507589": {
+      "address": "4131 Bonita Beach Road Southwest"
+    },
+    "w523756388": {
+      "address": "15600 Old US Hwy 41",
+      "hours": "Mo-Su 08:00-19:00"
+    },
+    "w523916637": {
+      "address": "12200 Tamiami Trail North"
+    },
+    "w524104410": {
+      "address": "4295 Bonita Beach Road Southwest"
+    },
+    "w524156149": {
+      "address": "1135 Encore Way"
+    },
+    "w524156150": {
+      "address": "1145 Encore Way"
+    },
+    "w524156151": {
+      "address": "1155 Encore Way"
+    },
+    "w524156152": {
+      "address": "1165 Encore Way"
+    },
+    "w524156153": {
+      "address": "1175 Encore Way"
+    },
+    "w524374338": {
+      "address": "9800 Bonita Beach Road"
+    },
+    "w524470508": {
+      "address": "16325 Vanderbilt Drive"
+    },
+    "w524527802": {
+      "address": "27230 Bay Landing Drive"
+    },
+    "w524527804": {
+      "address": "27220 Bay Landing Drive"
+    },
+    "w524527821": {
+      "address": "8901 Highland Woods Boulevard"
+    },
+    "w524557383": {
+      "hours": "Mo-Fr 09:00-17:00; Sa-Su closed"
+    },
+    "w524557388": {
+      "address": "27801 South Tamiami Trail",
+      "hours": "Mo-Sa 09:00-17:00; Su off"
+    },
+    "w524557397": {
+      "address": "27861 Crown Lake Boulevard"
+    },
+    "w524724718": {
+      "address": "28215 South Tamiami Trail"
+    },
+    "w524724722": {
+      "address": "28140 South Tamiami Trail"
+    },
+    "w524725635": {
+      "address": "28200 South Tamiami Trail"
+    },
+    "w524727884": {
+      "address": "28340 Trails Edge Boulevard"
+    },
+    "w524770804": {
+      "address": "26799 Tamiami Trail"
+    },
+    "w524770810": {
+      "address": "3401 Bay Commons Drive"
+    },
+    "w974057219": {
+      "address": "27546 old 41 road"
+    }
+  }
+}

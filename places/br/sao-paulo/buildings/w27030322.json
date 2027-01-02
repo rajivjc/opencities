@@ -1,0 +1,28 @@
+{
+  "id": "w27030322",
+  "name": "Oca — Pavilhão Lucas Nogueira Garcez",
+  "by": "Iucarassi",
+  "facts": {
+    "height": {
+      "value": 18,
+      "source": "https://pt.linkedin.com/posts/urbiaparques_parque-ibirapuera-business-activity-6996933234936721408-IUEL",
+      "checked": "2026-12-26"
+    }
+  },
+  "shapeSources": [
+    "https://www.openstreetmap.org/way/27030322",
+    "https://prefeitura.sp.gov.br/documents/d/meio_ambiente/arq-ibi-a-03-ap-111-r01-oca-pavilhao-lucas-nogueira-garcez-2-pdf",
+    "https://ibirapuera.org/arquivos/pd/proposta_plano_diretor_compactada.pdf#page=40",
+    "https://m3.ime.unicamp.br/arquivos/1066/umcertofatordeescala-guia.pdf#page=4",
+    "https://www.museudacidade.prefeitura.sp.gov.br/wp-content/uploads/2018/06/OCA_manual_produtor_2018.pdf#page=5",
+    "https://commons.wikimedia.org/wiki/File:DSC01565_(5513355830).jpg",
+    "https://commons.wikimedia.org/wiki/File:Ibirapuera_Park,_S%C3%A3o_Paulo_2018_006.jpg",
+    "https://commons.wikimedia.org/wiki/File:OCA_-_IBIRAPUERA_01.jpg"
+  ],
+  "notes": "The operator and Unicamp give a 76 m diameter and 18 m height. OpenStreetMap lists 18.955 m. A standard dome approximates the profile. The glazed entrance faces the auditorium. The canopy, recess dimensions and colors are estimates. The small round openings are omitted.",
+  "sections": [
+    {"outline":[[-23.5865665,-46.6555657],[-23.5865563,-46.6555352],[-23.5865434,-46.6554718],[-23.5865408,-46.6554069],[-23.5865486,-46.6553425],[-23.5865665,-46.6552806],[-23.5865939,-46.655223],[-23.5866302,-46.6551715],[-23.586674,-46.6551276],[-23.5867242,-46.6550928],[-23.5867792,-46.6550679],[-23.5868373,-46.6550539],[-23.5868967,-46.655051],[-23.5869557,-46.6550595],[-23.5870125,-46.655079],[-23.5870652,-46.655109],[-23.5871124,-46.6551485],[-23.5871526,-46.6551964],[-23.5871846,-46.6552512],[-23.5872074,-46.6553112],[-23.5872203,-46.6553745],[-23.5872229,-46.6554394],[-23.5872151,-46.6555038],[-23.5871972,-46.6555657],[-23.5871697,-46.6556233],[-23.5871335,-46.6556748],[-23.5870896,-46.6557187],[-23.5870394,-46.6557535],[-23.5869845,-46.6557784],[-23.5869264,-46.6557924],[-23.5868669,-46.6557953],[-23.5868079,-46.6557868],[-23.5867512,-46.6557673],[-23.5866984,-46.6557373],[-23.5866512,-46.6556978],[-23.5866734,-46.6556671],[-23.5866565,-46.6556485],[-23.5866393,-46.6556262],[-23.586624,-46.6556024],[-23.5866107,-46.6555772],[-23.5866004,-46.6555535]],"top":18,"wall":"#dedbd2","roofColor":"#dedbd2","windows":"none","roof":"dome","roofHeight":17.7},
+    {"outline":[[-23.5866761,-46.6556695],[-23.5865994,-46.6555498],[-23.5865839,-46.6555616],[-23.5866607,-46.6556813]],"top":4.3,"wall":"#696c68","roofColor":"#696c68","windows":"glass"},
+    {"outline":[[-23.5866743,-46.6556714],[-23.5865971,-46.655551],[-23.5865796,-46.6555644],[-23.5866568,-46.6556848]],"base":3.94,"top":4.32,"wall":"#dedbd2","roofColor":"#d7d3ca","windows":"none"}
+  ]
+}

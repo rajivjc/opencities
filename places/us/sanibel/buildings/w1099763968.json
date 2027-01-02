@@ -1,0 +1,76 @@
+{
+  "id": "w1099763968",
+  "name": "House",
+  "by": "unbowedgod",
+  "shapeSources": [
+    "https://api.openstreetmap.org/api/0.6/way/1099763968/full.json",
+    "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_FL_Southwest_A_2018_LAS_2019/ept.json"
+  ],
+  "notes": "The 18.5 m block follows a tree canopy that continues across the OSM boundary. The 2018 scan has no consistent roof surface here. Height is estimated from the median of six nearby blocks of comparable area. Colors and the flat roof are schematic.",
+  "sections": [
+    {
+      "outline": [
+        [
+          26.4458894,
+          -82.0671191
+        ],
+        [
+          26.445839,
+          -82.0669595
+        ],
+        [
+          26.4457957,
+          -82.0669765
+        ],
+        [
+          26.4457889,
+          -82.0669549
+        ],
+        [
+          26.4457327,
+          -82.0669771
+        ],
+        [
+          26.4457395,
+          -82.0669987
+        ],
+        [
+          26.4456953,
+          -82.0670161
+        ],
+        [
+          26.4457169,
+          -82.0670844
+        ],
+        [
+          26.4456785,
+          -82.0670995
+        ],
+        [
+          26.4456978,
+          -82.0671609
+        ],
+        [
+          26.4457234,
+          -82.0671508
+        ],
+        [
+          26.4457502,
+          -82.0672356
+        ],
+        [
+          26.4459021,
+          -82.0671757
+        ],
+        [
+          26.4458848,
+          -82.0671209
+        ]
+      ],
+      "top": 6.5,
+      "wall": "#d9d1bf",
+      "roofColor": "#a8a8a0",
+      "windows": "separate"
+    }
+  ]
+}

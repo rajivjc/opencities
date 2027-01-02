@@ -1,0 +1,29 @@
+{
+  "id": "w205784140",
+  "name": "Pateo do Collegio",
+  "by": "Iucarassi",
+  "shapeSources": [
+    "https://www.openstreetmap.org/way/205784140",
+    "https://www.openstreetmap.org/relation/9734636",
+    "https://www.pateodocollegio.com.br/visita-museu-anchieta",
+    "https://vitruvius.com.br/revistas/read/projetos/19.217/7234",
+    "https://commons.wikimedia.org/wiki/File:000_2503_P_tio_do_Col_gio.JPG",
+    "https://commons.wikimedia.org/wiki/File:At_S%C3%A3o_Paulo,_Brazil_2019_202.jpg",
+    "https://commons.wikimedia.org/wiki/File:At_S%C3%A3o_Paulo,_Brazil_2019_231.jpg"
+  ],
+  "notes": "The 8 m map height describes the lower school wing. The taller church and belfry are separate simple volumes within the same footprint. The heights, roof slopes, courtyard canopy and colors are estimated from the sections and photographs.",
+  "sections": [
+    {"outline":[[-23.5478787,-46.632919],[-23.548089,-46.632822],[-23.5480479,-46.632716],[-23.5478376,-46.632813]],"top":11.84,"wall":"#f1eddf","roofColor":"#b4734b","windows":"separate","roof":"gable","roofHeight":2.81},
+    {"outline":[[-23.5478244,-46.6328191],[-23.5478977,-46.6327853],[-23.5478135,-46.6325681],[-23.5477402,-46.632602]],"top":9.15,"wall":"#f1eddf","roofColor":"#b4734b","windows":"separate","roof":"gable","roofHeight":2.44},
+    {"outline":[[-23.5481424,-46.6327961],[-23.5482991,-46.6327238],[-23.5481354,-46.6323014],[-23.5479787,-46.6323737]],"top":14.33,"wall":"#f1eddf","roofColor":"#b4734b","windows":"separate","roof":"gable","roofHeight":5.57},
+    {"outline":[[-23.5479736,-46.6324791],[-23.5480126,-46.6324611],[-23.5479789,-46.6323743],[-23.54794,-46.6323922]],"top":7.2,"wall":"#f1eddf","roofColor":"#b4734b","windows":"separate","roof":"gable","roofHeight":1.39},
+    {"outline":[[-23.5480844,-46.63281],[-23.5481381,-46.6327852],[-23.5481154,-46.6327265],[-23.5480616,-46.6327513]],"top":20.06,"wall":"#f1eddf","roofColor":"#dbd4bd","windows":"separate"},
+    {"outline":[[-23.5480826,-46.6328147],[-23.5481425,-46.6327871],[-23.5481172,-46.6327217],[-23.5480573,-46.6327494]],"top":26.25,"wall":"#dbd4bd","roofColor":"#b4734b","windows":"none","base":20.06,"roof":"pointed","roofHeight":5.87},
+    {"outline":[[-23.5478175,-46.632575],[-23.5478825,-46.6325451],[-23.5478797,-46.632538],[-23.5478148,-46.632568]],"top":3.16,"wall":"#aa8060","roofColor":"#aa8060","windows":"none"},
+    {"outline":[[-23.5477549,-46.6325834],[-23.5479794,-46.6324798],[-23.5479581,-46.6324249],[-23.5477336,-46.6325285]],"top":4.3,"wall":"#b6b7a6","roofColor":"#b6b7a6","windows":"none","roof":"gable","roofHeight":0.69,"base":3.42},
+    {"outline":[[-23.5477566,-46.6325815],[-23.5477584,-46.6325807],[-23.5477576,-46.6325787],[-23.5477558,-46.6325796]],"top":3.42,"wall":"#665b4a","roofColor":"#665b4a","windows":"none"},
+    {"outline":[[-23.5477368,-46.6325304],[-23.5477386,-46.6325296],[-23.5477378,-46.6325276],[-23.547736,-46.6325285]],"top":3.42,"wall":"#665b4a","roofColor":"#665b4a","windows":"none"},
+    {"outline":[[-23.5479752,-46.6324807],[-23.547977,-46.6324799],[-23.5479762,-46.6324779],[-23.5479744,-46.6324787]],"top":3.42,"wall":"#665b4a","roofColor":"#665b4a","windows":"none"},
+    {"outline":[[-23.5479554,-46.6324296],[-23.5479572,-46.6324288],[-23.5479564,-46.6324268],[-23.5479546,-46.6324276]],"top":3.42,"wall":"#665b4a","roofColor":"#665b4a","windows":"none"}
+  ]
+}

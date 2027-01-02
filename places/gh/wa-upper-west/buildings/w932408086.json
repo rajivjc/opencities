@@ -1,0 +1,163 @@
+{
+ "id": "w932408086",
+ "name": "Wa Central Mosque",
+ "by": "dickinsonre",
+ "facts": {},
+ "shapeSources": [
+  "https://www.openstreetmap.org/way/932408086",
+  "https://commons.wikimedia.org/wiki/File:Wa,_central_mosque.jpg",
+  "https://commons.wikimedia.org/wiki/File:Oldest_Mosque_in_Wa.jpg"
+ ],
+ "notes": "Plain blocks on purpose, because we found no date or architect that shows the design is out of copyright. The outline is from OpenStreetMap. No source for a height was found, so the heights, the spots of the dome and the minaret, and the colors are estimated from two open photos.",
+ "sections": [
+  {
+   "outline": [
+    [
+     10.0644432,
+     -2.5021916
+    ],
+    [
+     10.064443,
+     -2.5021476
+    ],
+    [
+     10.0644422,
+     -2.5019634
+    ],
+    [
+     10.0646748,
+     -2.5019622
+    ],
+    [
+     10.0646759,
+     -2.5021851
+    ],
+    [
+     10.0646759,
+     -2.5021904
+    ]
+   ],
+   "top": 7,
+   "wall": "#eceae2",
+   "windows": "none",
+   "roofColor": "#cfcabd"
+  },
+  {
+   "outline": [
+    [
+     10.064559,
+     -2.502044
+    ],
+    [
+     10.0645714,
+     -2.5020465
+    ],
+    [
+     10.0645819,
+     -2.5020537
+    ],
+    [
+     10.0645889,
+     -2.5020643
+    ],
+    [
+     10.0645914,
+     -2.5020769
+    ],
+    [
+     10.0645889,
+     -2.5020895
+    ],
+    [
+     10.0645819,
+     -2.5021001
+    ],
+    [
+     10.0645714,
+     -2.5021072
+    ],
+    [
+     10.064559,
+     -2.5021097
+    ],
+    [
+     10.0645466,
+     -2.5021072
+    ],
+    [
+     10.0645361,
+     -2.5021001
+    ],
+    [
+     10.0645291,
+     -2.5020895
+    ],
+    [
+     10.0645266,
+     -2.5020769
+    ],
+    [
+     10.0645291,
+     -2.5020643
+    ],
+    [
+     10.0645361,
+     -2.5020537
+    ],
+    [
+     10.0645466,
+     -2.5020465
+    ]
+   ],
+   "top": 10.4,
+   "wall": "#3f9a68",
+   "windows": "none",
+   "base": 7,
+   "roof": "dome",
+   "roofHeight": 3.2,
+   "roofColor": "#3f9a68"
+  },
+  {
+   "outline": [
+    [
+     10.064424,
+     -2.5020586
+    ],
+    [
+     10.0644368,
+     -2.502064
+    ],
+    [
+     10.064442,
+     -2.5020769
+    ],
+    [
+     10.0644368,
+     -2.5020898
+    ],
+    [
+     10.064424,
+     -2.5020951
+    ],
+    [
+     10.0644113,
+     -2.5020898
+    ],
+    [
+     10.064406,
+     -2.5020769
+    ],
+    [
+     10.0644113,
+     -2.502064
+    ]
+   ],
+   "top": 28,
+   "wall": "#eceae2",
+   "windows": "none",
+   "roof": "pointed",
+   "roofHeight": 2,
+   "roofColor": "#3f9a68"
+  }
+ ]
+}
