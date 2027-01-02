@@ -1,0 +1,223 @@
+{
+  "id": "tw/penghu",
+  "name": "Penghu",
+  "region": null,
+  "country": "Taiwan",
+  "names": {
+    "zh": {
+      "name": "澎湖",
+      "region": null
+    },
+    "ja": {
+      "name": "澎湖",
+      "region": null
+    },
+    "ko": {
+      "name": "펑후",
+      "region": null
+    },
+    "ru": {
+      "name": "Пэнху",
+      "region": null
+    },
+    "ar": {
+      "name": "بنغهو",
+      "region": null
+    },
+    "vi": {
+      "name": "Bành Hồ",
+      "region": null
+    },
+    "th": {
+      "name": "เผิงหู",
+      "region": null
+    }
+  },
+  "kind": "city",
+  "center": [
+    23.602,
+    119.527
+  ],
+  "reach": 7000,
+  "population": 61740,
+  "populationSource": "https://www.openstreetmap.org/node/60655645",
+  "qualifies": "Magong, the city on these islands, has about 61,740 people.",
+  "osm": "node/60655645",
+  "wikidata": "Q198525",
+  "style": "penghu",
+  "maintainers": [
+    "rajivjc"
+  ],
+  "photos": [
+    1400,
+    3220,
+    7350
+  ],
+  "counts": {
+    "mapped": 563,
+    "drawn": 563,
+    "recorded": 27,
+    "floors": 35,
+    "guessed": 501,
+    "sections": 30,
+    "bridges": 5,
+    "trees": 6074,
+    "mappedTrees": 6074
+  },
+  "relief": 29,
+  "built": "2027-01-02",
+  "added": "2027-01-02",
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights along the water"
+    },
+    {
+      "name": "內政部地政司 (Department of Land Administration, Ministry of the Interior), 2024 20 m digital terrain model, through Mapterhorn, edited by OpenCities",
+      "license": "Open Government Data License, version 1.0 (Taiwan)",
+      "url": "https://data.gov.tw/en/datasets/169807",
+      "used": "Ground heights"
+    },
+    {
+      "name": "Meta and World Resources Institute, Canopy Height Maps v2 (2026), source imagery © 2016 Vantor",
+      "short": "Meta & WRI CHMv2, imagery © 2016 Vantor",
+      "license": "CC BY 4.0",
+      "url": "https://registry.opendata.aws/dataforgood-fb-forestsv2/",
+      "used": "Where trees stand and how tall they are, estimated from canopy peaks"
+    },
+    {
+      "name": "Contains modified Copernicus Sentinel data 2019",
+      "license": "Copernicus Sentinel data terms (free, full and open)",
+      "url": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "used": "Aerial photos"
+    },
+    {
+      "name": "World Bank Climate Change Knowledge Portal, ERA5 0.25 degree (contains modified Copernicus Climate Change Service information)",
+      "license": "CC BY 4.0",
+      "url": "https://datacatalog.worldbank.org/search/dataset/0065626/climate-change-knowledge-portal-observed-climate-data-era5-0-25-degree",
+      "used": "Average rain and warmth, for how wild grass looks"
+    },
+    {
+      "name": "OpenStreetMap contributors; Ministry of the Interior, Taiwan, 20 m height model",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/way/1078859609",
+      "used": "Shape of Daguoye Basalt Columns"
+    },
+    {
+      "name": "OpenStreetMap contributors; Ministry of the Interior, Taiwan, 20 m height model",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/node/4192649570",
+      "used": "Shape of Whale Cave"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/way/1093500110",
+      "used": "Shape of Penghu Great Bridge"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/node/761954108",
+      "used": "Shape of Xiyu Lighthouse"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/way/330868213",
+      "used": "Shape of Penghu Tianhou Temple"
+    },
+    {
+      "name": "Photographers on Wikimedia Commons",
+      "license": "CC BY, CC BY-SA and others, listed for each photo",
+      "url": "https://github.com/william-wei-zhu/opencities/blob/main/places/tw/penghu/SOURCES.md",
+      "used": "Photos that the landmarks are drawn after"
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w1093500110",
+      "name": "Penghu Great Bridge",
+      "names": {
+        "zh": "澎湖跨海大橋",
+        "ja": "澎湖跨海大橋",
+        "he": "הגשר הגדול של פנגו",
+        "th": "สะพานเผิงหู"
+      },
+      "wikidata": "Q717624",
+      "facing": 20
+    },
+    {
+      "id": "n4470959589",
+      "name": "Daguoye Basalt Columns",
+      "names": {
+        "zh": "大菓葉玄武岩",
+        "ja": "大菓葉玄武岩"
+      },
+      "wikidata": "Q90017160",
+      "facing": 300
+    },
+    {
+      "id": "n4192649570",
+      "name": "Whale Cave",
+      "names": {
+        "zh": "小門鯨魚洞",
+        "fr": "Grotte de la Baleine",
+        "ja": "鯨魚洞"
+      },
+      "wikidata": "Q10263302",
+      "facing": 45
+    },
+    {
+      "id": "n761954108",
+      "name": "Xiyu Lighthouse",
+      "names": {
+        "zh": "西嶼燈塔",
+        "ja": "西嶼灯台"
+      },
+      "wikidata": "Q15903722",
+      "facing": 300
+    },
+    {
+      "id": "w330868213",
+      "name": "Penghu Tianhou Temple",
+      "names": {
+        "zh": "澎湖天后宮",
+        "ja": "澎湖天后宮",
+        "de": "Magong Mazu Tempel",
+        "he": "מקדש מאזו"
+      },
+      "wikidata": "Q15904328",
+      "facing": 353
+    }
+  ],
+  "view": {
+    "at": [
+      23.6462,
+      119.5447
+    ],
+    "facing": 35,
+    "distance": 420,
+    "rise": 0.24
+  },
+  "walk": {
+    "at": [
+      23.5947,
+      119.51656
+    ],
+    "facing": 330
+  },
+  "private": [
+    "w333743341",
+    "w333743344",
+    "w1078941030"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "about": "Low houses of white and gray plaster and coral stone, one to three floors high, with flat gray roofs in the towns and some old red tiles, as photos of Magong, Erkan and Xiyu show them.",
+  "front": {
+    "bay": 3.2,
+    "inset": 0.15,
+    "sill": 0.33,
+    "frame": 0.15,
+    "brick": 1.95
+  },
+  "walls": [
+    "#e6e2d8",
+    "#d6d0c2",
+    "#c9c3b6",
+    "#b8b1a4",
+    "#ddd3bf",
+    "#a9a49a",
+    "#cfc0ab"
+  ],
+  "roofs": [
+    "#9c978d",
+    "#b3ada1",
+    "#87837b",
+    "#a5806c"
+  ],
+  "ground": "#a39c80",
+  "road": "#66676a",
+  "green": "#6f8747",
+  "tiles": [
+    "#a2644c",
+    "#8f5a47",
+    "#b07057"
+  ],
+  "wild": "#7d8a53",
+  "glass": 0.22
+}

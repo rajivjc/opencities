@@ -511,6 +511,12 @@ export const PHOTOS = {
     at: satellite(["S2A_MSIL2A_20250416T023131_R046_T51QTG_20250416T070916"], { range: "1000,5000", gamma: 1.75 }),
     source: { name: "Contains modified Copernicus Sentinel data 2025", license: "Copernicus Sentinel data terms (free, full and open)", url: "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice" },
   },
+  // Only around Penghu. October 1, 2019 had no clouds here, and the islands were still green after the summer's rain. From November on the north wind turns them brown.
+  penghu: {
+    country: "tw", area: [23.53, 119.45, 23.68, 119.61], roads: { strength: 1 },
+    at: satellite(["S2B_MSIL2A_20191001T023549_R089_T50QQM_20201003T212449"], { range: "1,3600", gamma: 1.6 }),
+    source: { name: "Contains modified Copernicus Sentinel data 2019", license: "Copernicus Sentinel data terms (free, full and open)", url: "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice" },
+  },
   // Only around Jiufen. April 29, 2024 had no clouds here, and the hills were green after the winter's rain.
   jiufen: {
     country: "tw", area: [25.05, 121.77, 25.17, 121.92], roads: { strength: 1, pathColor: "#a29d94", pathStrength: 0.9 },
