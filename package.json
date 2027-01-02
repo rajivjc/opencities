@@ -60,6 +60,7 @@
     "maps": "node site/scripts/clean-maps.mjs",
     "check": "node packages/opencities/bin/opencities.mjs check",
     "speed": "node site/scripts/speed.mjs",
+    "slim": "node site/scripts/lean.mjs work",
     "dev": "npm run dev -w site",
     "live": "npm run dev -w opencities-live",
     "build": "npm run build -w site",
