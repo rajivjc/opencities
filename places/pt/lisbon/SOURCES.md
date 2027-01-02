@@ -31,7 +31,7 @@ The credits for the map, the photos and the models are in `sources` in `place.js
 
 ## Roofs on and around Rua António Pedro
 
-Which roof is pitched clay tile and which is flat and gray comes from the national aerial photo of 2025, and so do the colors. The low buildings inside the blocks are the flat gray ones. The white gables are shaped after the photo of the roofs. The pitch isn't recorded, so it is estimated. The street corners that are round in the aerial photo are round here too, where OpenStreetMap has a sharp or cut corner.
+Which roof is pitched clay tile and which is flat and gray comes from the national aerial photo of 2025, and so do the colors. The low buildings inside the blocks are the flat gray ones. The white gables are shaped after the photo of the roofs. The pitch is measured, as the next part says. The street corners that are round in the aerial photo are round here too, where OpenStreetMap has a sharp or cut corner.
 
 - [Ortofotos 25 cm, Portugal Continental, 2025](https://dados.gov.pt/pt/datasets/ortofotos-25-cm-portugal-continental-2025/) by the Direção-Geral do Território ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
 - [Clay roofs in Arroios](https://github.com/ee02217/opencities/blob/pr-pictures/lisbon-clay-roofs-ee02217-cc-by-4.0.jpg) by ee02217 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), made smaller
@@ -78,6 +78,36 @@ Windows, doors, statues, tracery and colors are read from these photos on Wikime
 
 No open photo shows the walls toward the courts, the street behind or the fronts of the wings beside the cloister up close, so those stay plain. The statues are simple figures, not portraits.
 
+## Roofs of Arroios and Penha de França
+
+`site/scripts/art/lisbon-roofs.mjs` puts them on the map, from `lisbon-roofs.json` beside it. It covers the parish of Arroios and the old parish of Penha de França, 4,600 buildings. The files in `buildings/` there have their roofs from the same sources.
+
+- **Shapes and heights** are from the [laser scan of 2024](https://dados.gov.pt/pt/datasets/dados-lidar-de-portugal-continental/) by the Direção-Geral do Território (CC BY 4.0): its surface model minus its bare ground, both with a height every 50 cm. Each roof is the flat, sloping, gabled or hipped sections that fit these heights best, 2 for most buildings. Of the roof area, 79% is within 0.5 m of the scan and 94% within 2 m. Anything smaller than about 6 m², such as most dormers and chimneys, is left out. The dome of the Coliseu dos Recreios is round, with the average height of each of its rings.
+- **Colors** are the usual color of each roof in the sunlit parts of the [aerial photo of 2025](https://dados.gov.pt/pt/datasets/ortofotos-25-cm-portugal-continental-2025/) by the Direção-Geral do Território (CC BY 4.0), made brighter for daylight and brought down to 24 colors. A roof is cut in two where clay meets white or gray.
+- **Corners** that are round or cut in the scan or the photo are so here, where OpenStreetMap has a sharp one, and fronts along a curved street are smooth.
+- **Buildings that OpenStreetMap lacks:** 224, mostly behind the street fronts. Their outlines follow the edges in the laser scan, each was compared with the aerial photo, and they have no name or page. They are under `added` in `lisbon-roofs.json`. Once OpenStreetMap has one, take it out there.
+- **Outlines left out:** 33 that OpenStreetMap has, where both the scan and the photo show open ground. Where the photo shows a building newer than the scan, its height stays estimated.
+
+## Trees of Arroios and Penha de França
+
+`site/scripts/art/lisbon-trees.mjs` puts them on the map, from `lisbon-trees.json` beside it. It covers the parish of Arroios and the old parish of Penha de França.
+
+- **Trees in streets, squares and gardens:** the spot, the species and the girth of the trunk are from [Arvoredo](https://services.arcgis.com/1dSrzEWVQn5kHHyK/arcgis/rest/services/Ambiente_DMEVAE/FeatureServer/0), the city's own list, by the Câmara Municipal de Lisboa ([CC0](https://creativecommons.org/publicdomain/zero/1.0/)), read on January 1, 2027. Empty spots, stumps and dead trees are left out.
+- **Trees in courtyards and private gardens,** which the list lacks, are treetops in the laser scan below that are also green in the infrared version of the [aerial photo of 2025](https://dados.gov.pt/pt/datasets/ortofotos-25-cm-portugal-continental-2025/) by the Direção-Geral do Território (CC BY 4.0). Their species isn't known. Where one crown is wider than a drawn tree, or a grove has no clear tops, several trees fill the green that the scan and the photo show, so their number there is estimated.
+- **Heights** are from the [laser scan of 2024](https://dados.gov.pt/pt/datasets/dados-lidar-de-portugal-continental/) by the Direção-Geral do Território (CC BY 4.0): its surface model minus its bare ground. About one listed tree in six was too small, or not yet there. Its height is estimated from the girth of its trunk, and so is that of a small tree under a large one.
+
+## Ground under Arroios and Penha de França
+
+`site/scripts/art/lisbon-ground.mjs` puts it on the map, from `lisbon-ground.json` beside it. The heights are the bare ground in the same [laser scan of 2024](https://dados.gov.pt/pt/datasets/dados-lidar-de-portugal-continental/) by the Direção-Geral do Território (CC BY 4.0), made smoother for the map's grid of 32 m. The heights of the two viaducts are from its surface model, between the trees and cars that hide them. Around the viaduct of Rua Pascoal de Melo the ground has a height every 2 m, and the street between the houses is from the surface model too, because the bare ground leaves it out. How wide the viaduct's sidewalks are is estimated from the same model, and its walls and railings are typical. The coarse heights of the rest of Lisbon are about 9 m higher on average there, because they include buildings. That broad difference stays, so the edges meet.
+
+## Avenida Almirante Reis
+
+`site/scripts/art/lisbon-streets.mjs` moves the two carriageways apart, by 2.5 m to the west and 2 m to the east between Martim Moniz and Praça do Chile, and draws them 9 m wide instead of 13 m. The shifts were measured on the [aerial photo of 2025](https://dados.gov.pt/pt/datasets/ortofotos-25-cm-portugal-continental-2025/) by the Direção-Geral do Território (CC BY 4.0) in six places, to the nearest half meter, and are the same all along that stretch. Avenida Manuel da Maia is 9 m wide for the same reason.
+
+## Lanes of Arroios and Penha de França
+
+The same script draws 105 lanes 3 to 5.5 m wide instead of 5 or 6 m, because the map gives every small street the same width and these ran into the houses. The widths are the space between the house outlines on the map, which agree with the aerial photo, so they are estimates to the nearest half meter.
+
 ## Castelo de São Jorge and the houses around it
 
 `site/scripts/art/lisbon-castle*.mjs` draw them. Most of it is measured, from two open data sets of Direção-Geral do Território (CC BY 4.0), edited by OpenCities:
@@ -113,3 +143,41 @@ The stone, the battlements, the slits, the doors and the stairs were checked aga
 - [Passeio Panorâmico do Castelo de São Jorge, visto da Couraça](https://commons.wikimedia.org/wiki/File:Passeio_Panor%C3%A2mico_do_Castelo_de_S%C3%A3o_Jorge,_visto_da_Coura%C3%A7a.jpg), Threeohsix, 2024 (CC BY-SA 4.0)
 - [Torre ocidental com bandeira de Portugal, em 2024](https://commons.wikimedia.org/wiki/File:Torre_ocidental_com_bandeira_de_Portugal,_em_2024.jpg), Threeohsix, 2024 (CC BY-SA 4.0)
 - [West towers of Castelejo (Castelo de São Jorge) 99](https://commons.wikimedia.org/wiki/File:West_towers_of_Castelejo_%28Castelo_de_S%C3%A3o_Jorge%29_99.jpg), Kent Wang, 2026 (CC BY 4.0)
+
+## Fonte Luminosa and Alameda Dom Afonso Henriques
+
+`site/scripts/art/lisbon-fonte.mjs` draws the fountain, with its statues in `lisbon-fonte-statues.mjs`. `lisbon-fonte-water.mjs` adds the water, `lisbon-fonte-ground.mjs` the ground and the floors that people walk on, and `lisbon-fonte-trees.mjs` the trees.
+
+- **Plan and heights** of the wall, bowls, basins, terrace, stairs and statues are measured on the [laser scan of 2024](https://dados.gov.pt/pt/datasets/dados-lidar-de-portugal-continental/) by the Direção-Geral do Território (CC BY 4.0), and compared with its [aerial photo of 2025](https://dados.gov.pt/pt/datasets/ortofotos-25-cm-portugal-continental-2025/) (CC BY 4.0). The ground within about 120 m is from the same scan.
+- **Trees:** the listed ones are from the city's [Arvoredo](https://services.arcgis.com/1dSrzEWVQn5kHHyK/arcgis/rest/services/Ambiente_DMEVAE/FeatureServer/0) list (CC0), read on January 2, 2027. The others are treetops in the laser scan, without a known species. Where one crown is wider than a drawn tree, it became several. All heights are from the scan.
+- **Estimated:** the details of the statues, the number of the jets and how high they rise, the depth of the water, and the brightness of the lights. The scenes on the two tall reliefs are made up, because we copied no picture of them.
+- **What the faces, statues, water and lights look like** follows these photos. None of them is part of the model:
+
+  - [Fontana Liminosa - panoramio](https://commons.wikimedia.org/wiki/File:Fontana_Liminosa_-_panoramio.jpg) by Mister No, 2014 ([CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)): the falling water
+  - [Fontana Liminosa - panoramio (1)](https://commons.wikimedia.org/wiki/File:Fontana_Liminosa_-_panoramio_%281%29.jpg) by Mister No, 2014 ([CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)): the jets seen from above
+  - [FonteLuminosa](https://commons.wikimedia.org/wiki/File:FonteLuminosa.JPG) by CorreiaPM, 2008 (public domain): the whole front and the balustrades
+  - [Fonte Luminosa (8450781871)](https://commons.wikimedia.org/wiki/File:Fonte_Luminosa_%288450781871%29.jpg) by Tiago J. G. Fernandes, 2013 ([CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)): the horse and the reliefs
+  - [Fonte Luminosa (8451873228)](https://commons.wikimedia.org/wiki/File:Fonte_Luminosa_%288451873228%29.jpg) by Tiago J. G. Fernandes, 2013 ([CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)): a mermaid with her jet
+  - [Fonte Luminosa Lissabon September 2014](https://commons.wikimedia.org/wiki/File:Fonte_Luminosa_Lissabon_September_2014.jpg) by Felix König, 2014 ([CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)): the front and the stairs
+  - [Fonte Luminosa at night, Alameda Dom Afonso Henriques, Lisbon, Portugal julesvernex2](https://commons.wikimedia.org/wiki/File:Fonte_Luminosa_at_night,_Alameda_Dom_Afonso_Henriques,_Lisbon,_Portugal_julesvernex2.jpg) by Jules Verne Times Two, 2016 ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)): the niches and the night lights
+  - [Fonte Luminosa central sculpture, made by Diogo de Macedo, Alameda Afonso Henriques, Lisbon, Portugal julesvernex2](https://commons.wikimedia.org/wiki/File:Fonte_Luminosa_central_sculpture,_made_by_Diogo_de_Macedo,_Alameda_Afonso_Henriques,_Lisbon,_Portugal_julesvernex2.jpg) by Jules Verne Times Two, 2022 ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)): the bowls and the lights under their edges
+  - [Fonte Luminosa sculpture, by Diogo de Macedo, Alameda Afonso Henriques, Lisbon, Portugal julesvernex2](https://commons.wikimedia.org/wiki/File:Fonte_Luminosa_sculpture,_by_Diogo_de_Macedo,_Alameda_Afonso_Henriques,_Lisbon,_Portugal_julesvernex2.jpg) by Jules Verne Times Two, 2021 ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)): a mermaid on her base
+  - [Fonte Monumental da Alameda at night with half of the illumination not working, Alameda Dom Afonso Henriques, Lisbon, Portugal julesvernex2-3](https://commons.wikimedia.org/wiki/File:Fonte_Monumental_da_Alameda_at_night_with_half_of_the_illumination_not_working,_Alameda_Dom_Afonso_Henriques,_Lisbon,_Portugal_julesvernex2-3.jpg) by Jules Verne Times Two, 2019 ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)): the lights around the statues
+  - [Fonte luminosa (3937360776)](https://commons.wikimedia.org/wiki/File:Fonte_luminosa_%283937360776%29.jpg) by Edgar Jiménez, 2009 ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)): the front from afar
+  - [Long-exposure of Fonte Luminosa at night, Alameda Dom Afonso Henriques, Lisbon, Portugal julesvernex2](https://commons.wikimedia.org/wiki/File:Long-exposure_of_Fonte_Luminosa_at_night,_Alameda_Dom_Afonso_Henriques,_Lisbon,_Portugal_julesvernex2.jpg) by Jules Verne Times Two, 2016 ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)): the jets and cascades at night
+  - [4416 Diogo de Macedo Fonte Monumental 1940](https://commons.wikimedia.org/wiki/File:4416_Diogo_de_Macedo_Fonte_Monumental_1940.jpg) by Manuelvbotelho, 2013 ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)): the rider
+  - [4420 Diogo de Macedo Fonte Monumental 1940](https://commons.wikimedia.org/wiki/File:4420_Diogo_de_Macedo_Fonte_Monumental_1940.jpg) by Manuelvbotelho, 2013 ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)): the rider and a side bowl
+  - [4425 Diogo de Macedo Fonte Monumental 1940](https://commons.wikimedia.org/wiki/File:4425_Diogo_de_Macedo_Fonte_Monumental_1940.jpg) by Manuelvbotelho, 2013 ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)): a mermaid
+  - [Empty Alameda Dom Afonso Henriques during the COVID-19 lockdown, Lisbon, Portugal julesvernex2](https://commons.wikimedia.org/wiki/File:Empty_Alameda_Dom_Afonso_Henriques_during_the_COVID-19_lockdown,_Lisbon,_Portugal_julesvernex2.jpg) by Jules Verne Times Two, 2020 ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)): the terrace, pergola and bench
+  - [Fonte Monumental Alameda D Afonso Henriques Esculturas Diogo Macedo IMG 4500](https://commons.wikimedia.org/wiki/File:Fonte_Monumental_Alameda_D_Afonso_Henriques_Esculturas_Diogo_Macedo_IMG_4500.jpg) by Manuelvbotelho, 2013 ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)): the rider from behind and the wings
+  - [Fonte Monumental Alameda D Afonso Henriques IMG 4492](https://commons.wikimedia.org/wiki/File:Fonte_Monumental_Alameda_D_Afonso_Henriques_IMG_4492.jpg) by Manuelvbotelho, 2013 ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)): the cascades and the rim of the pool
+
+### The Alameda around it
+
+`site/scripts/art/lisbon-alameda.mjs` draws the lawns, paving, hill and streets, from `lisbon-alameda.json` beside it.
+
+- **Outlines** of the lawns, paving, curbs, playground, vents, metro stairs, crossings and cycle lanes, and the spots of the lamps and bus shelters, are read off the national [aerial photo of 2025](https://dados.gov.pt/pt/datasets/ortofotos-25-cm-portugal-continental-2025/) by the Direção-Geral do Território (CC BY 4.0), on January 2, 2027. The lines of the streets and the houses are the map's own.
+- **Worn grass** is where that photo of June 2025 shows it, in softer colors.
+- **Heights of 75 houses** along these streets, and of the kiosk, are from the same laser scan as above.
+- **Roofs of 327 houses** within about 235 m, where the list for Arroios has none, are in `lisbon-alameda-roofs.json`, and `lisbon-alameda-roofs.mjs` draws them. Shapes and colors come from the laser scan and the aerial photo, in the same way as in Arroios. Four of the outlines are yards or terraces, where the scan shows no building, so nothing stands there.
+- **Estimated:** the size of the paving stones, the heights of lamps, shelters and walls, the lines between the lanes, some crossings, and the ground under the trees on the hill, which hide it.

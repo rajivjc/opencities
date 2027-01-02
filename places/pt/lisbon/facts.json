@@ -2434,7 +2434,7 @@
 "r13447750":{"name":"Amoreiras Square","use":"office"},
 "r13796147":{"name":"3","height":14.2,"use":"residential"},
 "r13830688":{"name":"Galerias Ritz","height":8,"use":"retail"},
-"r14004613":{"name":"Miradouro da Fonte Luminosa","use":"viewpoint"},
+"r14004613":{"name":"Fonte Luminosa","use":"viewpoint"},
 "r14015750":{"name":"Ateliers da Casa de Goa"},
 "r15467034":{"name":"Escuteiros Marítimos de Belém"},
 "r15467035":{"name":"Clube Naval de Lisboa","use":"restaurant","website":"https://restaurantedoclubenavaldelisboa.pt/en_GB/"},
@@ -2503,5 +2503,6 @@
 "r22994424":{"name":"Asilo da Ajuda","height":9,"use":"university"},
 "w708571905":{"name":"Pink Street"},
 "r19072300":{"name":"Castelo de São Jorge"},
-"w83388539":{"name":"Castelo de São Jorge"}
+"w83388539":{"name":"Castelo de São Jorge"},
+"w245368084": {"name":"Alameda Dom Afonso Henriques"}
 }
