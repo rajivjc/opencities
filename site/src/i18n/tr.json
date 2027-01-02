@@ -652,7 +652,7 @@
   "privacy.github": "Katkıda bulunursan",
   "privacy.github.public": "Katkılar GitHub'da yapılır. Kullanıcı adın ve gönderdiğin her şey orada herkese açıktır.",
   "privacy.github.shown": "Kullanıcı adın ve GitHub fotoğrafın bu sitede de görünür: yaptığın yerlerin ve binaların yanında, katkıda bulunanlar sayfasında ve senin için hazırlanan sertifikada.",
-  "privacy.github.pets": "Bir evcil hayvan bırakırsan kullanıcı adın onun başının üstünde de görünür. Kullanıcı adını, GitHub hesap numaranı, evcil hayvanı ve yerini, sen onu eve götürene kadar saklarız.",
+  "privacy.github.pets": "Bir evcil hayvan bırakırsan kullanıcı adın onun başının üstünde de görünür. Kullanıcı adını, GitHub hesap numaranı, evcil hayvanı ve yerini, sen onu eve götürene kadar saklarız. Ne zaman geldiğini ve onu en son ne zaman değiştirdiğini de saklarız. Bunların hepsi Google'ın veritabanı Firestore'dadır. Kötüye kullanımı önlemek için hesap numarandan üretilen bir kodu da yaklaşık bir gün saklarız.",
   "privacy.sign": "Giriş yaparsan",
   "privacy.sign.get": "Proje sorumluları, pull request'leri burada yanıtlamak için GitHub ile giriş yapabilir. GitHub bize kullanıcı adını, hesap numaranı ve bu projeye yazma iznin olup olmadığını bildirir, şifreni ise asla. Katkıda bulunanlar da evcil hayvan bırakmak için giriş yapabilir.",
   "privacy.sign.cookie": "Şifreli bir çerez oturumunu 7 güne kadar açık tutar, bir diğeri de giriş yaparken 10 dakika kalır. Kopyasını saklamayız. Çıkış yapınca silinir.",

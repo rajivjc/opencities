@@ -652,7 +652,7 @@
   "privacy.github": "If you contribute",
   "privacy.github.public": "Contributions happen on GitHub. Your username and what you submit are public there.",
   "privacy.github.shown": "Your username and GitHub picture also appear on this site: with the places and buildings you made, on the contributors page and on the certificate made for you.",
-  "privacy.github.pets": "If you leave a pet, your username also shows over its head. We keep your username, your GitHub account number, the pet and its spot until you take it home.",
+  "privacy.github.pets": "If you leave a pet, your username also shows over its head. We keep your username, your GitHub account number, the pet and its spot until you take it home. We also keep when it moved in and when you last changed it. All of this is in Firestore, a database by Google. To stop misuse, we also keep a code made from your account number for about a day.",
   "privacy.sign": "If you sign in",
   "privacy.sign.get": "The project's maintainers can sign in with GitHub to answer pull requests here. GitHub tells us your username, your account number and whether you can write to this project, never your password. Contributors can also sign in to leave a pet.",
   "privacy.sign.cookie": "One encrypted cookie keeps you signed in for up to 7 days, and another lasts 10 minutes while you sign in. We keep no copy. Signing out deletes it.",

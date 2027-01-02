@@ -652,7 +652,7 @@
   "privacy.github": "Wenn du etwas beiträgst",
   "privacy.github.public": "Beiträge entstehen auf GitHub. Dein Benutzername und deine Beiträge sind dort öffentlich.",
   "privacy.github.shown": "Dein Benutzername und dein GitHub-Bild erscheinen auch auf dieser Website: bei den Orten und Gebäuden, die du gemacht hast, auf der Seite der Mitwirkenden und auf deiner Urkunde.",
-  "privacy.github.pets": "Wenn du ein Haustier hierlässt, steht dein Benutzername auch über seinem Kopf. Wir speichern deinen Benutzernamen, deine GitHub-Kontonummer, das Haustier und seinen Platz, bis du es nach Hause holst.",
+  "privacy.github.pets": "Wenn du ein Haustier hierlässt, steht dein Benutzername auch über seinem Kopf. Wir speichern deinen Benutzernamen, deine GitHub-Kontonummer, das Haustier und seinen Platz, bis du es nach Hause holst. Wir speichern auch, wann es eingezogen ist und wann du es zuletzt geändert hast. Das alles liegt in Firestore, einer Datenbank von Google. Gegen Missbrauch behalten wir außerdem etwa einen Tag lang einen Code, der aus deiner Kontonummer gebildet wird.",
   "privacy.sign": "Wenn du dich anmeldest",
   "privacy.sign.get": "Das Projektteam kann sich mit GitHub anmelden, um hier auf Pull Requests zu antworten. GitHub nennt uns deinen Benutzernamen, deine Kontonummer und ob du Schreibzugriff auf dieses Projekt hast, nie dein Passwort. Auch wer mitgebaut hat, kann sich anmelden, um ein Haustier zu hinterlassen.",
   "privacy.sign.cookie": "Ein verschlüsseltes Cookie hält dich bis zu 7 Tage angemeldet, ein zweites gilt 10 Minuten, während du dich anmeldest. Wir behalten keine Kopie. Beim Abmelden wird es gelöscht.",

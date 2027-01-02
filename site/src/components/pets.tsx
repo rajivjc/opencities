@@ -6,13 +6,14 @@ import { type Listed, fullName } from "@/lib/brand";
 import { GITHUB } from "@/lib/logos";
 import { addressIn, type Key, localeOf, pathOf } from "@/lib/language";
 import { petName } from "@/lib/pet-name";
+import type { Own } from "@/lib/pet-desk";
 import { type Built, MOST } from "@/lib/pets";
 import { SignIn, signOut } from "./account";
 import { Footer, Header } from "./header";
 import { usePlaces, useText } from "./text";
 
 type Kind = (typeof KINDS)[number];
-type Found = { user: string; built: Built[]; pets: Record<string, Pet[]> };
+type Found = { user: string; built: Built[]; pets: Record<string, Pet[]>; yours: Own[] };
 const PICK = "h-12 w-full min-w-0 rounded-lg border border-[#8fb4d3] bg-white px-3 font-medium text-black";
 
 const BIG = "flex min-h-14 items-center justify-center gap-2.5 rounded-lg px-6 py-2 text-center text-xl font-semibold hover:brightness-105 max-sm:w-full";
@@ -102,7 +103,7 @@ const keepChoice = (c: Partial<Choice> & { place?: string }) => { try { sessionS
 async function ask<T>(method: string, body?: object): Promise<T | number> {
   try { const r = await fetch("/api/pets/mine", { method, ...(body && { body: JSON.stringify(body) }), signal: AbortSignal.timeout(20_000) }); return r.ok ? await r.json() as T : r.status; } catch { return 0; }
 }
-type Done = { pets: Found["pets"] } | { why: "wrong" | "full" | "taken" | "often" };
+type Done = Pick<Found, "pets" | "yours"> | { why: "wrong" | "full" | "taken" | "often" };
 const SIGN = `${BIG} bg-[#f3c56b] text-black`, SORRY = "rounded-xl bg-[#f7dfd8] px-4 py-3.5 font-medium text-black";
 
 /** Where somebody chooses a pet, and one of their own buildings for it. They sign in with GitHub, and nobody has to approve it. */
@@ -111,9 +112,11 @@ export function LeavePet({ places: all }: { places: Listed[] }) {
   const [kind, setKind] = useState<Kind>("duck"), [at, setAt] = useState(""), [on, setOn] = useState("");
   /** Who is signed in and what they built. "out" is nobody, and "off" a site without a sign-in. */
   const [found, setFound] = useState<Found | "asking" | "out" | "off" | "failed">("asking"), me = typeof found === "object" ? found : null;
-  const [step, setStep] = useState<"" | "moving" | "slow" | "there">(""), [sorry, setSorry] = useState<Key | "">("");
-  const load = useCallback(async () => {
+  const [step, setStep] = useState<"" | "moving" | "slow" | "there">(""), [sorry, setSorry] = useState<Key | "">(""), [stuck, setStuck] = useState(false), list = useRef<HTMLHeadingElement>(null);
+  /** `quiet` leaves the page as it is when the server doesn't answer. */
+  const load = useCallback(async (quiet = false) => {
     const got = await ask<Found>("GET");
+    if (quiet && typeof got === "number") return;
     if (typeof got === "number") return setFound(got === 401 ? "out" : got === 501 ? "off" : "failed");
     const had = keptChoice(), city = got.built.find((b) => b.id === had.at || (had.place && pathOf(b.id) === `/${had.place}`)) ?? got.built[0];
     setFound(got); setAt(city?.id ?? ""); setOn(firstSpot(city, got.pets, got.user, had.on));
@@ -138,15 +141,15 @@ export function LeavePet({ places: all }: { places: Listed[] }) {
   const spots = (city?.buildings ?? []).filter((b, i, all) => b.id === on || !all.some((o, k) => o.name && o.name === b.name && (o.id === on || k < i))).sort((a, b) => (a.name || a.id).localeCompare(b.name || b.id, localeOf(language), { numeric: true }));
   const rules = t("pets.rules").split("|").reduce<string[][]>((all, w, i) => (i % 2 ? all[all.length - 1].push(w) : all.push([w]), all), []);
   const spotName = (id: string, spot: string) => (spot === "start" ? t("pets.start") : me?.built.find((b) => b.id === id)?.buildings.find((b) => b.id === spot)?.name || spot);
-  const pageFor = (id: string, spot: string) => addressIn(language, `${pathOf(id)}?${new URLSearchParams({ pet: me!.user, beside: spot })}`);
-  const yours = me ? Object.entries(me.pets).flatMap(([id, pets]) => { const p = pets.find(isMine), where = places.find((o) => o.id === id); return p && where ? [{ ...p, id, where }] : []; }) : [];
+  const pageFor = (id: string, spot: string, by = me!.user) => addressIn(language, `${pathOf(id)}?${new URLSearchParams({ pet: by, beside: spot })}`);
+  const yours = (me?.yours ?? []).map((p) => ({ ...p, id: p.place, where: places.find((o) => o.id === p.place) }));
   /** What the server said, or what went wrong. */
   const answer = (got: Done | number): boolean => {
-    if (typeof got === "object" && "pets" in got) { setFound({ ...me!, pets: got.pets }); return true; }
+    if (typeof got === "object" && "pets" in got) { setFound({ ...me!, pets: got.pets, yours: got.yours }); return true; }
     if (got === 401) setFound("out");
     setSorry(got === 401 ? "pets.expired" : typeof got === "object" && got.why === "taken" ? "pets.taken" : "pets.failed");
-    // Somebody else was quicker, so what is free has changed.
-    if (typeof got === "object") void load();
+    // Somebody else was quicker, or it was saved and only the answer got lost.
+    if (got !== 401) void load(true);
     return false;
   };
   const leave = async () => {
@@ -158,7 +161,13 @@ export function LeavePet({ places: all }: { places: Listed[] }) {
     setStep(there ? "there" : "");
     if (there) { scrollTo({ top: 0 }); setTimeout(() => top.current?.focus({ preventScroll: true })); }
   };
-  const home = async (id: string) => { setSorry(""); answer(await ask<Done>("DELETE", { place: id })); };
+  const home = async (id: string) => {
+    setSorry(""); setStuck(false);
+    const got = await ask<Done>("DELETE", { place: id });
+    if (got === 401) return void answer(got);
+    if (typeof got === "object" && "pets" in got) { setFound({ ...me!, pets: got.pets, yours: got.yours }); return list.current?.focus({ preventScroll: true }); }
+    setStuck(true); void load(true);
+  };
   const alarm = sorry && <p role="alert" className={SORRY}>{t(sorry)}</p>, arrow = <span aria-hidden className="rtl:-scale-x-100">→</span>;
   if (step === "there" && me && place) return (
     <>
@@ -184,19 +193,19 @@ export function LeavePet({ places: all }: { places: Listed[] }) {
         <div className="max-w-2xl"><h1 className="text-[clamp(2.4rem,7vw,4rem)] leading-none">{t("pets.title")}</h1><p className="pt-4">{t("pets.text")}</p></div>
         {yours.length > 0 && (
           <section className="ph-no-capture grid gap-3">
-            <h2 className="text-3xl">{t("pets.yours")}</h2>
+            <h2 ref={list} tabIndex={-1} className="text-3xl outline-none focus-visible:outline-none!">{t("pets.yours")}</h2>
             <ul className="grid gap-3">{yours.map((p) => (
               <li key={p.id} className="flex flex-wrap items-center gap-x-5 gap-y-3 rounded-xl bg-[#d5e6f4] p-4 text-black">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                {p.where.picture && <img src={`/places/${p.id}/preview.jpg`} alt="" className="aspect-[4/3] w-24 rounded-lg border-2 border-white object-cover" />}
-                <p className="min-w-40 flex-1 leading-snug wrap-anywhere"><span className="text-xl font-semibold">{t(`pets.${p.kind}` as Key)}, {p.where.name}</span><br /><bdi>{spotName(p.id, p.on)}</bdi></p>
+                {p.where?.picture && <img src={`/places/${p.id}/preview.jpg`} alt="" className="aspect-[4/3] w-24 rounded-lg border-2 border-white object-cover" />}
+                <p className="min-w-40 flex-1 leading-snug wrap-anywhere"><span className="text-xl font-semibold">{t(`pets.${p.kind}` as Key)}, {p.where?.name ?? p.id}</span>{p.shown && <><br /><bdi>{spotName(p.id, p.on)}</bdi></>}</p>
                 <div className="flex flex-wrap items-center gap-x-5 gap-y-2 max-sm:w-full">
-                  <Link href={pageFor(p.id, p.on)} prefetch={false} className="flex min-h-12 items-center justify-center gap-2 rounded-lg bg-[#0b5cad] px-5 font-semibold text-white hover:brightness-110 max-sm:flex-1">{t("pets.meet")}{arrow}</Link>
+                  {p.shown && <Link href={pageFor(p.id, p.on, p.by)} prefetch={false} className="flex min-h-12 items-center justify-center gap-2 rounded-lg bg-[#0b5cad] px-5 font-semibold text-white hover:brightness-110 max-sm:flex-1">{t("pets.meet")}{arrow}</Link>}
                   <button onClick={() => void home(p.id)} className="min-h-12 font-medium underline">{t("pets.home")}</button>
                 </div>
               </li>
             ))}</ul>
-            {(!on || full) && alarm}
+            {stuck ? <p role="alert" className={SORRY}>{t("walk.failed")}</p> : (!on || full) && alarm}
           </section>
         )}
         <dl className="grid gap-3 sm:grid-cols-3">{rules.map(([what, how], i) => (

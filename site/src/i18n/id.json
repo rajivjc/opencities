@@ -652,7 +652,7 @@
   "privacy.github": "Jika kamu berkontribusi",
   "privacy.github.public": "Kontribusi dilakukan di GitHub. Nama penggunamu dan apa pun yang kamu kirim bersifat publik di sana.",
   "privacy.github.shown": "Nama pengguna dan foto GitHub-mu juga muncul di situs ini: bersama tempat dan bangunan yang kamu buat, di halaman kontributor, dan di sertifikat yang dibuat untukmu.",
-  "privacy.github.pets": "Jika kamu meninggalkan hewan peliharaan, nama penggunamu juga muncul di atas kepalanya. Kami menyimpan nama penggunamu, nomor akun GitHub-mu, hewan itu, dan tempatnya sampai kamu membawanya pulang.",
+  "privacy.github.pets": "Jika kamu meninggalkan hewan peliharaan, nama penggunamu juga muncul di atas kepalanya. Kami menyimpan nama penggunamu, nomor akun GitHub-mu, hewan itu, dan tempatnya sampai kamu membawanya pulang. Kami juga menyimpan kapan hewan itu datang dan kapan terakhir kali kamu mengubahnya. Semua ini ada di Firestore, basis data dari Google. Untuk mencegah penyalahgunaan, kami juga menyimpan kode yang dibuat dari nomor akunmu selama sekitar satu hari.",
   "privacy.sign": "Jika kamu masuk",
   "privacy.sign.get": "Pengelola proyek bisa masuk dengan GitHub untuk menanggapi pull request di sini. GitHub memberi tahu kami nama pengguna, nomor akunmu, dan apakah kamu punya akses tulis ke proyek ini, tidak pernah kata sandimu. Kontributor juga bisa masuk untuk meninggalkan hewan peliharaan.",
   "privacy.sign.cookie": "Satu cookie terenkripsi membuatmu tetap masuk hingga 7 hari, dan satu lagi berlaku 10 menit selama proses masuk. Kami tidak menyimpan salinannya. Saat kamu keluar, cookie itu dihapus.",

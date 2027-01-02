@@ -664,7 +664,7 @@
   "privacy.github": "Jeśli współtworzysz projekt",
   "privacy.github.public": "Praca nad projektem odbywa się na GitHubie. Twoja nazwa użytkownika i przesłane zmiany są tam publiczne.",
   "privacy.github.shown": "Nazwa użytkownika i zdjęcie z GitHuba pojawiają się też w tym serwisie: przy miejscach i budynkach, które stworzysz, na stronie współtwórców i na Twoim certyfikacie.",
-  "privacy.github.pets": "Jeśli zostawisz zwierzaka, Twoja nazwa użytkownika pojawi się też nad jego głową. Przechowujemy Twoją nazwę użytkownika, numer konta GitHub, zwierzaka i jego miejsce, dopóki nie zabierzesz go do domu.",
+  "privacy.github.pets": "Jeśli zostawisz zwierzaka, Twoja nazwa użytkownika pojawi się też nad jego głową. Przechowujemy Twoją nazwę użytkownika, numer konta GitHub, zwierzaka i jego miejsce, dopóki nie zabierzesz go do domu. Przechowujemy też informację, kiedy się wprowadził i kiedy ostatnio go zmieniono. Wszystko to znajduje się w Firestore, bazie danych Google. Aby zapobiec nadużyciom, przez około dzień przechowujemy też kod utworzony z numeru Twojego konta.",
   "privacy.sign": "Jeśli się logujesz",
   "privacy.sign.get": "Opiekunowie projektu mogą zalogować się przez GitHub, aby odpowiadać tu na pull requesty. GitHub przekazuje nam Twoją nazwę użytkownika, numer konta i informację, czy masz prawo zapisu w tym projekcie, nigdy hasło. Współtwórcy też mogą się zalogować, aby zostawić zwierzaka.",
   "privacy.sign.cookie": "Jeden zaszyfrowany plik cookie pamięta logowanie do 7 dni, a drugi działa 10 minut w trakcie logowania. Nie przechowujemy kopii. Wylogowanie usuwa plik cookie.",

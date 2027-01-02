@@ -47,7 +47,7 @@ test("only a contributor has a pet, and only beside their own work", async () =>
   const { base, pets } = desk();
   for (const [who, said] of [[person("Stranger"), pet("gb/bath", "w1")], [BUILDER, pet("gb/bath", "start")], [BUILDER, pet("gb/bath", "w3")], [BUILDER, pet("gb/bath", "w4")], [BUILDER, pet("us/yosemite", "w6")], [BUILDER, pet("gb/bath", "w1", "horse")], [BUILDER, pet("xx/atlantis", "w1")], [BUILDER, null], [BUILDER, { ...pet("gb/bath", "start"), by: "Adder", user: "Adder", id: ADDER.id }]]) assert.deepEqual(await leavePet(base, who, said, known), { why: "wrong" }, JSON.stringify(said));
   assert.deepEqual(pets(), []);
-  assert.deepEqual(await leavePet(base, BUILDER, pet("gb/bath", "w1"), known), { pets: { "gb/bath": [{ by: "Builder", kind: "duck", on: "w1" }] } });
+  assert.deepEqual(await leavePet(base, BUILDER, pet("gb/bath", "w1"), known), { pets: { "gb/bath": [{ by: "Builder", kind: "duck", on: "w1" }] }, yours: [{ place: "gb/bath", kind: "duck", on: "w1", by: "Builder", shown: true }] });
   // Nothing but these things is kept, and nobody else learns the account's number.
   assert.deepEqual(Object.keys((await saved(base.store))[0]).sort(), ["at", "by", "id", "kind", "on", "place", "since"]);
   assert.ok(!JSON.stringify(await mine(base, ADDER, known)).includes(String(BUILDER.id)));
@@ -88,6 +88,16 @@ test("a pet goes when its building does, and nobody changes theirs more than 60 
   for (let i = 0; i < 60; i++) assert.ok("pets" in await leavePet(base, BUILDER, pet("gb/bath", "w1"), known));
   assert.deepEqual(await leavePet(base, BUILDER, pet("gb/bath", "w1"), known), { why: "often" });
   assert.deepEqual(petsFrom(await saved(base.store), { ...known, works: {} }), {});
+});
+
+test("somebody can always take home what we keep for them, also when their building is gone or they changed their username", async () => {
+  const { base, pets } = desk();
+  await leavePet(base, BUILDER, pet("gb/bath", "w1"), known);
+  const gone = { ...known, works: {} }, renamed = { ...BUILDER, login: "New-Name" }, left = { place: "gb/bath", kind: "duck", on: "w1", by: "Builder" };
+  assert.deepEqual((await mine(base, BUILDER, gone)).yours, [{ ...left, shown: false }]);
+  assert.deepEqual((await mine(base, renamed, known)).yours, [{ ...left, shown: true }]);
+  assert.deepEqual((await mine(base, ADDER, known)).yours, [], "nobody gets somebody else's");
+  assert.deepEqual((await takeHome(base, renamed, "gb/bath", gone)).yours, []); assert.deepEqual(pets(), []);
 });
 
 test("what a page sends does no harm", () => {

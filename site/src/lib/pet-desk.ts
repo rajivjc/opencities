@@ -24,13 +24,22 @@ export async function saved(store: Pick<Store, "find">): Promise<Saved[]> {
   return all.map((d) => read(d.data));
 }
 
-export const mine = async (base: Base, who: Person, known: Known): Promise<{ user: string; built: Built[]; pets: Pets }> => ({ user: who.login, built: builtBy(who.login, known), pets: petsFrom(await saved(base.store), known) });
+/** One of somebody's own pets. `shown` is false when it can't be in the city any more, for example because its building is gone. */
+export type Own = { place: string; kind: string; on: string; by: string; shown: boolean };
+export type Now = { pets: Pets; yours: Own[] };
+/** Everybody's pets, and all that we keep for this person, by their account's number. So they can take home a pet that nobody sees, also after they changed their username. */
+function nowFor(all: Saved[], who: Person, known: Known): Now {
+  const pets = petsFrom(all, known);
+  return { pets, yours: all.filter((p) => p.id === who.id).map(({ place, kind, on, by }) => ({ place, kind, on, by, shown: Boolean(pets[place]?.some((o) => o.by === by && o.on === on)) })) };
+}
+
+export const mine = async (base: Base, who: Person, known: Known): Promise<{ user: string; built: Built[] } & Now> => ({ user: who.login, built: builtBy(who.login, known), ...nowFor(await saved(base.store), who, known) });
 
 const often = (base: Base, who: Person) => limitsOf(base).take(`pet ${who.id} ${Math.floor(base.now() / HOUR)}`, OFTEN).then((ok) => !ok);
 const has = (pets: Pets, place: string, who: Person) => pets[place]?.find((p) => p.by.toLowerCase() === who.login.toLowerCase());
 
 /** Somebody's pet moves in, or moves within the city. */
-export async function leavePet(base: Base, who: Person, said: unknown, known: Known): Promise<{ pets: Pets } | { why: Why }> {
+export async function leavePet(base: Base, who: Person, said: unknown, known: Known): Promise<Now | { why: Why }> {
   const choice = choiceIn(said), { store } = base;
   if (!choice || !mayStand(builtBy(who.login, known), choice.place, choice.on)) return { why: "wrong" };
   if (await often(base, who)) return { why: "often" };
@@ -41,17 +50,17 @@ export async function leavePet(base: Base, who: Person, said: unknown, known: Kn
   if (!(before && await store.commit([{ set: path, data: now }])) && !(await store.commit([{ add: path, data: { ...now, since: at } }]))) await store.commit([{ set: path, data: now }]);
   // Somebody else may have been quicker in the same moment, and was told yes. Then this one goes back to where it was.
   const all = await saved(store), others = petsFrom(all.filter((p) => p.id !== who.id), known)[place] ?? [], taken = on === "start" && others.some((p) => p.on === "start");
-  if (!taken && (own || others.length < MOST)) return { pets: petsFrom(all, known) };
+  if (!taken && (own || others.length < MOST)) return nowFor(all, who, known);
   await store.commit([before ? { set: path, data: before } : { drop: path }]);
   return { why: taken ? "taken" : "full" };
 }
 
 /** Somebody takes their pet home, which deletes what we kept about it. */
-export async function takeHome(base: Base, who: Person, place: unknown, known: Known): Promise<{ pets: Pets } | { why: Why }> {
+export async function takeHome(base: Base, who: Person, place: unknown, known: Known): Promise<Now | { why: Why }> {
   if (typeof place !== "string" || !/^[a-z]{2}\/[a-z0-9-]{1,80}$/.test(place)) return { why: "wrong" };
   if (await often(base, who)) return { why: "often" };
   await base.store.commit([{ drop: pathFor(place, who.id) }]);
-  return { pets: petsFrom(await saved(base.store), known) };
+  return nowFor(await saved(base.store), who, known);
 }
 
 /** A maintainer takes somebody's pet away. It says whether there was one. */

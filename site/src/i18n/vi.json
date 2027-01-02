@@ -652,7 +652,7 @@
   "privacy.github": "Nếu bạn đóng góp",
   "privacy.github.public": "Việc đóng góp diễn ra trên GitHub. Tên người dùng và mọi nội dung bạn gửi đều công khai ở đó.",
   "privacy.github.shown": "Tên người dùng và ảnh GitHub của bạn cũng xuất hiện trên trang web này: cạnh những địa điểm và tòa nhà bạn đã làm, trên trang người đóng góp và trên chứng nhận dành cho bạn.",
-  "privacy.github.pets": "Nếu bạn để lại thú cưng, tên người dùng của bạn cũng hiện trên đầu nó. Chúng tôi lưu tên người dùng, số tài khoản GitHub của bạn, thú cưng và chỗ của nó cho đến khi bạn đưa nó về nhà.",
+  "privacy.github.pets": "Nếu bạn để lại thú cưng, tên người dùng của bạn cũng hiện trên đầu nó. Chúng tôi lưu tên người dùng, số tài khoản GitHub của bạn, thú cưng và chỗ của nó cho đến khi bạn đưa nó về nhà. Chúng tôi cũng lưu thời điểm nó đến và lần cuối bạn thay đổi nó. Tất cả nằm trong Firestore, một cơ sở dữ liệu của Google. Để ngăn lạm dụng, chúng tôi cũng giữ một mã tạo từ số tài khoản của bạn trong khoảng một ngày.",
   "privacy.sign": "Nếu bạn đăng nhập",
   "privacy.sign.get": "Người bảo trì dự án có thể đăng nhập bằng GitHub để trả lời các pull request tại đây. GitHub cho chúng tôi biết tên người dùng, số tài khoản của bạn và việc bạn có quyền ghi vào dự án này hay không, không bao giờ cho biết mật khẩu. Người đóng góp cũng có thể đăng nhập để để lại thú cưng.",
   "privacy.sign.cookie": "Một cookie được mã hóa giữ cho bạn đăng nhập tối đa 7 ngày, một cookie khác tồn tại 10 phút trong lúc bạn đăng nhập. Chúng tôi không giữ bản sao. Đăng xuất là cookie bị xóa.",

@@ -652,7 +652,7 @@
   "privacy.github": "Se contribuisci",
   "privacy.github.public": "I contributi avvengono su GitHub. Il tuo nome utente e ciò che invii lì sono pubblici.",
   "privacy.github.shown": "Il tuo nome utente e la tua immagine GitHub compaiono anche su questo sito: accanto ai luoghi e agli edifici che hai creato, nella pagina dei collaboratori e sul tuo certificato.",
-  "privacy.github.pets": "Se lasci un animaletto, il tuo nome utente compare anche sopra la sua testa. Conserviamo il tuo nome utente, il numero del tuo account GitHub, l'animaletto e il suo posto finché non lo riporti a casa.",
+  "privacy.github.pets": "Se lasci un animaletto, il tuo nome utente compare anche sopra la sua testa. Conserviamo il tuo nome utente, il numero del tuo account GitHub, l'animaletto e il suo posto finché non lo riporti a casa. Conserviamo anche quando è arrivato e quando lo hai modificato l'ultima volta. Tutto questo si trova in Firestore, un database di Google. Per evitare abusi, conserviamo anche per circa un giorno un codice ricavato dal numero del tuo account.",
   "privacy.sign": "Se accedi",
   "privacy.sign.get": "Chi mantiene il progetto può accedere con GitHub per rispondere qui alle pull request. GitHub ci dice il tuo nome utente, il numero del tuo account e se puoi scrivere in questo progetto, mai la tua password. Anche chi contribuisce può accedere per lasciare un animaletto.",
   "privacy.sign.cookie": "Un cookie cifrato mantiene il tuo accesso fino a 7 giorni, e un altro dura 10 minuti mentre accedi. Non ne conserviamo copie. Quando esci, viene eliminato.",
