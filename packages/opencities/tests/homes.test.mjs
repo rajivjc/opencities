@@ -147,6 +147,15 @@ test("only the strip between two roadways is marked as a median, and other place
   assert.ok(z.length > 0 && z.every((v) => v < 0.1 && v > -20.1));
 });
 
+test("only a place with trails of its own paints them, and other places keep the shared program", () => {
+  const draw = (style) => { const scene = new THREE.Scene(); streetsOf(scene, divided, [], ground, { defines: {}, uniforms: {} }, true, [], undefined, false, undefined, undefined, undefined, undefined, false, style).follow(0, -10, []); return scene.children.slice(0, 2).map((m) => m.material); };
+  for (const m of draw(undefined)) assert.equal(m.defines.LOCAL_TRAILS, undefined);
+  const [sides, asphalt] = draw({ trails: "#857b70" });
+  assert.equal(sides.defines.LOCAL_TRAILS, undefined);
+  assert.equal(asphalt.defines.LOCAL_TRAILS, 1);
+  assert.deepEqual(asphalt.uniforms.uTrail.value.toArray().map((v) => Math.round(v * 255)), [0x85, 0x7b, 0x70]);
+});
+
 test("a junction isn't mistaken for a median, however wide its streets are", () => {
   // A side street of 14 m ends on a main street of 14 m, with no second roadway beside either.
   const tee = [[14, -200, 0, 0, 0, 200, 0], [14, 0, 0, 0, 200]], scene = new THREE.Scene();

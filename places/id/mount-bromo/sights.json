@@ -1,0 +1,8 @@
+{"source":"OpenStreetMap contributors and Wikidata","license":"ODbL","read":"2027-01-02",
+"sights":{
+"n59073041":{"kind":"peak","name":"Mount Bromo","at":[-7.9420691,112.9529769],"elevation":2329,"wikidata":"Q679590","names":{"zh":"布罗莫火山","es":"Monte Bromo","fr":"Bromo","ja":"ブロモ山","de":"Bromo","pt":"Monte Bromo","it":"Bromo","ko":"브로모 화산","hi":"ब्रोमो पर्वत","pl":"Bromo","ru":"Бромо","he":"ברומו","ar":"جبل برومو","id":"Gunung Bromo","vi":"Núi Bromo","th":"เขาโบรโม"}},
+"n1070185538":{"kind":"peak","name":"Penanjakan","at":[-7.9037251,112.9521356],"elevation":2782},
+"n1070164732":{"kind":"peak","name":"Gunung Widodaren","at":[-7.9507078,112.9372148],"elevation":2614},
+"n1070187415":{"kind":"peak","name":"Gunung Kursi","at":[-7.959698,112.9561093],"elevation":2581},
+"n1070195603":{"kind":"peak","name":"Mount Batok","at":[-7.9347675,112.9472895],"elevation":2470}
+}}

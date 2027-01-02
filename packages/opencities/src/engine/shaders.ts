@@ -29,8 +29,8 @@ export const STONES: Record<Stone, { kind: number; color: string; shows: [number
 export type HomeShares = { /** Iron over the windows. */ bars: number; /** A gate for a car. */ gates: number; /** A porch, where there is room. */ porches: number };
 /** Small houses up close, for someone who walks. A `town` on the same map can have shares of its own. */
 export type Homes = HomeShares & { coping: string[]; iron: string[]; doors: string[]; town?: HomeShares & { at: [lat: number, lon: number]; reach: number } };
-/** Streets up close: the paint of the curbs of main streets, grass on the strip between two roadways, lamps with two arms on that strip, and the colors of shop awnings. */
-export type StreetLook = { curb?: string; median?: string; twinLamps?: boolean; awnings?: string[] };
+/** Streets up close: the paint of the curbs of main streets, grass on the strip between two roadways, lamps with two arms on that strip, the colors of shop awnings, and the sand or soil of paths and tracks that nobody paved. */
+export type StreetLook = { trails?: string; curb?: string; median?: string; twinLamps?: boolean; awnings?: string[] };
 export type Look = { homes?: Homes; street?: StreetLook; /** Bushes under 3 m are low brown and olive cushions, as on dry Aegean hills. */ scrub?: boolean; front?: { bay: number; inset: number; sill: number; frame: number; brick: number; balconies?: boolean }; walls: string[]; roofs: string[]; ground: string; road: string; green: string; /** The country beyond an inland map's edge. */ wild?: string; /** The color of rivers, lakes and the sea, for brown or green water. Without it, they are blue, with the waves of the sea. */ water?: string; /** Colors of pitched tile roofs, where small buildings usually have them. */ tiles?: string[]; /** How many of those small buildings have one, from 0 to 1. Without it, 0.85. The rest are flat. */ pitched?: number; /** Water tanks on flat roofs, and how many roofs have one, from 0 to 1. */ tanks?: { colors: string[]; share: number }; /** With `tiles`, gives low houses single slopes, gables and peaks at their own pitch, in these colors. */ clay?: string[]; /** Pines and firs instead of trees with round crowns. */ conifers?: boolean; /** Country roads: no sidewalks, crossings, street lamps or traffic lights. */ country?: boolean; /** Roads of bare concrete slabs instead of asphalt, with grass right up to them: no sidewalks, crosswalks, lane lines or traffic lights. */ concrete?: boolean; /** From this height in meters, wall colors fade toward stone and concrete, because towers are rarely brick. Without it, 40. */ brickTo?: number; /** How common glass fronts are, where 1 is typical and 0.5 is half as many. */ glass?: number; /** How much of the aerial photo shows on streets and roofs, where 1 is all of it. In narrow streets a photo mostly shows leaning buildings. Parks always show it. */ photo?: number; /** On a hilly map, streets and parks within this many meters of the center are painted in a second, sharper picture. It takes 22 MB of graphics memory. */ close?: number; /** Above this many meters over the map's zero, the ground shows all of the photo. For a mountain beside a town whose photo is from a satellite, too coarse for its streets. */ open?: number; /** The color of bare cliffs in high mountains, where snow in the photo stays white on them. Without it, cliffs are pale granite. */ rock?: string; /** What the bare rock is, so it is drawn with the right marks. Without it, cliffs look like old weathered granite. The color still comes from `rock`. */ stone?: Stone; /** How far the air is clear in a park, or in a city in the mountains, in meters, where 11,000 is typical. Thin mountain air is clearer. */ clear?: number; /** The far edge of the country around a park fades into the sky, for a map seen from high up in clear air. */ fades?: boolean };
 
 /** The time of day. See light.ts. */
@@ -2225,6 +2225,9 @@ export const streetFragment = /* glsl */ `
   #ifdef LOCAL_PAVING
   uniform sampler2D uAggregate;
   #endif
+  #ifdef LOCAL_TRAILS
+  uniform vec3 uTrail;
+  #endif
   // How this place paints its streets, from road-marks.ts. The first of two is at traffic lights, or on two-lane streets.
   uniform vec3 uBars[2]; uniform vec3 uEdges[2]; uniform vec4 uCentre[2]; uniform vec2 uLane; uniform float uLeft; uniform vec3 uGold;
   varying vec3 vMark;
@@ -2335,6 +2338,12 @@ export const streetFragment = /* glsl */ `
     } else if (free > 110.0) {
       // COBBLED in explore/streets.ts. No lines are painted on cobbles.
       c = setts(across, along, grain);
+    #ifdef LOCAL_TRAILS
+    } else if (half_ < 1.6) {
+      // Paths and tracks of sand or soil: two worn ruts on a track, and no drains or lines.
+      float rut = smoothstep(1.0, 1.3, half_) * (1.0 - smoothstep(0.12, 0.34, abs(off - 0.72)));
+      c = uTrail * (1.0 + 0.3 * grain - 0.14 * rut * close);
+    #endif
     #ifdef CONCRETE
     } else {
       // Slabs with a joint down the middle and one across every 4.5 m on each side, ribbed for grip, and a worn white line along the edge.

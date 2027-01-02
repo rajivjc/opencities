@@ -20,7 +20,7 @@ const FRONT = { bay: between(1, 10), inset: between(0.03, 0.46), sill: between(0
 const share = between(0, 1), SHARES = { bars: share, gates: share, porches: share };
 const PAINTS = { coping: [colors(1), "a list of colors"], iron: [colors(1), "a list of colors"], doors: [colors(1), "a list of colors"] };
 const TOWN = { at: [(v) => Array.isArray(v) && v.length === 2 && Math.abs(v[0]) <= 90 && Math.abs(v[1]) <= 180 && v.every(Number.isFinite), "a latitude and a longitude"], reach: between(100, 5000) };
-const STREET = { curb: [color, "a color"], median: [color, "a color"], twinLamps: [flag, "true or false"], awnings: [colors(1), "a list of colors"] };
+const STREET = { trails: [color, "a color"], curb: [color, "a color"], median: [color, "a color"], twinLamps: [flag, "true or false"], awnings: [colors(1), "a list of colors"] };
 const thing = (v) => Boolean(v) && typeof v === "object" && !Array.isArray(v);
 /** What is wrong with the small houses and the streets of a style, which most places leave out. */
 function local({ homes, street }) {

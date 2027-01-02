@@ -80,6 +80,8 @@ export const underTreesIn = (center) => new Set(cityAt(center)?.underTrees);
 /** How many of the trees at a spot are palms, from 0 to 1, for trees whose species nobody recorded. */
 export const palmsIn = (center) => cityAt(center)?.palms ?? null;
 
+/** Whether streams that the map calls intermittent stay off the map, as on ash and sand that runs with water only in the rain. `dryBeds` in the city's file. */
+export const dryBedsIn = (center) => Boolean(cityAt(center)?.dryBeds);
 /** The streets whose shops stand back under the floors above them. */
 export const arcadesIn = (center) => cityAt(center)?.arcades ?? [];
 /** Station halls that stand on the ground, though the map calls the tracks under their roof a tunnel, as outlines of [latitude, longitude]. Their tracks, platforms and trains are drawn, for a 3D model of the hall to stand over. */

@@ -518,6 +518,12 @@ export const PHOTOS = {
     read: async (box, size) => softRoofs(await getBytes(satellite(["S2A_MSIL2A_20240429T022531_R046_T51RUH_20240429T062258"], { range: "1000,9000", gamma: 2.2 })(box, size)[0], { timeout: 90_000 })),
     source: { name: "Contains modified Copernicus Sentinel data 2024", license: "Copernicus Sentinel data terms (free, full and open)", url: "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice" },
   },
+  // Only around Mount Bromo, for the sea of sand and the green cones in it. June 25, 2019 had no clouds as far as Semeru. Read places/id/mount-bromo/LESSONS.md before choosing a newer day.
+  mountBromo: {
+    country: "id", area: [-8.02, 112.87, -7.86, 113.035], snowy: true,
+    at: satellite(["S2A_MSIL2A_20190625T022551_R046_T49MFM_20201006T060207", "S2A_MSIL2A_20190625T022551_R046_T49MGM_20201006T060211"], { range: "1,3000", gamma: 1.6 }),
+    source: { name: "Contains modified Copernicus Sentinel data 2019", license: "Copernicus Sentinel data terms (free, full and open)", url: "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice" },
+  },
   // Only around Exmoor. June 23, 2020 had no clouds, the fields were green and the heather was dark. In a dry August the fields are brown.
   exmoor: {
     country: "gb", area: [51.0, -3.9, 51.3, -3.4],

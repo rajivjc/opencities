@@ -38,7 +38,7 @@ export async function addSights(folder, say) {
   const extra = place.named ?? [];
   if (place.kind !== "park" || !(labels.length || extra.length)) return say(`${folder} has no named peaks or waterfalls.`);
   const [lat, lon] = place.center, half = (scene.reach * 1.05) / 111320, wide = half / Math.cos((lat * Math.PI) / 180), box = [lat - half, lon - wide, lat + half, lon + wide].map((n) => n.toFixed(5)).join(",");
-  const marks = match(labels, await overpass(`[out:json][timeout:90];(node["natural"="peak"]["name"](${box});node["waterway"="waterfall"]["name"](${box}););out;`, { maxAge: RECENT }), place.center);
+  const marks = match(labels, await overpass(`[out:json][timeout:90];(node["natural"="peak"]["name"](${box});node["natural"="volcano"]["name"](${box});node["waterway"="waterfall"]["name"](${box}););out;`, { maxAge: RECENT }), place.center);
   // Spots someone chose by hand in place.json, such as a famous camp. The map says where they are and how high.
   if (extra.length) {
     const nodes = new Map((await overpass(`[out:json][timeout:60];node(id:${extra.map((x) => x.id.slice(1)).join(",")});out;`, { maxAge: RECENT })).map((e) => [`n${e.id}`, e]));

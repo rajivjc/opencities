@@ -45,6 +45,8 @@ export const LOCAL = {
   "us/Hawaii": { wall: "lava", retaining: "lava", fence: "chain" },
   // Dry stone holds up the fields: https://www.santorini.gr/?p=2286 (checked 2026-12-31). That page doesn't give its color. Dark volcanic stone is an estimate, as for the footings of the houses.
   "gr/santorini": { retaining: "lava" },
+  // The wall around Pura Luhur Poten is dark volcanic stone: https://commons.wikimedia.org/wiki/File:PuraLuhurPoten.jpg (checked 2027-01-02).
+  "id/mount-bromo": { wall: "lava" },
   "us/Arizona": { wall: "block" }, "us/Nevada": { wall: "block" }, "us/New Mexico": { wall: "plaster" }, "us/California": { wall: "plaster" },
   us: { wall: "concrete", retaining: "concrete", fence: "chain" },
   ca: { wall: "concrete", retaining: "concrete", fence: "chain" },

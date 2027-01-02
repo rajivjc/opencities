@@ -1,0 +1,35 @@
+{
+  "about": "Low houses in pale plaster, cream, blue and green under gray, rust and red sheet-metal and tile roofs, in villages on the rim of a caldera, above gray volcanic sand.",
+  "walls": [
+    "#d9d2c3",
+    "#c9bfae",
+    "#b7c3c4",
+    "#d6c9a6",
+    "#aeb9a4",
+    "#c7b09a"
+  ],
+  "roofs": [
+    "#8d8f8f",
+    "#a2a19c",
+    "#8a6f62"
+  ],
+  "ground": "#77706a",
+  "road": "#6d6862",
+  "green": "#55693f",
+  "tiles": [
+    "#8a5a48",
+    "#9a6a52",
+    "#7c7f80",
+    "#6f8a8f",
+    "#a5664c"
+  ],
+  "wild": "#56693d",
+  "conifers": true,
+  "country": true,
+  "rock": "#6b625a",
+  "clear": 30000,
+  "photo": 1,
+  "street": {
+    "trails": "#857b70"
+  }
+}

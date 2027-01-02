@@ -25,6 +25,7 @@ import { meetSea } from "./shore.mjs";
 import { RAILS, railsIn } from "./roads.mjs";
 import { fallsFrom } from "./falls.mjs";
 import { drawsFalls } from "./records.mjs";
+import { dryBedsIn } from "./records.mjs";
 import { sinkSea } from "./ground.mjs";
 import { PALM, withShape } from "../engine/tree-shapes.mjs";
 import { palmsIn } from "./records.mjs";
@@ -84,6 +85,16 @@ export const halfOf = (reach) => Math.round(reach * 1.05);
 
 /** How much further than the map the coastline is drawn. */
 const BEYOND = 2;
+/** Volcanoes on the map. Like a peak, each gets its name on the ground. */
+const VOLCANOES = 'node["natural"="volcano"]';
+/** How far the highest point of a volcano's rim may be from its mark, in half meters. */
+const RIM = 600;
+/** Where a volcano's name belongs, in half meters from the center. Its mark often stands in the middle of the crater, where the rim hides it, so the name goes to the highest ground nearby. */
+export function rimOf([x, y], up) {
+  let best = [x, y];
+  if (up) for (let a = -RIM; a <= RIM; a += 20) for (let b = -RIM; b <= RIM; b += 20) if (a * a + b * b <= RIM * RIM && up([x + a, y + b]) > up(best)) best = [x + a, y + b];
+  return best.map(Math.round);
+}
 /** Half meters that the coastline beyond the edge may be off by. */
 const ROUGH = 12;
 
@@ -103,6 +114,8 @@ export async function readMap(center, reach, kind, { trees = true, extract, lush
   ];
   // Summits come with the trees above, and are asked for on their own where a city's list or a scan has those.
   if (!trees && (kind === "park" || namesPeaks(center))) questions[3].push('node["natural"="peak"]');
+  // A volcano is a summit too, and the map has a kind of its own for it.
+  if (kind === "park" || namesPeaks(center)) questions[3].push(VOLCANOES);
   if (raisesRails(center)) questions[2].push(RAILS);
   // Harbor docks are often mapped without being called water.
   questions[3].push('way["waterway"="dock"]', 'relation["waterway"="dock"]');
@@ -586,6 +599,7 @@ export function buildScene({ center, reach, kind, map, hills = null, bridges = [
   const flooded = new Set(floodedIn(center));
   const lagoon = inLagoon(center), shaped = (rings) => rings.flatMap((r) => { const c = clip(simplify(tidy(r) ?? [], 1.5), map.beyond ? h * BEYOND : h); return c ? [c] : []; });
   const bare = new Set(bareParksIn(center));
+  const dryBeds = dryBedsIn(center);
   // A walking street that `street.json` paves is no street for cars. It stays in the map, so the houses on its two sides stay apart, and among the roads as `walked`, so what crosses it keeps its height.
   const walked = pavedWalkIn(center, known, p);
   for (const e of map.ground.map((q) => (flooded.has(idOf(q)) ? { ...q, tags: { ...q.tags, natural: "water" } } : q))) {
@@ -595,7 +609,8 @@ export function buildScene({ center, reach, kind, map, hills = null, bridges = [
       const at = p.to(e);
       if (Math.max(...at.map(Math.abs)) > h) continue;
       if (t.natural === "tree") mappedTrees.push([...at, treeHeight(e), shapeFrom(t)]);
-      else if (t.natural === "peak" && t.name) peaks.push([t["name:en"] ?? t.name, ...at, Math.round(number(t.ele) ?? 0), fame[t.wikidata] ?? 0]);
+      else if (t.natural === "volcano" && t.name) peaks.push([t["name:en"] ?? t.name, ...rimOf(at, hills && groundFrom(hills)), Math.round(number(t.ele) ?? 0), fame[t.wikidata] ?? fame[`n${e.id}`] ?? 0]);
+      else if (t.natural === "peak" && t.name) peaks.push([t["name:en"] ?? t.name, ...at, Math.round(number(t.ele) ?? 0), fame[t.wikidata] ?? fame[`n${e.id}`] ?? 0]);
     } else if (t.natural === "coastline" || t.natural === "beach") continue;
     // Filled like islands in a pond, these would hide their own canals. The water reaches as far as the ground around the map does.
     else if (lagoon && t.natural === "water" && e.type === "relation" && holes(e).length) water.push(...lagoonWater(shaped(outers(e)), shaped(holes(e))));
@@ -612,7 +627,7 @@ export function buildScene({ center, reach, kind, map, hills = null, bridges = [
     else if (leafy && t.natural === "scrub") put(woods, e, 1600);
     else if (HILLSIDE.test(t.natural ?? "")) put(slopes, e, 80);
     else if (t.man_made === "pier" && (!isDriven(t) || outers(e).length)) { if (!holes(e).length) put(piers, e, 20); }
-    else if (t.waterway) { if (t.tunnel) continue; if (kind === "park" || drawsFalls(center)) flows.push(line(e.geometry)); const w = number(t.width) ?? (t.waterway === "river" ? 12 : 2.5); if (w > 5 || kind === "park") for (const l of clipLine(line(e.geometry), h)) streams.push([w, ...simplify(l, 2).flat()]); }
+    else if (t.waterway) { if (t.tunnel || (dryBeds && t.intermittent === "yes")) continue; if (kind === "park" || drawsFalls(center)) flows.push(line(e.geometry)); const w = number(t.width) ?? (t.waterway === "river" ? 12 : 2.5); if (w > 5 || kind === "park") for (const l of clipLine(line(e.geometry), h)) streams.push([w, ...simplify(l, 2).flat()]); }
     else if (walked(e)) { if (isOpen(e, known, p)) drivable.push(asWalked(e)); }
     else if (t.highway && isOpen(e, known, p) && t.area !== "yes") { const w = ROADS[t.highway] ?? PATHS[t.highway]; if (ROADS[t.highway] || t.highway === "rail") { if (t.highway !== "rail" || !replaced.has(`w${e.id}`)) drivable.push(e); continue; } for (const l of clipLine(line(e.geometry), h)) roads.push([w, ...simplify(l, 1.2).flat()]); }
   }
