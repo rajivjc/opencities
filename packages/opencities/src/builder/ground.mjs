@@ -511,6 +511,12 @@ export const PHOTOS = {
     at: satellite(["S2A_MSIL2A_20250416T023131_R046_T51QTG_20250416T070916"], { range: "1000,5000", gamma: 1.75 }),
     source: { name: "Contains modified Copernicus Sentinel data 2025", license: "Copernicus Sentinel data terms (free, full and open)", url: "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice" },
   },
+  // Only around Taroko Gorge. February 14, 2024 had no clouds here. Please keep a day before April 3, 2024: LESSONS.md in the place's folder says why.
+  taroko: {
+    country: "tw", area: [24.095, 121.475, 24.25, 121.642], roads: { strength: 1 },
+    at: satellite(["S2B_MSIL2A_20240214T022819_R046_T51QUG_20240214T064747"], { range: "1000,5000", gamma: 1.75 }),
+    source: { name: "Contains modified Copernicus Sentinel data 2024", license: "Copernicus Sentinel data terms (free, full and open)", url: "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice" },
+  },
   // Only around Jiufen. April 29, 2024 had no clouds here, and the hills were green after the winter's rain.
   jiufen: {
     country: "tw", area: [25.05, 121.77, 25.17, 121.92], roads: { strength: 1, pathColor: "#a29d94", pathStrength: 0.9 },

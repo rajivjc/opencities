@@ -1,0 +1,147 @@
+{
+  "id": "tw/taroko-gorge",
+  "name": "Taroko Gorge",
+  "region": "Hualien",
+  "country": "Taiwan",
+  "names": {
+    "zh": {
+      "name": "太魯閣峽谷",
+      "region": "花蓮縣"
+    },
+    "ja": {
+      "name": "太魯閣峡谷",
+      "region": "花蓮県"
+    },
+    "ko": {
+      "name": "타이루거 협곡",
+      "region": "화롄현"
+    }
+  },
+  "kind": "park",
+  "center": [
+    24.172,
+    121.558
+  ],
+  "reach": 7500,
+  "population": null,
+  "populationSource": null,
+  "qualifies": "Taroko Gorge is a protected national or major park.",
+  "osm": "relation/5240045",
+  "wikidata": "Q707427",
+  "style": "park",
+  "maintainers": [
+    "rajivjc"
+  ],
+  "photos": [
+    1500,
+    3450,
+    7875
+  ],
+  "photoSpots": {
+    "near": [
+      24.1585,
+      121.6125
+    ],
+    "mid": [
+      24.1725,
+      121.55
+    ]
+  },
+  "counts": {
+    "mapped": 1915,
+    "drawn": 1915,
+    "recorded": 0,
+    "floors": 9,
+    "guessed": 1906,
+    "sections": 6,
+    "bridges": 20,
+    "trees": 105436,
+    "mappedTrees": 188467
+  },
+  "relief": 2232,
+  "built": "2027-01-02",
+  "added": "2027-01-02",
+  "view": {
+    "at": [
+      24.1738,
+      121.5695
+    ],
+    "facing": 75,
+    "distance": 300,
+    "rise": 0.25
+  },
+  "walk": {
+    "at": [
+      24.15527,
+      121.62196
+    ],
+    "facing": 318
+  },
+  "rock": {
+    "kind": "granite",
+    "color": "#b9b8b0",
+    "source": "https://www.moc.gov.tw/en/information_130_75065.html",
+    "checked": "2027-01-02"
+  },
+  "landmarks": [
+    {"id":"w676607467","name":"Eternal Spring Shrine","names":{"zh":"長春祠","es":"Santuario de la Eterna Primavera","ru":"Храм Чанчунь"},"wikidata":"Q4501089","facing":47},
+    {"id":"n2288158544","name":"Taroko Arch Gate","names":{"zh":"太魯閣牌樓"},"wikidata":"Q10941867","facing":140},
+    {"id":"w871528637","name":"Buluowan Suspension Bridge","names":{"zh":"布洛灣吊橋"},"wikidata":"Q97958600","facing":250},
+    {"id":"w371902909","name":"Tianfeng Pagoda","names":{"zh":"天峰塔"},"facing":330},
+    {"id":"w1058823357","name":"Zhuilu Cliff","names":{"zh":"錐麓斷崖"},"facing":165,"shape":[{"ends":[[24.1698,121.5354],[24.1702,121.5386]],"width":130,"low":330,"high":735},{"ends":[[24.171,121.539],[24.1725,121.541]],"width":150,"low":400,"high":700},{"ends":[[24.1732,121.5412],[24.1745,121.5438]],"width":150,"low":450,"high":730}]}
+  ],
+  "private": [
+    "n4970497625"
+  ],
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "used": "Buildings, streets, water, parks"
+    },
+    {
+      "name": "Terrain Tiles (Mapzen, hosted by AWS)",
+      "license": "Various open licenses",
+      "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "used": "Ground heights along the water"
+    },
+    {
+      "name": "內政部地政司 (Department of Land Administration, Ministry of the Interior), 2024 20 m digital terrain model, through Mapterhorn, edited by OpenCities",
+      "license": "Open Government Data License, version 1.0 (Taiwan)",
+      "url": "https://data.gov.tw/en/datasets/169807",
+      "used": "Ground heights"
+    },
+    {
+      "name": "Meta and World Resources Institute, Canopy Height Maps v2 (2026), source imagery © 2016 Vantor",
+      "short": "Meta & WRI CHMv2, imagery © 2016 Vantor",
+      "license": "CC BY 4.0",
+      "url": "https://registry.opendata.aws/dataforgood-fb-forestsv2/",
+      "used": "Where trees stand and how tall they are, estimated from canopy peaks"
+    },
+    {
+      "name": "rajivjc",
+      "license": "MIT",
+      "url": "https://github.com/william-wei-zhu/opencities/blob/main/site/scripts/art/taroko.mjs",
+      "used": "Shape of Eternal Spring Shrine"
+    },
+    {
+      "name": "Contains modified Copernicus Sentinel data 2024",
+      "license": "Copernicus Sentinel data terms (free, full and open)",
+      "url": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+      "used": "Aerial photos"
+    },
+    {
+      "name": "World Bank Climate Change Knowledge Portal, ERA5 0.25 degree (contains modified Copernicus Climate Change Service information)",
+      "license": "CC BY 4.0",
+      "url": "https://datacatalog.worldbank.org/search/dataset/0065626/climate-change-knowledge-portal-observed-climate-data-era5-0-25-degree",
+      "used": "Average rain and warmth, for how wild grass looks"
+    },
+    {
+      "name": "Photographers on Wikimedia Commons",
+      "license": "CC BY, CC BY-SA and others, listed for each photo",
+      "url": "https://github.com/william-wei-zhu/opencities/blob/main/places/tw/taroko-gorge/SOURCES.md",
+      "used": "Photos that the landmarks are drawn after"
+    }
+  ]
+}

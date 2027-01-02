@@ -1,0 +1,17 @@
+{"source":"OpenStreetMap contributors and Wikidata","license":"ODbL","read":"2027-01-02",
+"sights":{
+"n2376751215":{"kind":"peak","name":"Zulunshan","at":[24.2209078,121.5081337],"elevation":1599,"wikidata":"Q10444722","names":{"zh":"祖輪山"}},
+"n2482534547":{"kind":"peak","name":"Xinchengshan","at":[24.1323653,121.6040039],"elevation":1441,"wikidata":"Q10304707","names":{"zh":"新城山"}},
+"n2482546792":{"kind":"peak","name":"Sanjiaozhuishan","at":[24.2095341,121.590872],"elevation":2608,"wikidata":"Q31598330","names":{"zh":"三角錐山"}},
+"n2482548951":{"kind":"peak","name":"Zhugushan","at":[24.1143171,121.5284335],"elevation":2495,"wikidata":"Q31604794","names":{"zh":"豬股山"}},
+"n2482524898":{"kind":"peak","name":"Tashan","at":[24.141821,121.5509929],"elevation":2443,"wikidata":"Q31596109","names":{"zh":"塔山"}},
+"n2482548952":{"kind":"peak","name":"Jiangkoushan","at":[24.1459422,121.4959051],"elevation":2440,"wikidata":"Q31606241","names":{"zh":"富田山"}},
+"n2482550951":{"kind":"peak","name":"Shashan","at":[24.2267331,121.558052],"elevation":2136,"wikidata":"Q31615551","names":{"zh":"砂山","ja":"砂山"}},
+"n5033455514":{"kind":"peak","name":"Tuomowanshan","at":[24.1400266,121.5823881],"elevation":1802,"wikidata":"Q31615425","names":{"zh":"托莫灣山"}},
+"n2482551045":{"kind":"peak","name":"Duanlianshan","at":[24.2083779,121.5329578],"elevation":1792,"wikidata":"Q31595178","names":{"zh":"鍛鍊山"}},
+"n4130988896":{"kind":"peak","name":"Baifashan","at":[24.1937545,121.6100542],"elevation":1757,"wikidata":"Q31599408","names":{"zh":"白髮山"}},
+"n5033455513":{"kind":"peak","name":"Danzhuishan","at":[24.1512573,121.5885685],"elevation":1749,"wikidata":"Q31596389","names":{"zh":"丹錐山"}},
+"n2482551041":{"kind":"peak","name":"Daduanyashan","at":[24.1832561,121.54691],"elevation":1668,"wikidata":"Q31595973","names":{"zh":"大斷崖"}},
+"n3909197847":{"kind":"peak","name":"Haishushan","at":[24.20355,121.52435],"elevation":1644,"wikidata":"Q31615413","names":{"zh":"海鼠山"}},
+"n2482546777":{"kind":"peak","name":"Lunwaishan","at":[24.1068322,121.571362],"elevation":1127,"wikidata":"Q31600841","names":{"zh":"論外山"}}
+}}
