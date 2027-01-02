@@ -1,0 +1,25 @@
+{
+  "id": "w691012952",
+  "name": "Mennica Legacy Tower",
+  "by": "dzienisz",
+  "facts": {
+    "height": {
+      "value": 140,
+      "source": "https://www.skyscrapercenter.com/building/mennica-legacy-tower/18808",
+      "checked": "2027-01-02"
+    }
+  },
+  "shapeSources": [
+    "https://www.openstreetmap.org/way/691012952",
+    "https://www.openstreetmap.org/way/691012965",
+    "https://www.openstreetmap.org/way/691012995",
+    "https://www.openstreetmap.org/way/691012967",
+    "https://commons.wikimedia.org/wiki/File:2025_Warszawa_widok_z_Varso_na_Mennica_Legacy_Tower,_1.jpg"
+  ],
+  "notes": "The three outlines and levels are OpenStreetMap building parts: a 13 m podium, the main tower from 13 to 140 m and a 20 m wing whose height OpenStreetMap marks as estimated. The Skyscraper Center gives 140 m architecturally, while the main way says 130 m. Wall colors come from OpenStreetMap and the photo; roof colors are estimated. Vertical facade fins, signs and rooftop equipment are not drawn.",
+  "sections": [
+    {"outline":[[52.2327063,20.9929586],[52.2330399,20.9928076],[52.2330522,20.9928145],[52.2331176,20.9927863],[52.2331669,20.9927677],[52.2331663,20.9928055],[52.2331538,20.9929484],[52.2331444,20.9930317],[52.2331304,20.9930939],[52.2331087,20.9931464],[52.2330543,20.9932002],[52.2326828,20.9933604],[52.2326718,20.9933037],[52.2326687,20.9932851],[52.232649,20.993168],[52.2326462,20.9931283],[52.2326486,20.9930808],[52.2326646,20.9930296],[52.2326832,20.9929936]],"top":13,"wall":"#edf6ff","roofColor":"#c7d1db","windows":"glass"},
+    {"outline":[[52.2330863,20.9927159],[52.2331697,20.992694],[52.2331669,20.9927677],[52.2331663,20.9928055],[52.2331538,20.9929484],[52.2331444,20.9930317],[52.2331304,20.9930939],[52.2331087,20.9931464],[52.2330543,20.9932002],[52.2326828,20.9933604],[52.2326718,20.9933037],[52.2326307,20.9933212],[52.2326181,20.9933266],[52.2325914,20.9931935],[52.232584,20.9931271],[52.2325894,20.9930622],[52.2325996,20.9929961],[52.2326166,20.9929487],[52.2326405,20.9929057],[52.232668,20.9928759],[52.2327203,20.9928514],[52.2330817,20.9926911]],"base":13,"top":140,"wall":"#739abb","roofColor":"#5f6b6c","windows":"glass"},
+    {"outline":[[52.2331669,20.9927677],[52.2332051,20.9927603],[52.2332551,20.992754],[52.2333134,20.9927558],[52.233372,20.9927656],[52.2334159,20.9930296],[52.2330543,20.9932002],[52.2331087,20.9931464],[52.2331304,20.9930939],[52.2331444,20.9930317],[52.2331538,20.9929484],[52.2331663,20.9928055]],"top":20,"wall":"#739abb","roofColor":"#5f6b6c","windows":"glass"}
+  ]
+}
