@@ -16,3 +16,14 @@
 - **The castle hill is measured.** The world's ground heights were up to 20 m wrong there, and the rest of the old town has the same kind of errors. After `npm run new` or `npm run houses`, run these in `site/scripts/art/` in this order: `lisbon-castle-ground.mjs`, `lisbon-castle-heights.mjs`, `lisbon-castle-roofs.mjs`, `lisbon-castle-trees.mjs`, and `lisbon-castle.mjs places/pt/lisbon`. Each changes nothing the second time.
 - **Roofs beside the castle** are in `lisbon-castle-roofs.json`, also for houses that the map doesn't draw yet. Run its script after `npm run houses` adds them. Small houses without a map id are joined into blocks, and the blocks change when `npm run houses` joins them differently. So some blocks are in the list twice, in two shapes, and only the one that is on the map is used.
 - **Old masonry needs its own picture.** The app draws stone blocks all of one size, which looks like brick on a castle. `lisbon-castle-stone.mjs` makes uneven courses, rubble, cobbles and earth in code and puts them on a finished `.glb` file, so other old walls can use it too.
+
+- **The Fonte Luminosa stands against a cliff of 14 m.** The coarse ground drew it as a slope, so the square in front lay on a hillside. After a rebuild, `npm run houses` or `npm run roads`, run `lisbon-fonte-ground.mjs`, `lisbon-fonte.mjs`, `lisbon-fonte-water.mjs` and `lisbon-fonte-trees.mjs` from `site/scripts/art/`, in this order and after the scripts for Arroios. Restore `place.json` after the second one, which writes it another way.
+- **A model's foot is the ground at its `at`.** At the foot of a cliff that can be anything, so the fountain's `at` is in the middle of its pool, where the finer ground is level.
+
+## Lawns, paving and streets as one model
+
+- **The map's photo is too coarse here.** Away from the center one pixel is almost 6 m, so the lawns of the Alameda were gray and the streets had no edges. `lisbon-alameda.mjs` lays one light model over the ground instead: 460 KB up close, and its plain version makes the lawns green from far away too.
+- **Lay streets 7 cm and sidewalks 21 cm over the ground,** so the map's own don't show through. In the park the paving comes down to 8 cm, or people would sink in.
+- **Worn grass needs many small steps of color.** Three looked like camouflage, and seven look like a lawn.
+- **Guessed heights were up to 30 m off** for the houses along the Alameda. The laser scan is better.
+- Run it after `lisbon-fonte-ground.mjs` and after any command that guesses heights again, and then `lisbon-alameda-roofs.mjs`.
